@@ -13,13 +13,13 @@
     "curseForgeHash": 3215655966,
     "modrinthHash": "d578e9e067c8f598bb5eee60b8a1d575edbbcfdf"
   },
-  "AsyncParticles-26.2.2.12-26.2.jar": {
-    "jarName": "AsyncParticles-26.2.2.12-26.2.jar",
+  "AsyncParticles-26.2.2.13-26.2.jar": {
+    "jarName": "AsyncParticles-26.2.2.13-26.2.jar",
     "modId": "asyncparticles",
     "name": "AsyncParticles",
-    "version": "26.2.2.12",
-    "curseForgeHash": 4269373290,
-    "modrinthHash": "cbeca6193a687ed8e4c13b272bbb288745d0514c"
+    "version": "26.2.2.13",
+    "curseForgeHash": 1822462105,
+    "modrinthHash": "8429eec635aa49cfe55861a6a90f4729b7f4a18b"
   },
   "authme-fabric-9.3.0+26.2.jar": {
     "jarName": "authme-fabric-9.3.0+26.2.jar",
@@ -53,13 +53,13 @@
     "curseForgeHash": 53649059,
     "modrinthHash": "b238a81c626bebaf686faf7db74b5e9edddc60dc"
   },
-  "Catharsis-1.0.0-beta.22-26.2.jar": {
-    "jarName": "Catharsis-1.0.0-beta.22-26.2.jar",
+  "Catharsis-1.0.0-beta.23-26.2.jar": {
+    "jarName": "Catharsis-1.0.0-beta.23-26.2.jar",
     "modId": "catharsis",
     "name": "Catharsis",
-    "version": "1.0.0-beta.22",
-    "curseForgeHash": 3112676924,
-    "modrinthHash": "20020fe4af48b4cdbdf86a888fc35a95a28fd2e0"
+    "version": "1.0.0-beta.23",
+    "curseForgeHash": 2689255228,
+    "modrinthHash": "73ca46705996f62267895e57f16de9b09e86503e"
   },
   "cloth-config-26.2.155.jar": {
     "jarName": "cloth-config-26.2.155.jar",
@@ -69,13 +69,13 @@
     "curseForgeHash": 352328733,
     "modrinthHash": "babcf16dbd15e09d326e21ffe85ab3f7d843ef9e"
   },
-  "compacting-1.1.1+26.2.jar": {
-    "jarName": "compacting-1.1.1+26.2.jar",
+  "compacting-1.2.0+26.2.jar": {
+    "jarName": "compacting-1.2.0+26.2.jar",
     "modId": "compacting",
     "name": "Compacting",
-    "version": "1.1.1",
-    "curseForgeHash": 3791369596,
-    "modrinthHash": "bb64120cc36951b061fe97c67ebe9c8c06162ae7"
+    "version": "1.2.0",
+    "curseForgeHash": 1367607980,
+    "modrinthHash": "b3c4da9820e56e066955695c56208ae967a4d118"
   },
   "Controlling-fabric-26.2-26.2.4.jar": {
     "jarName": "Controlling-fabric-26.2-26.2.4.jar",
@@ -141,13 +141,13 @@
     "curseForgeHash": 2137936017,
     "modrinthHash": "ad91f6d9cdee425b521b343f27e586f52a3bd46d"
   },
-  "entityculling-fabric-1.12.1-mc26.2.jar": {
-    "jarName": "entityculling-fabric-1.12.1-mc26.2.jar",
+  "entityculling-fabric-1.12.2-mc26.2.jar": {
+    "jarName": "entityculling-fabric-1.12.2-mc26.2.jar",
     "modId": "entityculling",
     "name": "EntityCulling",
-    "version": "1.12.1",
-    "curseForgeHash": 3558700647,
-    "modrinthHash": "d79658b6e729a4d22981342a5524ec9e6c420f3a"
+    "version": "1.12.2",
+    "curseForgeHash": 21449856,
+    "modrinthHash": "4dc4395072d3f0b239c918ec20949ef443a97439"
   },
   "fabric-api-0.161.0+26.2.jar": {
     "jarName": "fabric-api-0.161.0+26.2.jar",
@@ -173,13 +173,13 @@
     "curseForgeHash": 568794298,
     "modrinthHash": "988643a387adbdd5d636afcb38417c91c32eba24"
   },
-  "Feesh-1.18.2+26.2-fabric.jar": {
-    "jarName": "Feesh-1.18.2+26.2-fabric.jar",
+  "Feesh-1.18.3+26.2-fabric.jar": {
+    "jarName": "Feesh-1.18.3+26.2-fabric.jar",
     "modId": "feesh",
     "name": "Feesh",
-    "version": "1.18.2",
-    "curseForgeHash": 2589961232,
-    "modrinthHash": "a717d3b6d8e6fbb0f623a3bbb723c73630ab46e8"
+    "version": "1.18.3",
+    "curseForgeHash": 3258792874,
+    "modrinthHash": "93b5c60e65e4e3aae71d93a3e26e277390bd444f"
   },
   "ferritecore-9.0.0-fabric.jar": {
     "jarName": "ferritecore-9.0.0-fabric.jar",
@@ -301,13 +301,13 @@
     "curseForgeHash": 3105240452,
     "modrinthHash": "4661a796b1d06a0bd0bbc77bc5f451bdebc7c503"
   },
-  "NoChatReports-FABRIC-MC26.2-v2.20.4.jar": {
-    "jarName": "NoChatReports-FABRIC-MC26.2-v2.20.4.jar",
+  "NoChatReports-FABRIC-MC26.2-v2.20.5.jar": {
+    "jarName": "NoChatReports-FABRIC-MC26.2-v2.20.5.jar",
     "modId": "nochatreports",
     "name": "No Chat Reports",
-    "version": "26.2-v2.20.4",
-    "curseForgeHash": 214027196,
-    "modrinthHash": "d39a4d73d2b2c43f4a774185bcb5822234b23eb9"
+    "version": "26.2-v2.20.5",
+    "curseForgeHash": 494509035,
+    "modrinthHash": "0ae35b482eec67e92f8c1d282d0bf986162fd474"
   },
   "NoChatRestrictions-Fabric-MC26.2-v1.3.0.jar": {
     "jarName": "NoChatRestrictions-Fabric-MC26.2-v1.3.0.jar",
@@ -317,13 +317,13 @@
     "curseForgeHash": 3224961929,
     "modrinthHash": "f23ae55e918bf2a8276e5f28f2eb2fce3dc2e2e4"
   },
-  "obe-26.2-1.2.13.jar": {
-    "jarName": "obe-26.2-1.2.13.jar",
+  "obe-26.2-1.2.16.jar": {
+    "jarName": "obe-26.2-1.2.16.jar",
     "modId": "obe",
     "name": "Optimized block entities",
-    "version": "1.2.13",
-    "curseForgeHash": 2742280129,
-    "modrinthHash": "21fff7888b53afa7b8ff109de3834c92c26e943a"
+    "version": "1.2.16",
+    "curseForgeHash": 1523935232,
+    "modrinthHash": "008df063c6d9e5d99dfb9a107375981fa5aff4bc"
   },
   "Odin-0.3.6.jar": {
     "jarName": "Odin-0.3.6.jar",
@@ -389,13 +389,13 @@
     "curseForgeHash": 10927899,
     "modrinthHash": "2cf605e16b6c5483a73c20e4893f741d36219d99"
   },
-  "SBO-0.7.2-beta.3+26.2-fabric.jar": {
-    "jarName": "SBO-0.7.2-beta.3+26.2-fabric.jar",
+  "SBO-0.8.1-beta.1+26.2-fabric.jar": {
+    "jarName": "SBO-0.8.1-beta.1+26.2-fabric.jar",
     "modId": "sbo",
     "name": "SBO",
-    "version": "0.7.2-beta.3",
-    "curseForgeHash": 4037548888,
-    "modrinthHash": "3b7e855d9aeb2cbff4272ca1749a62ee65269140"
+    "version": "0.8.1-beta.1",
+    "curseForgeHash": 1509479319,
+    "modrinthHash": "6c1eea12f9f540ee54fa84b631d589d7ea878b96"
   },
   "scaleme-3.3.2+26.2.jar": {
     "jarName": "scaleme-3.3.2+26.2.jar",
@@ -501,13 +501,13 @@
     "curseForgeHash": 3897544311,
     "modrinthHash": "1399156a64c7bfbc38fa21af935495cfb74923c3"
   },
-  "stella-1.0.6+26.2.jar": {
-    "jarName": "stella-1.0.6+26.2.jar",
+  "stella-1.0.7+26.2.jar": {
+    "jarName": "stella-1.0.7+26.2.jar",
     "modId": "stella",
     "name": "Stella",
-    "version": "1.0.6",
-    "curseForgeHash": 1475243450,
-    "modrinthHash": "f6b396b95e6a488f61dc5e766574f38159cfe6c4"
+    "version": "1.0.7",
+    "curseForgeHash": 293951037,
+    "modrinthHash": "f2ff963beb7f0d547b72534eb61e0df3c36a9876"
   },
   "Stfu-2.9.1-26.2.jar": {
     "jarName": "Stfu-2.9.1-26.2.jar",
@@ -533,13 +533,13 @@
     "curseForgeHash": 1859289653,
     "modrinthHash": "79c8ee7f8a0e775190dfff59be1e505e2f432998"
   },
-  "zoomify-2.17.0+mc26.2-universal.jar": {
-    "jarName": "zoomify-2.17.0+mc26.2-universal.jar",
+  "zoomify-2.17.1-mc26.2-universal.jar": {
+    "jarName": "zoomify-2.17.1-mc26.2-universal.jar",
     "modId": "zoomify",
     "name": "Zoomify",
-    "version": "2.17.0+mc26.2",
-    "curseForgeHash": 2426830199,
-    "modrinthHash": "e357d25ee231b6da05393f96baa2b8d76439565a"
+    "version": "2.17.1+mc26.2",
+    "curseForgeHash": 4224164682,
+    "modrinthHash": "fb904de1ba33ed1382bf72b1c00c08aec96c89cc"
   },
   "!     §3defrosted §8[§f16x§8] [v1.4.1].zip (resourcepack)": {
     "jarName": "!     §3defrosted §8[§f16x§8] [v1.4.1].zip (resourcepack)"
@@ -562,8 +562,8 @@
   "SkyBlock Legacy.zip (resourcepack)": {
     "jarName": "SkyBlock Legacy.zip (resourcepack)"
   },
-  "Sophie\u0027s Enchants V2.3.1.zip (resourcepack)": {
-    "jarName": "Sophie\u0027s Enchants V2.3.1.zip (resourcepack)"
+  "Sophie\u0027s Enchants V2.3.2.zip (resourcepack)": {
+    "jarName": "Sophie\u0027s Enchants V2.3.2.zip (resourcepack)"
   },
   "§dlooshy §7[§f26.1§7] [v0.14].zip (resourcepack)": {
     "jarName": "§dlooshy §7[§f26.1§7] [v0.14].zip (resourcepack)"
