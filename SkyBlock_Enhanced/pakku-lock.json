@@ -95,7 +95,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "AsyncParticles-26.2.2.12+26.2.jar",
+                    "file_name": "AsyncParticles-26.2.2.13+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -104,20 +104,20 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/c3onkd5k/versions/EzEGWbuj/AsyncParticles-26.2.2.12+26.2.jar",
-                    "id": "EzEGWbuj",
+                    "url": "https://cdn.modrinth.com/data/c3onkd5k/versions/ye1PFY8h/AsyncParticles-26.2.2.13+26.2.jar",
+                    "id": "ye1PFY8h",
                     "parent_id": "c3onkd5k",
                     "hashes": {
-                        "sha512": "dbcb30f99f814ffc52633fbce355c8e9c4a1420e5ff603b559a0efb8435640671c8853685616a0db1fbac9a139b59ad8927c66a6879fbcda011e65f09e54b67e",
-                        "sha1": "cbeca6193a687ed8e4c13b272bbb288745d0514c"
+                        "sha512": "ad154683bf33992a2bb8a90be2d91ae8d267249549ea7e1bee271759acea7a6255ea3376c7f2ebfb3f8cba7f28a28f8ac66285939b306955988c54d4c1b770f8",
+                        "sha1": "8429eec635aa49cfe55861a6a90f4729b7f4a18b"
                     },
                     "required_dependencies": [],
-                    "size": 683154,
-                    "date_published": "2026-11-17T12:13:48.346876Z"
+                    "size": 684593,
+                    "date_published": "2026-11-23T11:15:23.275182Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "AsyncParticles-26.2.2.12-26.2.jar",
+                    "file_name": "AsyncParticles-26.2.2.13-26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -126,16 +126,16 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9665/390/AsyncParticles-26.2.2.12-26.2.jar",
-                    "id": "9665390",
+                    "url": "https://edge.forgecdn.net/files/9771/522/AsyncParticles-26.2.2.13-26.2.jar",
+                    "id": "9771522",
                     "parent_id": "1215753",
                     "hashes": {
-                        "sha1": "cbeca6193a687ed8e4c13b272bbb288745d0514c",
-                        "md5": "e8839e29e0cfc116da409303f952a96e"
+                        "sha1": "8429eec635aa49cfe55861a6a90f4729b7f4a18b",
+                        "md5": "0a2d80594dd6664228560fed60fb19b9"
                     },
                     "required_dependencies": [],
-                    "size": 683154,
-                    "date_published": "2026-11-17T12:17:52.763Z"
+                    "size": 684593,
+                    "date_published": "2026-11-23T11:19:17.450Z"
                 }
             ]
         },
@@ -372,7 +372,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Catharsis-1.0.0-beta.22-26.2.jar",
+                    "file_name": "Catharsis-1.0.0-beta.23-26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -380,19 +380,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/fc4wBpRx/versions/44NGgSNL/Catharsis-1.0.0-beta.22-26.2.jar",
-                    "id": "44NGgSNL",
+                    "url": "https://cdn.modrinth.com/data/fc4wBpRx/versions/9tkI9gF4/Catharsis-1.0.0-beta.23-26.2.jar",
+                    "id": "9tkI9gF4",
                     "parent_id": "fc4wBpRx",
                     "hashes": {
-                        "sha512": "c9d415a369544e74dad4010078f91706c2aa31917b2d8224e8c0930c93c8aa49e7441b710585085f45822842515c5df31a7b7fedc826227072fe084efc788303",
-                        "sha1": "20020fe4af48b4cdbdf86a888fc35a95a28fd2e0"
+                        "sha512": "c8be6e8426ed6b87354710212c831308c23ddea26b37f0405c642323919f2ddec699ce22cb8a1221e3a791601423352054a5cbd7b68a20e19fa93d70e9345f6d",
+                        "sha1": "73ca46705996f62267895e57f16de9b09e86503e"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "Ha28R6CL"
                     ],
-                    "size": 7145953,
-                    "date_published": "2026-09-15T16:27:02.208458Z"
+                    "size": 7889726,
+                    "date_published": "2026-11-25T14:04:24.285643Z"
                 }
             ]
         },
@@ -476,7 +476,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "compacting-1.1.1+26.2.jar",
+                    "file_name": "compacting-1.2.0+26.2.jar",
                     "mc_versions": [
                         "26.2",
                         "26.3"
@@ -485,18 +485,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/TnVRBsXO/versions/QNyvF88P/compacting-1.1.1+26.2.jar",
-                    "id": "QNyvF88P",
+                    "url": "https://cdn.modrinth.com/data/TnVRBsXO/versions/GV5JDWUa/compacting-1.2.0+26.2.jar",
+                    "id": "GV5JDWUa",
                     "parent_id": "TnVRBsXO",
                     "hashes": {
-                        "sha512": "7768c4a85e7fc1a1bc775bd001ad41b4c9a0aa18343eea0a5b39fc9bcf9069af3f3e5ac4f55edf5bbcd2d2216b33d319574383d3008f128c60990b687b6273ee",
-                        "sha1": "bb64120cc36951b061fe97c67ebe9c8c06162ae7"
+                        "sha512": "e96ad3aa813ac5df0e84d60a25c968d6f1d332f3cfcb1db169f4fc487b183413d139c9d3e8c088ce2cc141acfc608a5c4582cee06736412a3bbff516197745d3",
+                        "sha1": "b3c4da9820e56e066955695c56208ae967a4d118"
                     },
                     "required_dependencies": [
                         "Ha28R6CL"
                     ],
-                    "size": 83176,
-                    "date_published": "2026-06-16T18:09:21.416932Z"
+                    "size": 145461,
+                    "date_published": "2026-11-27T05:28:01.927266Z"
                 }
             ]
         },
@@ -1155,7 +1155,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "entityculling-fabric-1.12.1-mc26.2.jar",
+                    "file_name": "entityculling-fabric-1.12.2-mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1163,22 +1163,22 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/kHxKicVG/entityculling-fabric-1.12.1-mc26.2.jar",
-                    "id": "kHxKicVG",
+                    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/M8qoBSI5/entityculling-fabric-1.12.2-mc26.2.jar",
+                    "id": "M8qoBSI5",
                     "parent_id": "NNAgCjsB",
                     "hashes": {
-                        "sha512": "a82e293698cc5ba47844bc0b2cef1c818352056fa0ef78eb4dc7fefce48c209f2c53bd0e321784bf736392d96fca5217a857bffe23c5f1932b862a7b833662af",
-                        "sha1": "d79658b6e729a4d22981342a5524ec9e6c420f3a"
+                        "sha512": "0b405a6913345e609b299b4b7f11c2835842f8447a6b756632b53cd9634b0294313136067e1dff811b2ceac64d88d44668d84b951fd24ac7a2477bfa23844b38",
+                        "sha1": "4dc4395072d3f0b239c918ec20949ef443a97439"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 1522257,
-                    "date_published": "2026-11-13T16:12:04.331023Z"
+                    "size": 1522911,
+                    "date_published": "2026-11-22T14:40:12.373295Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "entityculling-fabric-1.12.1-mc26.2.jar",
+                    "file_name": "entityculling-fabric-1.12.2-mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1186,18 +1186,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9594/058/entityculling-fabric-1.12.1-mc26.2.jar",
-                    "id": "9594058",
+                    "url": "https://edge.forgecdn.net/files/9752/305/entityculling-fabric-1.12.2-mc26.2.jar",
+                    "id": "9752305",
                     "parent_id": "448233",
                     "hashes": {
-                        "sha1": "d79658b6e729a4d22981342a5524ec9e6c420f3a",
-                        "md5": "007040895c6228abded74233c948a966"
+                        "sha1": "4dc4395072d3f0b239c918ec20949ef443a97439",
+                        "md5": "34b703fd5a7204756c4db244649ea3bb"
                     },
                     "required_dependencies": [
                         "306612"
                     ],
-                    "size": 1522257,
-                    "date_published": "2026-11-13T16:12:04.050Z"
+                    "size": 1522911,
+                    "date_published": "2026-11-22T14:40:11.493Z"
                 }
             ]
         },
@@ -1514,7 +1514,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Feesh-1.18.2+26.2-fabric.jar",
+                    "file_name": "Feesh-1.18.3+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1522,19 +1522,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/QCpogurE/versions/c9lfYrhF/Feesh-1.18.2+26.2-fabric.jar",
-                    "id": "c9lfYrhF",
+                    "url": "https://cdn.modrinth.com/data/QCpogurE/versions/16KD1TLC/Feesh-1.18.3+26.2-fabric.jar",
+                    "id": "16KD1TLC",
                     "parent_id": "QCpogurE",
                     "hashes": {
-                        "sha512": "4c6b571e624c1503fa88493e22b9449e07ed7e41f4afe27f99ffe71a42b45ee7e964d6cae02ad0ecd642dd7cc0949935988834f0358239c5e0b53ea7e46c7cd2",
-                        "sha1": "a717d3b6d8e6fbb0f623a3bbb723c73630ab46e8"
+                        "sha512": "5b97e14148dba9ab0f6a871c07385dbff79292c278f2d76dda2dd07d0e26e20a2e3341dc02b1669292cb853027d1c756213f9a785e31c1727ba94fc86ddc2561",
+                        "sha1": "93b5c60e65e4e3aae71d93a3e26e277390bd444f"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "P7dR8mSH"
                     ],
-                    "size": 2976522,
-                    "date_published": "2026-11-19T19:50:01.769842Z"
+                    "size": 2972467,
+                    "date_published": "2026-11-24T20:19:29.271264Z"
                 }
             ]
         },
@@ -2186,80 +2186,80 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "MakeUp-UltraFast-9.6.zip",
+                    "file_name": "MakeUp-UltraFast-9.6b.zip",
                     "mc_versions": [
-                        "1.12.2",
-                        "1.13",
-                        "1.13.1",
-                        "1.13.2",
-                        "1.14",
-                        "1.14.1",
-                        "1.14.2",
-                        "1.14.3",
-                        "1.14.4",
-                        "1.15",
-                        "1.15.1",
-                        "1.15.2",
-                        "1.16",
+                        "26.3",
+                        "26.2",
+                        "26.1.2",
+                        "26.1.1",
+                        "26.1",
+                        "1.21.11",
+                        "1.21.10",
+                        "1.21.9",
+                        "1.21.8",
+                        "1.21.7",
+                        "1.21.6",
+                        "1.21.5",
+                        "1.21.4",
+                        "1.21.3",
+                        "1.21.2",
+                        "1.21.1",
+                        "1.21",
+                        "1.20.6",
+                        "1.20.5",
+                        "1.20.4",
+                        "1.20.3",
+                        "1.20.2",
+                        "1.20.1",
+                        "1.20",
+                        "1.19.4",
+                        "1.19.3",
+                        "1.19.2",
+                        "1.19.1",
+                        "1.19",
+                        "1.18.2",
+                        "1.18.1",
+                        "1.18",
+                        "1.17.1",
+                        "1.17",
+                        "1.16.5",
+                        "1.16.4",
+                        "1.16.3",
                         "1.16.1",
                         "1.16.2",
-                        "1.16.3",
-                        "1.16.4",
-                        "1.16.5",
-                        "1.17",
-                        "1.17.1",
-                        "1.18",
-                        "1.18.1",
-                        "1.18.2",
-                        "1.19",
-                        "1.19.1",
-                        "1.19.2",
-                        "1.19.3",
-                        "1.19.4",
-                        "1.20",
-                        "1.20.1",
-                        "1.20.2",
-                        "1.20.3",
-                        "1.20.4",
-                        "1.20.5",
-                        "1.20.6",
-                        "1.21",
-                        "1.21.1",
-                        "1.21.10",
-                        "1.21.11",
-                        "1.21.2",
-                        "1.21.3",
-                        "1.21.4",
-                        "1.21.5",
-                        "1.21.6",
-                        "1.21.7",
-                        "1.21.8",
-                        "1.21.9",
-                        "26.1",
-                        "26.1.1",
-                        "26.1.2",
-                        "26.2",
-                        "26.3"
+                        "1.16",
+                        "1.15.2",
+                        "1.15.1",
+                        "1.15",
+                        "1.14.4",
+                        "1.14.3",
+                        "1.14.2",
+                        "1.14.1",
+                        "1.14",
+                        "1.13.2",
+                        "1.13.1",
+                        "1.13",
+                        "1.12.2"
                     ],
                     "loaders": [
                         "iris",
                         "optifine"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/t4YRxQug/MakeUp-UltraFast-9.6.zip",
-                    "id": "t4YRxQug",
+                    "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
+                    "id": "lmC9ppNR",
                     "parent_id": "izsIPI7a",
                     "hashes": {
-                        "sha512": "fa7af14ac14bd77bc1c5d8abf5243e9f3dae08777272790de62b9f388db2f5383f8b00c61da358a356a43635afb7cab80ea7196ffd3a97e22d3184b76e9f3fd3",
-                        "sha1": "e2a930f1ffb7ca6a56cf466c13c9e36193425a38"
+                        "sha512": "a44b5d1fc74d62aae61b91c76ee84d2213547586b79119ab84926b78e30cafd01ed7ded3451f478fd1634f2e7026e839b828a4eb197ccf4408f599d23dc2dce4",
+                        "sha1": "a9c8a6e6282baa102002a59a848430346ea81996"
                     },
                     "required_dependencies": [],
-                    "size": 406830,
-                    "date_published": "2026-10-19T23:41:30.199784Z"
+                    "size": 406863,
+                    "date_published": "2026-11-28T21:54:55.445411Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "MakeUp-UltraFast-9.6.zip",
+                    "file_name": "MakeUp-UltraFast-9.6b.zip",
                     "mc_versions": [
                         "26.1",
                         "26.1.1",
@@ -2267,16 +2267,16 @@
                         "26.2"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9262/57/MakeUp-UltraFast-9.6.zip",
-                    "id": "9262057",
+                    "url": "https://edge.forgecdn.net/files/9878/238/MakeUp-UltraFast-9.6b.zip",
+                    "id": "9878238",
                     "parent_id": "431203",
                     "hashes": {
-                        "sha1": "e2a930f1ffb7ca6a56cf466c13c9e36193425a38",
-                        "md5": "af9d9438ef310e24e4075a184b1e0f03"
+                        "sha1": "a9c8a6e6282baa102002a59a848430346ea81996",
+                        "md5": "83936dea245ce85ec13e74e9e51c963f"
                     },
                     "required_dependencies": [],
-                    "size": 406830,
-                    "date_published": "2026-10-19T23:51:47.497Z"
+                    "size": 406863,
+                    "date_published": "2026-11-28T21:59:55.750Z"
                 }
             ]
         },
@@ -2550,6 +2550,7 @@
                 "curseforge": "630104",
                 "modrinth": "51shyZVL"
             },
+            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "modrinth",
@@ -2691,7 +2692,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "NoChatReports-FABRIC-MC26.2-v2.20.4.jar",
+                    "file_name": "NoChatReports-FABRIC-MC26.2-v2.20.5.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2699,18 +2700,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/N4NYPVVF/NoChatReports-FABRIC-MC26.2-v2.20.4.jar",
-                    "id": "N4NYPVVF",
+                    "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/HHDjKcBs/NoChatReports-FABRIC-MC26.2-v2.20.5.jar",
+                    "id": "HHDjKcBs",
                     "parent_id": "qQyHxfxd",
                     "hashes": {
-                        "sha512": "dbbba92019917c6999593ff10ba94894cf293ac534ed776f876b22be20a6f5ff4ece832f65a16da927ffb809b69c4c7ebcac47ce06ee031442648b2376b7a5af",
-                        "sha1": "d39a4d73d2b2c43f4a774185bcb5822234b23eb9"
+                        "sha512": "ea0e0cf1452c9bbc5ad2621a035ee432015b75dc2841596850fd9816b0f7d83748c74081db558ff913bb299862c4f6bfa396b6ce94c13fe95c139645f31e65da",
+                        "sha1": "0ae35b482eec67e92f8c1d282d0bf986162fd474"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 226429,
-                    "date_published": "2026-11-19T20:02:25.672020Z"
+                    "size": 226061,
+                    "date_published": "2026-11-20T16:50:23.534273Z"
                 },
                 {
                     "type": "curseforge",
@@ -2861,7 +2862,7 @@
                 "modrinth": "obe"
             },
             "name": {
-                "curseforge": "Optimized Block Entities",
+                "curseforge": "Optimized Block Entities [OBE]",
                 "modrinth": "Optimized Block Entities [OBE]"
             },
             "id": {
@@ -2871,7 +2872,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "obe+26.2-1.2.13.jar",
+                    "file_name": "obe+26.2-1.2.16.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2880,22 +2881,22 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/5urtqvzR/obe+26.2-1.2.13.jar",
-                    "id": "5urtqvzR",
+                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/dNFMaXTO/obe+26.2-1.2.16.jar",
+                    "id": "dNFMaXTO",
                     "parent_id": "AtOSAunf",
                     "hashes": {
-                        "sha512": "034145b7035a609e5772a7026fdd5b5872ae99f87b2744752eabfaa6db937bed3f7e754d80538772b930eb807101ef04db77fa4deff0e3ef3597f91a838730f3",
-                        "sha1": "21fff7888b53afa7b8ff109de3834c92c26e943a"
+                        "sha512": "935c2c4879e3ac73db9a185e8fdabdc231fe33c5ad74808d65788684c8556e8f7144800114f5ff55acee27cace8e108d518e9b725aa68d782b32ad5c10b97def",
+                        "sha1": "008df063c6d9e5d99dfb9a107375981fa5aff4bc"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 252846,
-                    "date_published": "2026-11-19T18:03:10.788628Z"
+                    "size": 255317,
+                    "date_published": "2026-11-26T21:56:46.356583Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "obe-26.2-1.2.13.jar",
+                    "file_name": "obe-26.2-1.2.16.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2904,18 +2905,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9703/516/obe-26.2-1.2.13.jar",
-                    "id": "9703516",
+                    "url": "https://edge.forgecdn.net/files/9836/822/obe-26.2-1.2.16.jar",
+                    "id": "9836822",
                     "parent_id": "1575743",
                     "hashes": {
-                        "sha1": "21fff7888b53afa7b8ff109de3834c92c26e943a",
-                        "md5": "08445fbba810f8d6428c8b70dc603273"
+                        "sha1": "008df063c6d9e5d99dfb9a107375981fa5aff4bc",
+                        "md5": "1958900fba00827526ed7022422b067d"
                     },
                     "required_dependencies": [
                         "306612"
                     ],
-                    "size": 252846,
-                    "date_published": "2026-11-19T18:03:11.690Z"
+                    "size": 255317,
+                    "date_published": "2026-11-26T21:56:46.993Z"
                 }
             ]
         },
@@ -3841,7 +3842,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SBO-0.7.2-beta.3+26.2-fabric.jar",
+                    "file_name": "SBO-0.8.1-beta.1+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3849,19 +3850,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/9lBqVbQF/versions/VYPMacEX/SBO-0.7.2-beta.3+26.2-fabric.jar",
-                    "id": "VYPMacEX",
+                    "url": "https://cdn.modrinth.com/data/9lBqVbQF/versions/bPmVaOBD/SBO-0.8.1-beta.1+26.2-fabric.jar",
+                    "id": "bPmVaOBD",
                     "parent_id": "9lBqVbQF",
                     "hashes": {
-                        "sha512": "a7682295868f6332680829d77b7773b137b7ed72facc531be8de9c73427ed23f4055dc1a18fcf796abeea4a034f55bcef2ce76a51140e782c53629a9799989e8",
-                        "sha1": "3b7e855d9aeb2cbff4272ca1749a62ee65269140"
+                        "sha512": "dc83bf16316c3137a2734a962c4c52a0a7a98f3008bca555ff443f18b906363143573a0e4c0cfe194d0d3cf691da20bc1d1f7c5aafdeffa47ef506bd2a8895c1",
+                        "sha1": "6c1eea12f9f540ee54fa84b631d589d7ea878b96"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
                         "Ha28R6CL"
                     ],
-                    "size": 7011564,
-                    "date_published": "2026-11-09T10:45:00.440485Z"
+                    "size": 8102320,
+                    "date_published": "2026-11-29T15:53:17.748369Z"
                 }
             ]
         },
@@ -3952,6 +3953,7 @@
                 "curseforge": "394468",
                 "modrinth": "AANobbMI"
             },
+            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "modrinth",
@@ -4016,6 +4018,7 @@
                 "modrinth": "PtjYWJkn",
                 "curseforge": "447673"
             },
+            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "modrinth",
@@ -4157,27 +4160,27 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Sophie's Enchants V2.3.1.zip",
+                    "file_name": "Sophie's Enchants V2.3.2.zip",
                     "mc_versions": [
-                        "26.3",
-                        "26.2"
+                        "26.2",
+                        "26.3"
                     ],
                     "loaders": [
                         "minecraft"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/XBG9JHVh/versions/z9dc0k23/Sophie's Enchants V2.3.1.zip",
-                    "id": "z9dc0k23",
+                    "url": "https://cdn.modrinth.com/data/XBG9JHVh/versions/EX7PlHk8/Sophie's Enchants V2.3.2.zip",
+                    "id": "EX7PlHk8",
                     "parent_id": "XBG9JHVh",
                     "hashes": {
-                        "sha512": "fdded4696c24da21d38556d6dcd577913b59a0264ad100636622f2cf405669eef87ba4d6be66dab70ae101cd86e4a59de7066986a46f433b5286ab74d584d6ae",
-                        "sha1": "bb2e51eddc3ab1c0dc65001f33bdfc7c3ac60a7d"
+                        "sha512": "97df982f4ca82d87da919383892b46c020c50730fa2475657507196a7c189c3f5ddf8cfced9a0eacd5b6477a55d578131da6ecf19356ce5370a9c7825d0262f2",
+                        "sha1": "e113c0a26c3b3bd2a00681baef78559a4f9bdbe2"
                     },
                     "required_dependencies": [
                         "fc4wBpRx"
                     ],
-                    "size": 642005,
-                    "date_published": "2026-11-10T08:24:59.216309Z"
+                    "size": 645807,
+                    "date_published": "2026-11-24T17:20:19.430938Z"
                 }
             ]
         },
@@ -4200,7 +4203,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "stella-1.0.6+26.2.jar",
+                    "file_name": "stella-1.0.7+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4208,16 +4211,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/ZSWJelST/versions/b6oorMUh/stella-1.0.6+26.2.jar",
-                    "id": "b6oorMUh",
+                    "url": "https://cdn.modrinth.com/data/ZSWJelST/versions/GQVroqJM/stella-1.0.7+26.2.jar",
+                    "id": "GQVroqJM",
                     "parent_id": "ZSWJelST",
                     "hashes": {
-                        "sha512": "5e5b606b51095def4cf776c09670841511d80c12653e8fdaf821e6cdfda7d5db1cffc984a3cb51d28248e06af204db68a6721674ed76ec28777c7d30a107ee4f",
-                        "sha1": "f6b396b95e6a488f61dc5e766574f38159cfe6c4"
+                        "sha512": "ffb2fc68417c51105a19592489f70518ad45011d3d9f65175582af1cd1b0e85d454eef797c0834338e998d344a94f2458251600d5242346e55941e8aac802eb4",
+                        "sha1": "f2ff963beb7f0d547b72534eb61e0df3c36a9876"
                     },
                     "required_dependencies": [],
-                    "size": 7213746,
-                    "date_published": "2026-09-27T00:14:49.294824Z"
+                    "size": 7919344,
+                    "date_published": "2026-11-22T18:49:20.639195Z"
                 }
             ]
         },
@@ -4476,7 +4479,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "zoomify-2.17.0+mc26.2-universal.jar",
+                    "file_name": "zoomify-2.17.1+mc26.2-universal.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4485,25 +4488,25 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/D64cvU6G/zoomify-2.17.0+mc26.2-universal.jar",
-                    "id": "D64cvU6G",
+                    "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/INgItMa5/zoomify-2.17.1+mc26.2-universal.jar",
+                    "id": "INgItMa5",
                     "parent_id": "w7ThoJFB",
                     "hashes": {
-                        "sha512": "0367a44c0cfe0b81e210057cd4464275a34d1dac4653b58facb084c36d5770551fb9f474af69ce05c6f8109be837304ccf6c9dfa83d752de5037bb99fdc54eb3",
-                        "sha1": "e357d25ee231b6da05393f96baa2b8d76439565a"
+                        "sha512": "27a547e5c5af3bfe2090c3e7a08217182d23c6a156c7efe54d4ca662e3dd227e857bce99206a2cb9df2a5db62a35f9ca42f84e0e54e03c3b70c400f6418c7625",
+                        "sha1": "fb904de1ba33ed1382bf72b1c00c08aec96c89cc"
                     },
                     "required_dependencies": [
-                        "1eAoo2KR",
                         "Ha28R6CL",
+                        "1eAoo2KR",
                         "1vrSzlao",
                         "P7dR8mSH"
                     ],
-                    "size": 579144,
-                    "date_published": "2026-10-08T12:59:28.951534Z"
+                    "size": 580468,
+                    "date_published": "2026-11-26T20:08:04.675375Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "zoomify-2.17.0+mc26.2-universal.jar",
+                    "file_name": "zoomify-2.17.1-mc26.2-universal.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4512,21 +4515,21 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9098/299/zoomify-2.17.0+mc26.2-universal.jar",
-                    "id": "9098299",
+                    "url": "https://edge.forgecdn.net/files/9833/306/zoomify-2.17.1-mc26.2-universal.jar",
+                    "id": "9833306",
                     "parent_id": "574741",
                     "hashes": {
-                        "sha1": "e357d25ee231b6da05393f96baa2b8d76439565a",
-                        "md5": "dd1bf408a77554d4dcfe70c4638b682a"
+                        "sha1": "fb904de1ba33ed1382bf72b1c00c08aec96c89cc",
+                        "md5": "c8c6f17602c229ba1dfd1f28512b1a11"
                     },
                     "required_dependencies": [
-                        "1244682",
-                        "667299",
                         "306612",
-                        "308769"
+                        "1244682",
+                        "308769",
+                        "667299"
                     ],
-                    "size": 579144,
-                    "date_published": "2026-10-08T12:59:27.953Z"
+                    "size": 580468,
+                    "date_published": "2026-11-26T20:08:05.713Z"
                 }
             ]
         },
