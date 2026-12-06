@@ -13,13 +13,13 @@
     "curseForgeHash": 3215655966,
     "modrinthHash": "d578e9e067c8f598bb5eee60b8a1d575edbbcfdf"
   },
-  "AsyncParticles-26.2.2.13-26.2.jar": {
-    "jarName": "AsyncParticles-26.2.2.13-26.2.jar",
+  "AsyncParticles-26.2.2.14-26.2.jar": {
+    "jarName": "AsyncParticles-26.2.2.14-26.2.jar",
     "modId": "asyncparticles",
     "name": "AsyncParticles",
-    "version": "26.2.2.13",
-    "curseForgeHash": 1822462105,
-    "modrinthHash": "8429eec635aa49cfe55861a6a90f4729b7f4a18b"
+    "version": "26.2.2.14",
+    "curseForgeHash": 953933333,
+    "modrinthHash": "40a8cc21a976e30409d79144d181cd9f974ad0f4"
   },
   "authme-fabric-9.3.0+26.2.jar": {
     "jarName": "authme-fabric-9.3.0+26.2.jar",
@@ -149,21 +149,21 @@
     "curseForgeHash": 21449856,
     "modrinthHash": "4dc4395072d3f0b239c918ec20949ef443a97439"
   },
-  "fabric-api-0.161.0+26.2.jar": {
-    "jarName": "fabric-api-0.161.0+26.2.jar",
+  "fabric-api-0.161.1+26.2.jar": {
+    "jarName": "fabric-api-0.161.1+26.2.jar",
     "modId": "fabric-api",
     "name": "Fabric API",
-    "version": "0.161.0+26.2",
-    "curseForgeHash": 1753608881,
-    "modrinthHash": "332da34ebb72171e603a0c538de17f4c54ea9e29"
+    "version": "0.161.1+26.2",
+    "curseForgeHash": 2222605881,
+    "modrinthHash": "e9103a5da4ab3848d7b881c19b42ef6750cc6679"
   },
-  "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar": {
-    "jarName": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+  "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar": {
+    "jarName": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
     "modId": "fabric-language-kotlin",
     "name": "Fabric Language Kotlin",
-    "version": "1.14.2+kotlin.2.4.21",
-    "curseForgeHash": 2797485128,
-    "modrinthHash": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0"
+    "version": "1.14.4+kotlin.2.5.0",
+    "curseForgeHash": 3598486958,
+    "modrinthHash": "0f6486d270a42d8004139b593fee2367756a3b2b"
   },
   "FastServerPings-1.1.5+26.4.jar": {
     "jarName": "FastServerPings-1.1.5+26.4.jar",
@@ -173,13 +173,13 @@
     "curseForgeHash": 568794298,
     "modrinthHash": "988643a387adbdd5d636afcb38417c91c32eba24"
   },
-  "Feesh-1.18.3+26.2-fabric.jar": {
-    "jarName": "Feesh-1.18.3+26.2-fabric.jar",
+  "Feesh-1.19.0+26.2-fabric.jar": {
+    "jarName": "Feesh-1.19.0+26.2-fabric.jar",
     "modId": "feesh",
     "name": "Feesh",
-    "version": "1.18.3",
-    "curseForgeHash": 3258792874,
-    "modrinthHash": "93b5c60e65e4e3aae71d93a3e26e277390bd444f"
+    "version": "1.19.0",
+    "curseForgeHash": 4102703097,
+    "modrinthHash": "6d5e1cb51f40f0b62784deb6b76ddb667e5114f3"
   },
   "ferritecore-9.0.0-fabric.jar": {
     "jarName": "ferritecore-9.0.0-fabric.jar",
@@ -261,13 +261,13 @@
     "curseForgeHash": 1540070150,
     "modrinthHash": "31af556cb7e7cdcceae1ffaf174dc955920fe0a4"
   },
-  "modernfix-5.27.19-build.2.jar": {
-    "jarName": "modernfix-5.27.19-build.2.jar",
+  "modernfix-5.27.21-build.1.jar": {
+    "jarName": "modernfix-5.27.21-build.1.jar",
     "modId": "modernfix",
     "name": "ModernFix",
-    "version": "5.27.19-build.2",
-    "curseForgeHash": 1823221177,
-    "modrinthHash": "a14d2ba0fd0d56d12d48bb9f1c44fd3d345bf5e2"
+    "version": "5.27.21-build.1",
+    "curseForgeHash": 2450978582,
+    "modrinthHash": "3c0af7b7fc7728667ef190b998adf26828a1bab6"
   },
   "modernwarpmenu-0.2.4+26.2.jar": {
     "jarName": "modernwarpmenu-0.2.4+26.2.jar",
@@ -317,13 +317,13 @@
     "curseForgeHash": 3224961929,
     "modrinthHash": "f23ae55e918bf2a8276e5f28f2eb2fce3dc2e2e4"
   },
-  "obe-26.2-1.2.16.jar": {
-    "jarName": "obe-26.2-1.2.16.jar",
+  "obe+26.2-1.2.17.jar": {
+    "jarName": "obe+26.2-1.2.17.jar",
     "modId": "obe",
     "name": "Optimized block entities",
-    "version": "1.2.16",
-    "curseForgeHash": 1523935232,
-    "modrinthHash": "008df063c6d9e5d99dfb9a107375981fa5aff4bc"
+    "version": "1.2.17",
+    "curseForgeHash": 88308491,
+    "modrinthHash": "2a49d537493b28e6195bc8f59e8cc540a47777a1"
   },
   "Odin-0.3.6.jar": {
     "jarName": "Odin-0.3.6.jar",
@@ -373,13 +373,13 @@
     "curseForgeHash": 600247438,
     "modrinthHash": "99b57ccc1d4323c4ef71887828dac25ce4ce2103"
   },
-  "reliable-recipe-viewer-8.11.3-26.2-fabric.jar": {
-    "jarName": "reliable-recipe-viewer-8.11.3-26.2-fabric.jar",
+  "reliable-recipe-viewer-9.0.1-26.2-fabric.jar": {
+    "jarName": "reliable-recipe-viewer-9.0.1-26.2-fabric.jar",
     "modId": "rrv",
     "name": "Reliable Recipe Viewer (RRV)",
-    "version": "8.11.3+26.2",
-    "curseForgeHash": 1288190849,
-    "modrinthHash": "da102d63f3f80676cb58514e41db9d6ddc40801b"
+    "version": "9.0.1+26.2",
+    "curseForgeHash": 4121996980,
+    "modrinthHash": "e257bb084c3d7bf6b25b19d1e09c663777aeb8d0"
   },
   "rpc-1.3.0+26.1-26.3-fabric.jar": {
     "jarName": "rpc-1.3.0+26.1-26.3-fabric.jar",
@@ -389,13 +389,13 @@
     "curseForgeHash": 10927899,
     "modrinthHash": "2cf605e16b6c5483a73c20e4893f741d36219d99"
   },
-  "SBO-0.8.1-beta.3+26.2-fabric.jar": {
-    "jarName": "SBO-0.8.1-beta.3+26.2-fabric.jar",
+  "SBO-0.8.1-beta.4+26.2-fabric.jar": {
+    "jarName": "SBO-0.8.1-beta.4+26.2-fabric.jar",
     "modId": "sbo",
     "name": "SBO",
-    "version": "0.8.1-beta.3",
-    "curseForgeHash": 1174002739,
-    "modrinthHash": "a0793da448dd2eb0fe86fc35b09067d59fd7710c"
+    "version": "0.8.1-beta.4",
+    "curseForgeHash": 2580946987,
+    "modrinthHash": "eb73b32d9fc77ad6747849a8e563756ba81fed88"
   },
   "scaleme-3.3.2+26.2.jar": {
     "jarName": "scaleme-3.3.2+26.2.jar",
@@ -453,29 +453,29 @@
     "curseForgeHash": 3245020701,
     "modrinthHash": "1af3624a3799c5d0a13a56d88ce5bf92ca6aef4a"
   },
-  "SkyHanni-9.6.0-mc26.2.jar": {
-    "jarName": "SkyHanni-9.6.0-mc26.2.jar",
+  "SkyHanni-9.7.0-mc26.2.jar": {
+    "jarName": "SkyHanni-9.7.0-mc26.2.jar",
     "modId": "skyhanni",
     "name": "SkyHanni",
-    "version": "9.6.0",
-    "curseForgeHash": 1903309782,
-    "modrinthHash": "2f85054f7be02bf88caeab3fb8126b398f999d19"
+    "version": "9.7.0",
+    "curseForgeHash": 350414307,
+    "modrinthHash": "0327a909ce0ebf1c45a6d4a387d0f3686c6ff340"
   },
-  "SkyOcean-1.18.2-26.2.jar": {
-    "jarName": "SkyOcean-1.18.2-26.2.jar",
+  "SkyOcean-1.19.0-26.2.jar": {
+    "jarName": "SkyOcean-1.19.0-26.2.jar",
     "modId": "skyocean",
     "name": "SkyOcean",
-    "version": "1.18.2",
-    "curseForgeHash": 3646649728,
-    "modrinthHash": "4f4dedd4d01a06e2e08e94db1ef1e24ab720aca2"
+    "version": "1.19.0",
+    "curseForgeHash": 2972557324,
+    "modrinthHash": "e44efd222ada94cc37468bc5bbbc70e37c8b1058"
   },
-  "skyrecipes-0.6.0-26.2.jar": {
-    "jarName": "skyrecipes-0.6.0-26.2.jar",
+  "skyrecipes-0.6.2+26.2.jar": {
+    "jarName": "skyrecipes-0.6.2+26.2.jar",
     "modId": "skyrecipes",
     "name": "SkyRecipes",
-    "version": "0.6.0",
-    "curseForgeHash": 1053741823,
-    "modrinthHash": "9bb8a99fb105f4585b06fb8eeaced36814811b2e"
+    "version": "0.6.2",
+    "curseForgeHash": 988591592,
+    "modrinthHash": "a57f2fe69eee971b2c8957a704d67eb681fe643f"
   },
   "sodium-extra-fabric-0.9.5+mc26.2.jar": {
     "jarName": "sodium-extra-fabric-0.9.5+mc26.2.jar",
