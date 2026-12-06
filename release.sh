@@ -41,7 +41,7 @@ PACK_DIR_NAME="SkyBlock_Enhanced"
 # │     export JENKINS_BUILD_TOKEN=...    (job's "Trigger builds remotely")   │
 # │ The script reads those env vars if the vars below are left blank.         │
 # └──────────────────────────────────────────────────────────────────────────┘
-JENKINS_URL="https://jenkins.home.lab"        # base URL, no trailing slash
+JENKINS_URL="https://jenkins.kdhub.dev"        # base URL, no trailing slash
 JENKINS_JOB="modpack-publish"                  # the job name
 JENKINS_USER="KD1"           # your Jenkins login
 JENKINS_API_TOKEN="${JENKINS_API_TOKEN:-}"     # from env by default
