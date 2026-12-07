@@ -1013,7 +1013,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "skyrecipes-0.6.2+26.2.jar",
+                    "file_name": "skyrecipes-0.6.3+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1021,23 +1021,23 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/Q7VEfkvq/versions/i48rXN0T/skyrecipes-0.6.2+26.2.jar",
-                    "id": "i48rXN0T",
+                    "url": "https://cdn.modrinth.com/data/Q7VEfkvq/versions/JQ0AMBt3/skyrecipes-0.6.3+26.2.jar",
+                    "id": "JQ0AMBt3",
                     "parent_id": "Q7VEfkvq",
                     "hashes": {
-                        "sha512": "88361f00de063941ce418fb93146bbf5dc7adfef4fb63bd60d06a2693813bb6c3ef5f78e651cde1a2652c4d4e4b616975cb1f73e0a8f172ac2d0eee8d79b5e05",
-                        "sha1": "a57f2fe69eee971b2c8957a704d67eb681fe643f"
+                        "sha512": "75c7065818d27d9a2e8e25d8e93a1c9b6301ad9a3bc684a48973897d2b003eab94d5b9d968420928c0757adec79e374b7ac274127d6dfee7402c5a3613df9b15",
+                        "sha1": "9056876f557cdb542ca1dbec122f68bb434a1ba4"
                     },
                     "required_dependencies": [
-                        "5VolwT6c",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "5VolwT6c"
                     ],
-                    "size": 1053188,
-                    "date_published": "2026-12-05T10:40:27.573796Z"
+                    "size": 1053541,
+                    "date_published": "2026-12-07T13:44:50.000069Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "skyrecipes-0.6.2-26.2.jar",
+                    "file_name": "skyrecipes-0.6.3-26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1045,19 +1045,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/10054/159/skyrecipes-0.6.2-26.2.jar",
-                    "id": "10054159",
+                    "url": "https://edge.forgecdn.net/files/10113/827/skyrecipes-0.6.3-26.2.jar",
+                    "id": "10113827",
                     "parent_id": "1609874",
                     "hashes": {
-                        "sha1": "a57f2fe69eee971b2c8957a704d67eb681fe643f",
-                        "md5": "8c5d405301f820c56e1812b02ff6a1f9"
+                        "sha1": "9056876f557cdb542ca1dbec122f68bb434a1ba4",
+                        "md5": "807c18e6447d23c6036742faa8a2e75f"
                     },
                     "required_dependencies": [
-                        "1422317",
-                        "306612"
+                        "306612",
+                        "1422317"
                     ],
-                    "size": 1053188,
-                    "date_published": "2026-12-05T10:40:27.493Z"
+                    "size": 1053541,
+                    "date_published": "2026-12-07T13:44:50.507Z"
                 }
             ]
         },
@@ -3645,7 +3645,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SkyHanni-9.7.0-mc26.2.jar",
+                    "file_name": "SkyHanni-9.8.0-mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3653,20 +3653,20 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/INaAZOMt/SkyHanni-9.7.0-mc26.2.jar",
-                    "id": "INaAZOMt",
+                    "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/iZCjBtg3/SkyHanni-9.8.0-mc26.2.jar",
+                    "id": "iZCjBtg3",
                     "parent_id": "byNkmv5G",
                     "hashes": {
-                        "sha512": "62a54b2c38e70412578913662fde30cc032b697e2e91b7bedcf83c210faa1ff31e8262dc55864812d6718ee37bd103b8b5aa9d96054bfc5af1f3ef600edcbd4c",
-                        "sha1": "0327a909ce0ebf1c45a6d4a387d0f3686c6ff340"
+                        "sha512": "d19b307ab307fe6361b642a58c6253a9023f13027798a4748c8f521d498af1e6955cefa1d97970a883902bf6f2a42dcb00d4f1a99cfd6693fdb372b4b237da51",
+                        "sha1": "18a72a75f79f597c1d63d9dbbf398ffe48cf5089"
                     },
                     "required_dependencies": [
+                        "1A2mKfBx",
                         "Ha28R6CL",
-                        "P7dR8mSH",
-                        "1A2mKfBx"
+                        "P7dR8mSH"
                     ],
-                    "size": 29675097,
-                    "date_published": "2026-12-05T15:19:51.555756Z"
+                    "size": 29569600,
+                    "date_published": "2026-12-06T22:25:36.782988Z"
                 }
             ]
         },
