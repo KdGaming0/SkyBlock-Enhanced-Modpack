@@ -453,13 +453,13 @@
     "curseForgeHash": 3245020701,
     "modrinthHash": "1af3624a3799c5d0a13a56d88ce5bf92ca6aef4a"
   },
-  "SkyHanni-9.7.0-mc26.2.jar": {
-    "jarName": "SkyHanni-9.7.0-mc26.2.jar",
+  "SkyHanni-9.8.0-mc26.2.jar": {
+    "jarName": "SkyHanni-9.8.0-mc26.2.jar",
     "modId": "skyhanni",
     "name": "SkyHanni",
-    "version": "9.7.0",
-    "curseForgeHash": 350414307,
-    "modrinthHash": "0327a909ce0ebf1c45a6d4a387d0f3686c6ff340"
+    "version": "9.8.0",
+    "curseForgeHash": 4081079133,
+    "modrinthHash": "18a72a75f79f597c1d63d9dbbf398ffe48cf5089"
   },
   "SkyOcean-1.19.0-26.2.jar": {
     "jarName": "SkyOcean-1.19.0-26.2.jar",
@@ -469,13 +469,13 @@
     "curseForgeHash": 2972557324,
     "modrinthHash": "e44efd222ada94cc37468bc5bbbc70e37c8b1058"
   },
-  "skyrecipes-0.6.2+26.2.jar": {
-    "jarName": "skyrecipes-0.6.2+26.2.jar",
+  "skyrecipes-0.6.3-26.2.jar": {
+    "jarName": "skyrecipes-0.6.3-26.2.jar",
     "modId": "skyrecipes",
     "name": "SkyRecipes",
-    "version": "0.6.2",
-    "curseForgeHash": 988591592,
-    "modrinthHash": "a57f2fe69eee971b2c8957a704d67eb681fe643f"
+    "version": "0.6.3",
+    "curseForgeHash": 1483793669,
+    "modrinthHash": "9056876f557cdb542ca1dbec122f68bb434a1ba4"
   },
   "sodium-extra-fabric-0.9.5+mc26.2.jar": {
     "jarName": "sodium-extra-fabric-0.9.5+mc26.2.jar",
