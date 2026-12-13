@@ -1566,7 +1566,8 @@
                         "26.1.1",
                         "26.1.2",
                         "26.2",
-                        "26.3"
+                        "26.3",
+                        "26.4"
                     ],
                     "loaders": [
                         "fabric"
@@ -2371,7 +2372,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "modmenu-20.0.4.jar",
+                    "file_name": "modmenu-20.0.5.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2380,23 +2381,23 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6Y7arWuG/modmenu-20.0.4.jar",
-                    "id": "6Y7arWuG",
+                    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/tYTaNv6M/modmenu-20.0.5.jar",
+                    "id": "tYTaNv6M",
                     "parent_id": "mOgUt4GM",
                     "hashes": {
-                        "sha512": "00bb958327190bc82955491e1df1b92ba09c67c79805ef6fd3244f3fdb79570c6110476cf2b916fe44ddb67fae845b31227110059ea24f8acc6e53df9992ccb0",
-                        "sha1": "b61cf1b1308149a4d5c220ac6854210a415a05c4"
+                        "sha512": "2b33d7977575428211a9ed9c9a26da68e862475d2e3ba6439758557cd9579c48672549a721b4978e953b5ab420cc1fc9de84642f71ef5e4bbd2d97b56fa72a5f",
+                        "sha1": "969992457c8ab4aeca8fa8a3bff5391c39cc277a"
                     },
                     "required_dependencies": [
-                        "eXts2L7r",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "eXts2L7r"
                     ],
-                    "size": 858881,
-                    "date_published": "2026-11-30T07:59:57.753788Z"
+                    "size": 858928,
+                    "date_published": "2026-12-10T06:55:36.032367Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "modmenu-20.0.4.jar",
+                    "file_name": "modmenu-20.0.5.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2405,19 +2406,19 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9927/914/modmenu-20.0.4.jar",
-                    "id": "9927914",
+                    "url": "https://edge.forgecdn.net/files/10183/812/modmenu-20.0.5.jar",
+                    "id": "10183812",
                     "parent_id": "308702",
                     "hashes": {
-                        "sha1": "b61cf1b1308149a4d5c220ac6854210a415a05c4",
-                        "md5": "fb51b39760ccea810e8cbb93982df151"
+                        "sha1": "969992457c8ab4aeca8fa8a3bff5391c39cc277a",
+                        "md5": "48f1b124f9875316105d8b233e46133f"
                     },
                     "required_dependencies": [
-                        "306612",
-                        "1037459"
+                        "1037459",
+                        "306612"
                     ],
-                    "size": 858881,
-                    "date_published": "2026-11-30T07:59:59.503Z"
+                    "size": 858928,
+                    "date_published": "2026-12-10T06:55:37.330Z"
                 }
             ]
         },
@@ -2510,7 +2511,7 @@
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "modernfix-5.27.19-build.2.jar",
+                    "file_name": "modernfix-5.27.21-build.1.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2518,16 +2519,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8973/656/modernfix-5.27.19-build.2.jar",
-                    "id": "8973656",
+                    "url": "https://edge.forgecdn.net/files/10183/740/modernfix-5.27.21-build.1.jar",
+                    "id": "10183740",
                     "parent_id": "1367508",
                     "hashes": {
-                        "sha1": "a14d2ba0fd0d56d12d48bb9f1c44fd3d345bf5e2",
-                        "md5": "270d0af963ca6869081d1e447304c80a"
+                        "sha1": "3c0af7b7fc7728667ef190b998adf26828a1bab6",
+                        "md5": "662d56d75de45783e4eb6fdceaba73f6"
                     },
                     "required_dependencies": [],
-                    "size": 1173963,
-                    "date_published": "2026-09-25T17:12:59.707Z"
+                    "size": 1173968,
+                    "date_published": "2026-12-10T06:47:58.970Z"
                 }
             ]
         },
@@ -2627,7 +2628,8 @@
                         "26.1.1",
                         "26.1.2",
                         "26.2",
-                        "26.3"
+                        "26.3",
+                        "26.4"
                     ],
                     "loaders": [
                         "fabric"
@@ -3072,7 +3074,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "reliable-recipe-viewer-9.0.2+26.2-fabric.jar",
+                    "file_name": "reliable-recipe-viewer-9.0.4+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3080,22 +3082,22 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/5VolwT6c/versions/3CpZ48CQ/reliable-recipe-viewer-9.0.2+26.2-fabric.jar",
-                    "id": "3CpZ48CQ",
+                    "url": "https://cdn.modrinth.com/data/5VolwT6c/versions/DUkGGw6P/reliable-recipe-viewer-9.0.4+26.2-fabric.jar",
+                    "id": "DUkGGw6P",
                     "parent_id": "5VolwT6c",
                     "hashes": {
-                        "sha512": "b3c675de70b144432cedd3109a748940a6fee26eb46ad79109a5b0efc763632beb2b0502244c38566b5a0d34961b1c1291e354ea9f8f999c15c94bd12677c087",
-                        "sha1": "c8e5bae1b4c06247655fe78a0ffccf28fcc5074f"
+                        "sha512": "3c8090ba51c3e171b6d03eb6b0ddc6bce6038ff3b4ca91e8c4fac8cf1077e3f41ba824c0fbe1362cbe4c5a77bf091c90c302e7f65f9e5d5d3669c0c15d937da1",
+                        "sha1": "b9ebb5483432aa861fa701dd430945bd024a8d2c"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 859454,
-                    "date_published": "2026-12-08T03:29:10.535878Z"
+                    "size": 859539,
+                    "date_published": "2026-12-11T17:22:28.539374Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "reliable-recipe-viewer-9.0.2-26.2-fabric.jar",
+                    "file_name": "reliable-recipe-viewer-9.0.4-26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3103,18 +3105,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10127/796/reliable-recipe-viewer-9.0.2-26.2-fabric.jar",
-                    "id": "10127796",
+                    "url": "https://edge.forgecdn.net/files/10220/928/reliable-recipe-viewer-9.0.4-26.2-fabric.jar",
+                    "id": "10220928",
                     "parent_id": "1422317",
                     "hashes": {
-                        "sha1": "c8e5bae1b4c06247655fe78a0ffccf28fcc5074f",
-                        "md5": "cc0e945ec2ac00ec181ea1b846950438"
+                        "sha1": "b9ebb5483432aa861fa701dd430945bd024a8d2c",
+                        "md5": "c4fe40beb04da08d1b8f6c504ceb85ac"
                     },
                     "required_dependencies": [
                         "306612"
                     ],
-                    "size": 859454,
-                    "date_published": "2026-12-08T03:29:24.670Z"
+                    "size": 859539,
+                    "date_published": "2026-12-11T17:22:29.487Z"
                 }
             ]
         },
@@ -3416,7 +3418,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "skinlayers3d-fabric-1.11.4-mc26.2.jar",
+                    "file_name": "skinlayers3d-fabric-1.12.0-mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3424,22 +3426,22 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/w5Ondgft/skinlayers3d-fabric-1.11.4-mc26.2.jar",
-                    "id": "w5Ondgft",
+                    "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/BbFGRqfa/skinlayers3d-fabric-1.12.0-mc26.2.jar",
+                    "id": "BbFGRqfa",
                     "parent_id": "zV5r3pPn",
                     "hashes": {
-                        "sha512": "5af43c15abf07fb9792a86908ee213d388b611763ec2ec5c15bda695800fae3b07bba68cfe95abb360d427e0f2553d31a338057e8d76d15e6ee3ccf10bd92428",
-                        "sha1": "cf9125ed01ef2bb0b49c6e58f0d31a68630a3de3"
+                        "sha512": "4f0533958f9416e2001823c6b5f2f9706905a1cbc219dc28ac07d81a3c0561a8f53508acd68bfc72f6710415afa7e56dda13ae147f9cea4d2291538353c4f8f0",
+                        "sha1": "5ac1c61b8c143b55010a86538582131a01d7c575"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 1892420,
-                    "date_published": "2026-10-18T17:15:07.014964Z"
+                    "size": 1893026,
+                    "date_published": "2026-12-09T20:44:43.651113Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "skinlayers3d-fabric-1.11.4-mc26.2.jar",
+                    "file_name": "skinlayers3d-fabric-1.12.0-mc26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3447,62 +3449,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9243/680/skinlayers3d-fabric-1.11.4-mc26.2.jar",
-                    "id": "9243680",
+                    "url": "https://edge.forgecdn.net/files/1017/2963/skinlayers3d-fabric-1.12.0-mc26.2.jar",
+                    "id": "10172963",
                     "parent_id": "521480",
                     "hashes": {
-                        "sha1": "cf9125ed01ef2bb0b49c6e58f0d31a68630a3de3",
-                        "md5": "efc2d1ab529518d351c9b4152ac5234f"
+                        "sha1": "5ac1c61b8c143b55010a86538582131a01d7c575",
+                        "md5": "daa5d486f6f6e33c8ad3ecf0c9c238a8"
                     },
                     "required_dependencies": [
                         "306612"
                     ],
-                    "size": 1892420,
-                    "date_published": "2026-10-18T17:15:07.027Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "xkGAqnmg4rlEynJz",
-            "type": "RESOURCE_PACK",
-            "side": "CLIENT",
-            "slug": {
-                "modrinth": "dark-mode-skyblock"
-            },
-            "name": {
-                "modrinth": "SkyBlock Dark mode"
-            },
-            "id": {
-                "modrinth": "UldQM8wd"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "Dark Skyblock v2.0c.cats.zip",
-                    "mc_versions": [
-                        "1.21.11",
-                        "26.1",
-                        "26.1.1",
-                        "26.1.2",
-                        "26.2",
-                        "26.3"
-                    ],
-                    "loaders": [
-                        "minecraft"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/UldQM8wd/versions/QyZfTN7h/Dark Skyblock v2.0c.cats.zip",
-                    "id": "QyZfTN7h",
-                    "parent_id": "UldQM8wd",
-                    "hashes": {
-                        "sha512": "1dded566f5e344ee766f8786d73016a38ee6316409038a327f08e0bc5be497fbf41b3e293ca5e29be267e0e08c33f02417a03b52aabfd6495114a5fd720009cb",
-                        "sha1": "5a302775f63e632729e85347e5a3ce2df1212c64"
-                    },
-                    "required_dependencies": [
-                        "fc4wBpRx"
-                    ],
-                    "size": 122655,
-                    "date_published": "2026-06-13T21:43:29.230667Z"
+                    "size": 1893026,
+                    "date_published": "2026-12-09T20:44:42.260Z"
                 }
             ]
         },
@@ -3599,7 +3557,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SkyBlockPv-1.10.0-26.2.jar",
+                    "file_name": "SkyBlockPv-1.10.1-26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3607,19 +3565,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/8yqXwFLl/versions/CZbywuPN/SkyBlockPv-1.10.0-26.2.jar",
-                    "id": "CZbywuPN",
+                    "url": "https://cdn.modrinth.com/data/8yqXwFLl/versions/3KqYO7C4/SkyBlockPv-1.10.1-26.2.jar",
+                    "id": "3KqYO7C4",
                     "parent_id": "8yqXwFLl",
                     "hashes": {
-                        "sha512": "63176e7a5713ea280ca86e4fac62a86f1c78e36cc921f82240dac8b1bf4a85f8f12a544b38208e206a1cca8871a45f2a72f18736ec4909a2dce65b2b4e906287",
-                        "sha1": "1af3624a3799c5d0a13a56d88ce5bf92ca6aef4a"
+                        "sha512": "c1ccd8b35b780c8ae2d74adf1d8f3d91912ef677342fd80c3f0a1d528de635a392f12e105a9ecbc941e2f9a285ac61715674cabf2c6749333fc32b1c09d2d882",
+                        "sha1": "9c44010d14d98b5f27beba8f5b30ddb76e7ac7af"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
-                        "Ha28R6CL"
+                        "Ha28R6CL",
+                        "P7dR8mSH"
                     ],
-                    "size": 11367144,
-                    "date_published": "2026-11-07T12:55:35.306152Z"
+                    "size": 11898984,
+                    "date_published": "2026-12-12T13:54:07.971678Z"
                 }
             ]
         },
@@ -3713,6 +3671,50 @@
                     ],
                     "size": 13756702,
                     "date_published": "2026-12-05T19:51:09.491305Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "xkGAqnmg4rlEynJz",
+            "type": "RESOURCE_PACK",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "dark-mode-skyblock"
+            },
+            "name": {
+                "modrinth": "Skyblock Dark Mode"
+            },
+            "id": {
+                "modrinth": "UldQM8wd"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Dark Skyblock v2.0c.cats.zip",
+                    "mc_versions": [
+                        "1.21.11",
+                        "26.1",
+                        "26.1.1",
+                        "26.1.2",
+                        "26.2",
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "minecraft"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/UldQM8wd/versions/QyZfTN7h/Dark Skyblock v2.0c.cats.zip",
+                    "id": "QyZfTN7h",
+                    "parent_id": "UldQM8wd",
+                    "hashes": {
+                        "sha512": "1dded566f5e344ee766f8786d73016a38ee6316409038a327f08e0bc5be497fbf41b3e293ca5e29be267e0e08c33f02417a03b52aabfd6495114a5fd720009cb",
+                        "sha1": "5a302775f63e632729e85347e5a3ce2df1212c64"
+                    },
+                    "required_dependencies": [
+                        "fc4wBpRx"
+                    ],
+                    "size": 122655,
+                    "date_published": "2026-06-13T21:43:29.230667Z"
                 }
             ]
         },
@@ -3842,7 +3844,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SBO-0.8.1-beta.4+26.2-fabric.jar",
+                    "file_name": "SBO-0.8.1-beta.9+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3850,19 +3852,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/9lBqVbQF/versions/osjZN3Nm/SBO-0.8.1-beta.4+26.2-fabric.jar",
-                    "id": "osjZN3Nm",
+                    "url": "https://cdn.modrinth.com/data/9lBqVbQF/versions/5ct3yDrh/SBO-0.8.1-beta.9+26.2-fabric.jar",
+                    "id": "5ct3yDrh",
                     "parent_id": "9lBqVbQF",
                     "hashes": {
-                        "sha512": "fca18765dd1983ebb081aae00acf7badebe9fd1dbd83183acfa2254c24804ef36368dd98305e424fefd03481ffcfbc9aa031161b4c4e8558b2d2460fafee87ba",
-                        "sha1": "eb73b32d9fc77ad6747849a8e563756ba81fed88"
+                        "sha512": "0695641a728c2e59037a3dca05bcf609e6e99a3573332fea7a826cc804f1967bfefc16755e6c610593467f1018d37efda50b6cdc6d8b49bdba02bf1c71f4d7b5",
+                        "sha1": "5e40a655030df2462232a6fff9209fc773f9f247"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "Ha28R6CL"
                     ],
-                    "size": 8420405,
-                    "date_published": "2026-12-05T20:32:17.101260Z"
+                    "size": 8951320,
+                    "date_published": "2026-12-11T11:45:11.673808Z"
                 }
             ]
         },
@@ -3889,7 +3891,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "skyblocker-6.12.0-beta.1+26.2.jar",
+                    "file_name": "skyblocker-6.12.0-beta.2+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -3897,19 +3899,19 @@
                         "fabric"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/y6DuFGwJ/versions/peWo4EmW/skyblocker-6.12.0-beta.1+26.2.jar",
-                    "id": "peWo4EmW",
+                    "url": "https://cdn.modrinth.com/data/y6DuFGwJ/versions/IIt5Crse/skyblocker-6.12.0-beta.2+26.2.jar",
+                    "id": "IIt5Crse",
                     "parent_id": "y6DuFGwJ",
                     "hashes": {
-                        "sha512": "c92d92e92be706472a46aba726ce2062d01a6e723ba764bca0c60d133e2c71139f1e15fdb8da8d9960fec69560af53c5d798ddc86aa1e6ecf7bd9d29162365c7",
-                        "sha1": "9e0d9813049c92fe3eb6d1ea601021b29e699980"
+                        "sha512": "75a1767d234a0620ada104569c7c74c1ebcc950bafb49ba940fd90ba332cab1cc0a1a6480f47282b9f920f21cfdaf2f9e3533f321450acfc0455450170eb07c6",
+                        "sha1": "9a6f120baddf6a6e9137749f03fb080e5b35eef6"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "P7dR8mSH"
                     ],
-                    "size": 20009824,
-                    "date_published": "2026-11-29T21:33:37.361342Z"
+                    "size": 20011976,
+                    "date_published": "2026-12-12T01:49:18.294161Z"
                 },
                 {
                     "type": "curseforge",
@@ -4090,34 +4092,34 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sodium-shadowy-path-blocks-fabric-7.0.0.jar",
+                    "file_name": "sodium-shadowy-path-blocks-fabric-7.0.1.jar",
                     "mc_versions": [
-                        "26.1",
-                        "26.1.1",
+                        "26.2",
                         "26.1.2",
-                        "26.2"
+                        "26.1.1",
+                        "26.1"
                     ],
                     "loaders": [
                         "fabric",
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/EIa1eiMm/versions/ygm51jhU/sodium-shadowy-path-blocks-fabric-7.0.0.jar",
-                    "id": "ygm51jhU",
+                    "url": "https://cdn.modrinth.com/data/EIa1eiMm/versions/RuObFGbA/sodium-shadowy-path-blocks-fabric-7.0.1.jar",
+                    "id": "RuObFGbA",
                     "parent_id": "EIa1eiMm",
                     "hashes": {
-                        "sha512": "8e8b87f5c50d0c183ff9aff5bbfc8334498b6f8da093de4adbf18773602f0c1de0d0bb71d1f5af35e7b811b3e788a55db525b67ea52ba0de6935f2e46f321a9e",
-                        "sha1": "1399156a64c7bfbc38fa21af935495cfb74923c3"
+                        "sha512": "613d3f18fcbeb1ca37daa98c1f1afe0d8a72eb73d3211e5d02280a138d7c6d24188d3a3e4716b3b8fdd78b12a8824799add0b2d5fc449f54bfda77a256defa77",
+                        "sha1": "cc4db7119694bf7cf05b278c621dec0efa42d290"
                     },
                     "required_dependencies": [
                         "AANobbMI"
                     ],
-                    "size": 67690,
-                    "date_published": "2026-04-01T02:14:35.950967Z"
+                    "size": 72359,
+                    "date_published": "2026-12-13T05:33:54.556995Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "sodium-shadowy-path-blocks-fabric-7.0.0.jar",
+                    "file_name": "sodium-shadowy-path-blocks-fabric-7.0.1.jar",
                     "mc_versions": [
                         "26.1",
                         "26.1.1",
@@ -4129,18 +4131,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7854/83/sodium-shadowy-path-blocks-fabric-7.0.0.jar",
-                    "id": "7854083",
+                    "url": "https://edge.forgecdn.net/files/10267/911/sodium-shadowy-path-blocks-fabric-7.0.1.jar",
+                    "id": "10267911",
                     "parent_id": "556408",
                     "hashes": {
-                        "sha1": "1399156a64c7bfbc38fa21af935495cfb74923c3",
-                        "md5": "caa6fd6067bbfc1d76a52a0a39136ccf"
+                        "sha1": "cc4db7119694bf7cf05b278c621dec0efa42d290",
+                        "md5": "008642f4e792e3cb4d7be99ff7345dc9"
                     },
                     "required_dependencies": [
                         "394468"
                     ],
-                    "size": 67690,
-                    "date_published": "2026-04-01T02:14:34.627Z"
+                    "size": 72359,
+                    "date_published": "2026-12-13T05:33:53.190Z"
                 }
             ]
         },
