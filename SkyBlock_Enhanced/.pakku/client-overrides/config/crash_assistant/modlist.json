@@ -277,13 +277,13 @@
     "curseForgeHash": 1282449355,
     "modrinthHash": "b098652a3a6ecafd00d384ee2139220365c1e55b"
   },
-  "modmenu-20.0.4.jar": {
-    "jarName": "modmenu-20.0.4.jar",
+  "modmenu-20.0.5.jar": {
+    "jarName": "modmenu-20.0.5.jar",
     "modId": "modmenu",
     "name": "Mod Menu",
-    "version": "20.0.4",
-    "curseForgeHash": 1968463038,
-    "modrinthHash": "b61cf1b1308149a4d5c220ac6854210a415a05c4"
+    "version": "20.0.5",
+    "curseForgeHash": 3077965917,
+    "modrinthHash": "969992457c8ab4aeca8fa8a3bff5391c39cc277a"
   },
   "moreculling-fabric-26.2-1.8.2.jar": {
     "jarName": "moreculling-fabric-26.2-1.8.2.jar",
@@ -373,13 +373,13 @@
     "curseForgeHash": 600247438,
     "modrinthHash": "99b57ccc1d4323c4ef71887828dac25ce4ce2103"
   },
-  "reliable-recipe-viewer-9.0.2-26.2-fabric.jar": {
-    "jarName": "reliable-recipe-viewer-9.0.2-26.2-fabric.jar",
+  "reliable-recipe-viewer-9.0.4-26.2-fabric.jar": {
+    "jarName": "reliable-recipe-viewer-9.0.4-26.2-fabric.jar",
     "modId": "rrv",
     "name": "Reliable Recipe Viewer (RRV)",
-    "version": "9.0.2+26.2",
-    "curseForgeHash": 907261757,
-    "modrinthHash": "c8e5bae1b4c06247655fe78a0ffccf28fcc5074f"
+    "version": "9.0.4+26.2",
+    "curseForgeHash": 1495797555,
+    "modrinthHash": "b9ebb5483432aa861fa701dd430945bd024a8d2c"
   },
   "rpc-1.3.0+26.1-26.3-fabric.jar": {
     "jarName": "rpc-1.3.0+26.1-26.3-fabric.jar",
@@ -389,13 +389,13 @@
     "curseForgeHash": 10927899,
     "modrinthHash": "2cf605e16b6c5483a73c20e4893f741d36219d99"
   },
-  "SBO-0.8.1-beta.4+26.2-fabric.jar": {
-    "jarName": "SBO-0.8.1-beta.4+26.2-fabric.jar",
+  "SBO-0.8.1-beta.9+26.2-fabric.jar": {
+    "jarName": "SBO-0.8.1-beta.9+26.2-fabric.jar",
     "modId": "sbo",
     "name": "SBO",
-    "version": "0.8.1-beta.4",
-    "curseForgeHash": 2580946987,
-    "modrinthHash": "eb73b32d9fc77ad6747849a8e563756ba81fed88"
+    "version": "0.8.1-beta.9",
+    "curseForgeHash": 873386956,
+    "modrinthHash": "5e40a655030df2462232a6fff9209fc773f9f247"
   },
   "scaleme-3.3.2+26.2.jar": {
     "jarName": "scaleme-3.3.2+26.2.jar",
@@ -421,13 +421,13 @@
     "curseForgeHash": 2021882976,
     "modrinthHash": "73c1917f4ff056254c95f50a5acb18d16384139a"
   },
-  "skinlayers3d-fabric-1.11.4-mc26.2.jar": {
-    "jarName": "skinlayers3d-fabric-1.11.4-mc26.2.jar",
+  "skinlayers3d-fabric-1.12.0-mc26.2.jar": {
+    "jarName": "skinlayers3d-fabric-1.12.0-mc26.2.jar",
     "modId": "skinlayers3d",
     "name": "3d-Skin-Layers",
-    "version": "1.11.4",
-    "curseForgeHash": 3690361433,
-    "modrinthHash": "cf9125ed01ef2bb0b49c6e58f0d31a68630a3de3"
+    "version": "1.12.0",
+    "curseForgeHash": 1891376425,
+    "modrinthHash": "5ac1c61b8c143b55010a86538582131a01d7c575"
   },
   "skyblock_enhancements-1.2.1+26.2.jar": {
     "jarName": "skyblock_enhancements-1.2.1+26.2.jar",
@@ -437,21 +437,21 @@
     "curseForgeHash": 738581532,
     "modrinthHash": "421157c87ebb9b8307705e3c077781ce2f045ae2"
   },
-  "skyblocker-6.12.0-beta.1+26.2.jar": {
-    "jarName": "skyblocker-6.12.0-beta.1+26.2.jar",
+  "skyblocker-6.12.0-beta.2+26.2.jar": {
+    "jarName": "skyblocker-6.12.0-beta.2+26.2.jar",
     "modId": "skyblocker",
     "name": "Skyblocker",
-    "version": "6.12.0-beta.1+26.2",
-    "curseForgeHash": 972100822,
-    "modrinthHash": "9e0d9813049c92fe3eb6d1ea601021b29e699980"
+    "version": "6.12.0-beta.2+26.2",
+    "curseForgeHash": 4244448128,
+    "modrinthHash": "9a6f120baddf6a6e9137749f03fb080e5b35eef6"
   },
-  "SkyBlockPv-1.10.0-26.2.jar": {
-    "jarName": "SkyBlockPv-1.10.0-26.2.jar",
+  "SkyBlockPv-1.10.1-26.2.jar": {
+    "jarName": "SkyBlockPv-1.10.1-26.2.jar",
     "modId": "skyblockpv",
     "name": "SkyBlock Profile Viewer",
-    "version": "1.10.0",
-    "curseForgeHash": 3245020701,
-    "modrinthHash": "1af3624a3799c5d0a13a56d88ce5bf92ca6aef4a"
+    "version": "1.10.1",
+    "curseForgeHash": 3693739642,
+    "modrinthHash": "9c44010d14d98b5f27beba8f5b30ddb76e7ac7af"
   },
   "SkyHanni-9.8.0-mc26.2.jar": {
     "jarName": "SkyHanni-9.8.0-mc26.2.jar",
@@ -493,13 +493,13 @@
     "curseForgeHash": 1094941888,
     "modrinthHash": "62a70961a5b3e06938e06ab5f2dc4c5a51cf3323"
   },
-  "sodium-shadowy-path-blocks-fabric-7.0.0.jar": {
-    "jarName": "sodium-shadowy-path-blocks-fabric-7.0.0.jar",
+  "sodium-shadowy-path-blocks-fabric-7.0.1.jar": {
+    "jarName": "sodium-shadowy-path-blocks-fabric-7.0.1.jar",
     "modId": "sspb",
     "name": "Sodium Shadowy Path Blocks",
-    "version": "7.0.0",
-    "curseForgeHash": 3897544311,
-    "modrinthHash": "1399156a64c7bfbc38fa21af935495cfb74923c3"
+    "version": "7.0.1",
+    "curseForgeHash": 1328899516,
+    "modrinthHash": "cc4db7119694bf7cf05b278c621dec0efa42d290"
   },
   "stella-1.0.7+26.2.jar": {
     "jarName": "stella-1.0.7+26.2.jar",
