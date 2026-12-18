@@ -311,7 +311,8 @@
             "pakku_links": [
                 "R1cZt9dgVAOXAtE8",
                 "LwqrzSsyxBuQ5jrL",
-                "psOfip2N5r4d5Qqm"
+                "psOfip2N5r4d5Qqm",
+                "lwX6msUo4rU7TbI9"
             ],
             "type": "MOD",
             "side": "CLIENT",
@@ -1727,6 +1728,48 @@
                     ],
                     "size": 109863,
                     "date_published": "2026-12-14T08:04:55.917Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "lwX6msUo4rU7TbI9",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "hypixel-mod-api"
+            },
+            "name": {
+                "modrinth": "Hypixel Mod API"
+            },
+            "id": {
+                "modrinth": "1A2mKfBx"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "HypixelModAPI-1.0.3+build.1+mc26.1.jar",
+                    "mc_versions": [
+                        "26.3",
+                        "26.2",
+                        "26.1.2",
+                        "26.1.1",
+                        "26.1",
+                        "26.4"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/1A2mKfBx/versions/9AogwMDM/HypixelModAPI-1.0.3+build.1+mc26.1.jar",
+                    "id": "9AogwMDM",
+                    "parent_id": "1A2mKfBx",
+                    "hashes": {
+                        "sha512": "fbbbb1b8460e19661b93dc1d3b51f3d79f69b4e3b12825e595ce8d1c866df4cd00f9903c9c0533d2d2784201c46012c4a59862ba185ffd9ce2ccedc4f14638b1",
+                        "sha1": "18090e9696ba704904b57f471c71423cef5997ef"
+                    },
+                    "required_dependencies": [],
+                    "size": 94311,
+                    "date_published": "2026-11-21T00:34:52.250961Z"
                 }
             ]
         },
@@ -3599,7 +3642,8 @@
                 "vm6urn4ypB0OGUnF",
                 "3mshcZT0qjzdV6R4",
                 "LwqrzSsyxBuQ5jrL",
-                "u21GioexhaOLM8HV"
+                "u21GioexhaOLM8HV",
+                "lwX6msUo4rU7TbI9"
             ],
             "type": "MOD",
             "side": "CLIENT",

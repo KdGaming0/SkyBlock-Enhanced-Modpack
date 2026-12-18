@@ -1,5 +1,9 @@
 # 🛠 Update 5.4.17
 
+## ➕ Added
+### Mods
+- **Hypixel Mod API**
+
 ## 🔄 Updated
 ### Mods
 - **Cloth Config**: 26.2.155 -> **26.2.171**
