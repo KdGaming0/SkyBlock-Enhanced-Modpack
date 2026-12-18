@@ -61,13 +61,13 @@
     "curseForgeHash": 2689255228,
     "modrinthHash": "73ca46705996f62267895e57f16de9b09e86503e"
   },
-  "cloth-config-26.2.155.jar": {
-    "jarName": "cloth-config-26.2.155.jar",
+  "cloth-config-26.2.171.jar": {
+    "jarName": "cloth-config-26.2.171.jar",
     "modId": "cloth-config",
     "name": "Cloth Config v26.2",
-    "version": "26.2.155",
-    "curseForgeHash": 352328733,
-    "modrinthHash": "babcf16dbd15e09d326e21ffe85ab3f7d843ef9e"
+    "version": "26.2.171",
+    "curseForgeHash": 2809191449,
+    "modrinthHash": "e9783ed95ab0b152b3aa3df8751c102e664f8573"
   },
   "compacting-1.2.0+26.2.jar": {
     "jarName": "compacting-1.2.0+26.2.jar",
@@ -101,13 +101,13 @@
     "curseForgeHash": 2234377032,
     "modrinthHash": "372eafa769d288095081260ece9b5e6a6f9cbaee"
   },
-  "cwb-5.0.0+26.2.jar": {
-    "jarName": "cwb-5.0.0+26.2.jar",
+  "cwb-5.0.1+26.2.jar": {
+    "jarName": "cwb-5.0.1+26.2.jar",
     "modId": "cwb",
     "name": "Cubes Without Borders",
-    "version": "5.0.0+26.2",
-    "curseForgeHash": 3785541706,
-    "modrinthHash": "6114afaa2b54bdc79bf8dba1630ac1221f02522b"
+    "version": "5.0.1+26.2",
+    "curseForgeHash": 2931332673,
+    "modrinthHash": "273155ae3c0a19c1eb62a8e4209ae9fc678b8f06"
   },
   "debugify-26.2.0.1.jar": {
     "jarName": "debugify-26.2.0.1.jar",
@@ -149,13 +149,13 @@
     "curseForgeHash": 881001389,
     "modrinthHash": "008e317e7bc5a022540b3bd99a51ed211c19c32f"
   },
-  "fabric-api-0.161.1+26.2.jar": {
-    "jarName": "fabric-api-0.161.1+26.2.jar",
+  "fabric-api-0.161.2+26.2.jar": {
+    "jarName": "fabric-api-0.161.2+26.2.jar",
     "modId": "fabric-api",
     "name": "Fabric API",
-    "version": "0.161.1+26.2",
-    "curseForgeHash": 2222605881,
-    "modrinthHash": "e9103a5da4ab3848d7b881c19b42ef6750cc6679"
+    "version": "0.161.2+26.2",
+    "curseForgeHash": 1566553937,
+    "modrinthHash": "8f9e9b7263127296ff1c607b3944138599ce9919"
   },
   "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar": {
     "jarName": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
@@ -173,13 +173,13 @@
     "curseForgeHash": 568794298,
     "modrinthHash": "988643a387adbdd5d636afcb38417c91c32eba24"
   },
-  "Feesh-1.20.0+26.2-fabric.jar": {
-    "jarName": "Feesh-1.20.0+26.2-fabric.jar",
+  "Feesh-1.21.0+26.2-fabric.jar": {
+    "jarName": "Feesh-1.21.0+26.2-fabric.jar",
     "modId": "feesh",
     "name": "Feesh",
-    "version": "1.20.0",
-    "curseForgeHash": 2467331671,
-    "modrinthHash": "e598c518d251ef98a9c80bd1ae6ec59ca812164d"
+    "version": "1.21.0",
+    "curseForgeHash": 646933117,
+    "modrinthHash": "3c99b36989c3ef2a7bc69073e6bd511a92f12933"
   },
   "ferritecore-9.0.0-fabric.jar": {
     "jarName": "ferritecore-9.0.0-fabric.jar",
@@ -197,21 +197,29 @@
     "curseForgeHash": 3465540323,
     "modrinthHash": "19629eb45c00005a8f71c831df4e5d59b4dda54d"
   },
-  "Gnetum-4.6.5-26.2-fabric.jar": {
-    "jarName": "Gnetum-4.6.5-26.2-fabric.jar",
+  "Gnetum-4.7.0+26.2-fabric.jar": {
+    "jarName": "Gnetum-4.7.0+26.2-fabric.jar",
     "modId": "gnetum",
     "name": "Gnetum",
-    "version": "4.6.5+26.2-fabric",
-    "curseForgeHash": 2563189435,
-    "modrinthHash": "01c6dd7683ff57706febea5940b8e33e5d962632"
+    "version": "4.7.0+26.2-fabric",
+    "curseForgeHash": 2480000226,
+    "modrinthHash": "645a05dcb19badca7aab260af6c5cf293647faf4"
   },
-  "ImmediatelyFast-Fabric-1.16.5+26.2.jar": {
-    "jarName": "ImmediatelyFast-Fabric-1.16.5+26.2.jar",
+  "HypixelModAPI-1.0.3+build.1+mc26.1.jar": {
+    "jarName": "HypixelModAPI-1.0.3+build.1+mc26.1.jar",
+    "modId": "hypixel-mod-api",
+    "name": "Hypixel Mod API",
+    "version": "1.0.3+build.1+mc26.1",
+    "curseForgeHash": 4103556054,
+    "modrinthHash": "18090e9696ba704904b57f471c71423cef5997ef"
+  },
+  "ImmediatelyFast-Fabric-1.16.6+26.2.jar": {
+    "jarName": "ImmediatelyFast-Fabric-1.16.6+26.2.jar",
     "modId": "immediatelyfast",
     "name": "ImmediatelyFast",
-    "version": "1.16.5+26.2",
-    "curseForgeHash": 3944947270,
-    "modrinthHash": "0286260261591fe77ba0d332d5d5a2d2e868c2c6"
+    "version": "1.16.6+26.2",
+    "curseForgeHash": 950444741,
+    "modrinthHash": "6b38eaad1e168843c278ced01b9b12ba60509dec"
   },
   "inventorybuttons-26.2-1.2.3.jar": {
     "jarName": "inventorybuttons-26.2-1.2.3.jar",
@@ -229,13 +237,13 @@
     "curseForgeHash": 4140077411,
     "modrinthHash": "bd0b24731a94b8fe164531e6345718d30ab08ed2"
   },
-  "Ixeris-4.7.0+26.2-fabric.jar": {
-    "jarName": "Ixeris-4.7.0+26.2-fabric.jar",
+  "Ixeris-4.7.1+26.2-fabric.jar": {
+    "jarName": "Ixeris-4.7.1+26.2-fabric.jar",
     "modId": "ixeris",
     "name": "Ixeris",
-    "version": "4.7.0+26.2-fabric",
-    "curseForgeHash": 330131516,
-    "modrinthHash": "2327effb6f7f36cc9a9a19d3fbc6c01c761f826f"
+    "version": "4.7.1+26.2-fabric",
+    "curseForgeHash": 1185838166,
+    "modrinthHash": "9dc551e3785cc7719d026bfb2dd624388378939d"
   },
   "language-reload-1.7.8+26.2.jar": {
     "jarName": "language-reload-1.7.8+26.2.jar",
@@ -317,13 +325,13 @@
     "curseForgeHash": 3224961929,
     "modrinthHash": "f23ae55e918bf2a8276e5f28f2eb2fce3dc2e2e4"
   },
-  "obe+26.2-1.2.17.jar": {
-    "jarName": "obe+26.2-1.2.17.jar",
+  "obe-26.2-1.2.18.jar": {
+    "jarName": "obe-26.2-1.2.18.jar",
     "modId": "obe",
     "name": "Optimized block entities",
-    "version": "1.2.17",
-    "curseForgeHash": 88308491,
-    "modrinthHash": "2a49d537493b28e6195bc8f59e8cc540a47777a1"
+    "version": "1.2.18",
+    "curseForgeHash": 2421523593,
+    "modrinthHash": "5bb8c795c63ec96f6691e95707bb8711a4d251f3"
   },
   "Odin-0.3.6.jar": {
     "jarName": "Odin-0.3.6.jar",
@@ -453,13 +461,13 @@
     "curseForgeHash": 3693739642,
     "modrinthHash": "9c44010d14d98b5f27beba8f5b30ddb76e7ac7af"
   },
-  "SkyHanni-9.8.0-mc26.2.jar": {
-    "jarName": "SkyHanni-9.8.0-mc26.2.jar",
+  "SkyHanni-9.9.0-mc26.2.jar": {
+    "jarName": "SkyHanni-9.9.0-mc26.2.jar",
     "modId": "skyhanni",
     "name": "SkyHanni",
-    "version": "9.8.0",
-    "curseForgeHash": 4081079133,
-    "modrinthHash": "18a72a75f79f597c1d63d9dbbf398ffe48cf5089"
+    "version": "9.9.0",
+    "curseForgeHash": 1002703671,
+    "modrinthHash": "a1b6c937f07bc700753f8bc36e0e05405af7ae60"
   },
   "SkyOcean-1.19.0-26.2.jar": {
     "jarName": "SkyOcean-1.19.0-26.2.jar",
@@ -501,13 +509,13 @@
     "curseForgeHash": 1328899516,
     "modrinthHash": "cc4db7119694bf7cf05b278c621dec0efa42d290"
   },
-  "stella-1.0.7+26.2.jar": {
-    "jarName": "stella-1.0.7+26.2.jar",
+  "stella-1.0.8+26.2.jar": {
+    "jarName": "stella-1.0.8+26.2.jar",
     "modId": "stella",
     "name": "Stella",
-    "version": "1.0.7",
-    "curseForgeHash": 293951037,
-    "modrinthHash": "f2ff963beb7f0d547b72534eb61e0df3c36a9876"
+    "version": "1.0.8",
+    "curseForgeHash": 2128685957,
+    "modrinthHash": "0b156fea9772599e22ef99d0aabd1eacd19bb843"
   },
   "Stfu-2.9.1-26.2.jar": {
     "jarName": "Stfu-2.9.1-26.2.jar",
@@ -541,8 +549,8 @@
     "curseForgeHash": 945232060,
     "modrinthHash": "8e72f0b485593663dfdaddf1979121bf412b54a5"
   },
-  "!     §3defrosted §8[§f16x§8] [v1.4.1].zip (resourcepack)": {
-    "jarName": "!     §3defrosted §8[§f16x§8] [v1.4.1].zip (resourcepack)"
+  "!     §3defrosted §8[§f16x§8] [v1.5].zip (resourcepack)": {
+    "jarName": "!     §3defrosted §8[§f16x§8] [v1.5].zip (resourcepack)"
   },
   "Dark Skyblock v2.0c.cats.zip (resourcepack)": {
     "jarName": "Dark Skyblock v2.0c.cats.zip (resourcepack)"
