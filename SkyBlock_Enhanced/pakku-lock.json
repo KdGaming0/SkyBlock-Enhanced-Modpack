@@ -481,7 +481,8 @@
                     "mc_versions": [
                         "26.2",
                         "26.3",
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric"
@@ -794,7 +795,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "cwb-5.0.0+26.2.jar",
+                    "file_name": "cwb-5.0.1+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -805,20 +806,20 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/ZM0HUAhK/cwb-5.0.0+26.2.jar",
-                    "id": "ZM0HUAhK",
+                    "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/pnJbjYmg/cwb-5.0.1+26.2.jar",
+                    "id": "pnJbjYmg",
                     "parent_id": "ETlrkaYF",
                     "hashes": {
-                        "sha512": "ccd86e34dc252d59ec8ef5bbba0fb7f23f04facc4028e07b0bb6e8e0cf19b27c94a4c355886f9addd0a472ede0b21d19f95626fffb0b1ee4ce3d005b210e4cce",
-                        "sha1": "6114afaa2b54bdc79bf8dba1630ac1221f02522b"
+                        "sha512": "db70342648350872584b7258919e866fab2f9aeb2d3e9f28c214fe437f7c3ea5940971dd5f5e320f8bb1bf68e4cfbe79cf01ae246b479edbec15bad8ea0abd70",
+                        "sha1": "273155ae3c0a19c1eb62a8e4209ae9fc678b8f06"
                     },
                     "required_dependencies": [],
-                    "size": 95279,
-                    "date_published": "2026-10-24T12:31:52.231677Z"
+                    "size": 94646,
+                    "date_published": "2026-12-18T06:45:59.923252Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "cwb-5.0.0+26.2.jar",
+                    "file_name": "cwb-5.0.1-26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -829,16 +830,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9308/996/cwb-5.0.0+26.2.jar",
-                    "id": "9308996",
+                    "url": "https://edge.forgecdn.net/files/10403/638/cwb-5.0.1-26.2.jar",
+                    "id": "10403638",
                     "parent_id": "975120",
                     "hashes": {
-                        "sha1": "6114afaa2b54bdc79bf8dba1630ac1221f02522b",
-                        "md5": "b94315c5e45f902111ed7f985252032b"
+                        "sha1": "273155ae3c0a19c1eb62a8e4209ae9fc678b8f06",
+                        "md5": "d550af36f2a56d7b788be72fe2dc1f62"
                     },
                     "required_dependencies": [],
-                    "size": 95279,
-                    "date_published": "2026-10-24T12:31:43.267Z"
+                    "size": 94646,
+                    "date_published": "2026-12-18T06:45:57.613Z"
                 }
             ]
         },
@@ -1334,7 +1335,8 @@
                         "26.1.2",
                         "26.2",
                         "26.3",
-                        "26.4"
+                        "26.4",
+                        "26.4.1"
                     ],
                     "loaders": [
                         "fabric"
@@ -1483,7 +1485,16 @@
                         "26.3-snapshot-3",
                         "26.3-snapshot-6",
                         "26.4-snapshot-9",
-                        "26.4-snapshot-10"
+                        "26.4-snapshot-10",
+                        "26.4-rc-1",
+                        "26.4",
+                        "26.4-pre-3",
+                        "26.4-pre-1",
+                        "26.4-pre-2",
+                        "26.4-rc-2",
+                        "26.4.1-rc-1",
+                        "26.4.1-rc-2",
+                        "26.4.1-rc-3"
                     ],
                     "loaders": [
                         "fabric"
@@ -1518,7 +1529,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Feesh-1.20.0+26.2-fabric.jar",
+                    "file_name": "Feesh-1.21.0+26.2-fabric.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -1526,19 +1537,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/QCpogurE/versions/IwmXIcen/Feesh-1.20.0+26.2-fabric.jar",
-                    "id": "IwmXIcen",
+                    "url": "https://cdn.modrinth.com/data/QCpogurE/versions/7cwMSJuj/Feesh-1.21.0+26.2-fabric.jar",
+                    "id": "7cwMSJuj",
                     "parent_id": "QCpogurE",
                     "hashes": {
-                        "sha512": "42ca157021613ba811816f48dd8ce505647c9756f5c48582bdbdad1328f9393c63e96282289db2ce73edbb796678a49940af07a9f8bc7e5d24c7554f8f52f54b",
-                        "sha1": "e598c518d251ef98a9c80bd1ae6ec59ca812164d"
+                        "sha512": "e60c905ac5ee1d4ea6b6d20e4bb8a57a4e559d56ed73e781a53a44aa0fcfe79dce3132ee712b9fc86ae60466c4f5443ae3ad507341a81c6d49a7fc9aa5fa0a89",
+                        "sha1": "3c99b36989c3ef2a7bc69073e6bd511a92f12933"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "P7dR8mSH"
                     ],
-                    "size": 3086661,
-                    "date_published": "2026-12-09T16:55:44.632226Z"
+                    "size": 3134708,
+                    "date_published": "2026-12-17T23:29:35.903795Z"
                 }
             ]
         },
@@ -2875,7 +2886,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "obe+26.2-1.2.17.jar",
+                    "file_name": "obe+26.2-1.2.18.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2884,22 +2895,22 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/UoRE9e4a/obe+26.2-1.2.17.jar",
-                    "id": "UoRE9e4a",
+                    "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/8J3hrxZl/obe+26.2-1.2.18.jar",
+                    "id": "8J3hrxZl",
                     "parent_id": "AtOSAunf",
                     "hashes": {
-                        "sha512": "7b2347d9c2c115730afaa4c7b997889afe55f60fefb70259696c297e69331e15b66dbb8bf27197417f9d05f8d66e17f47463bf916c187c86d1b2e7b821cc6f6f",
-                        "sha1": "2a49d537493b28e6195bc8f59e8cc540a47777a1"
+                        "sha512": "d9574009d8738dc2b5eb6bc771f70f61f1dedb3e58850c561731a52fbcc8a0e57afdf0e1fc14240400a9c75da46f35c634edb82c4dbd44c7e8631bab864413f2",
+                        "sha1": "5bb8c795c63ec96f6691e95707bb8711a4d251f3"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 260481,
-                    "date_published": "2026-12-06T10:33:18.676723Z"
+                    "size": 260525,
+                    "date_published": "2026-12-16T21:22:41.257499Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "obe-26.2-1.2.17.jar",
+                    "file_name": "obe-26.2-1.2.18.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -2908,18 +2919,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10082/91/obe-26.2-1.2.17.jar",
-                    "id": "10082091",
+                    "url": "https://edge.forgecdn.net/files/10364/559/obe-26.2-1.2.18.jar",
+                    "id": "10364559",
                     "parent_id": "1575743",
                     "hashes": {
-                        "sha1": "2a49d537493b28e6195bc8f59e8cc540a47777a1",
-                        "md5": "502225f349e49f67663e8a3cafe45c8a"
+                        "sha1": "5bb8c795c63ec96f6691e95707bb8711a4d251f3",
+                        "md5": "6a411b4af1125352ab26af3f59df3d85"
                     },
                     "required_dependencies": [
                         "306612"
                     ],
-                    "size": 260481,
-                    "date_published": "2026-12-06T10:33:15.813Z"
+                    "size": 260525,
+                    "date_published": "2026-12-16T21:22:42.150Z"
                 }
             ]
         },
@@ -4206,7 +4217,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "stella-1.0.7+26.2.jar",
+                    "file_name": "stella-1.0.8+26.2.jar",
                     "mc_versions": [
                         "26.2"
                     ],
@@ -4214,16 +4225,16 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/ZSWJelST/versions/GQVroqJM/stella-1.0.7+26.2.jar",
-                    "id": "GQVroqJM",
+                    "url": "https://cdn.modrinth.com/data/ZSWJelST/versions/YVdZUrvd/stella-1.0.8+26.2.jar",
+                    "id": "YVdZUrvd",
                     "parent_id": "ZSWJelST",
                     "hashes": {
-                        "sha512": "ffb2fc68417c51105a19592489f70518ad45011d3d9f65175582af1cd1b0e85d454eef797c0834338e998d344a94f2458251600d5242346e55941e8aac802eb4",
-                        "sha1": "f2ff963beb7f0d547b72534eb61e0df3c36a9876"
+                        "sha512": "dfedea0359588a7a85403fbe7b553616c50b6440db37bb82c5ef52abacf90a5421adc97ffa1f1f3a9eb98a7d5271af7b9bb1feeb3c0b5552c7793c3ef8386232",
+                        "sha1": "0b156fea9772599e22ef99d0aabd1eacd19bb843"
                     },
                     "required_dependencies": [],
-                    "size": 7919344,
-                    "date_published": "2026-11-22T18:49:20.639195Z"
+                    "size": 7942165,
+                    "date_published": "2026-12-16T18:21:16.205987Z"
                 }
             ]
         },
@@ -4552,29 +4563,30 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "!     §3defrosted §8[§f16x§8] [v1.4.1].zip",
+                    "file_name": "!     §3defrosted §8[§f16x§8] [v1.5].zip",
                     "mc_versions": [
-                        "1.21.10",
-                        "1.21.11",
-                        "26.1",
-                        "26.1.1",
+                        "26.3",
+                        "26.2",
                         "26.1.2",
-                        "26.2"
+                        "26.1.1",
+                        "26.1",
+                        "1.21.11",
+                        "1.21.10"
                     ],
                     "loaders": [
                         "minecraft"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/NPzwNDRa/versions/qyBqNSLi/!     §3defrosted §8[§f16x§8] [v1.4.1].zip",
-                    "id": "qyBqNSLi",
+                    "url": "https://cdn.modrinth.com/data/NPzwNDRa/versions/YPwWOCGv/!     §3defrosted §8[§f16x§8] [v1.5].zip",
+                    "id": "YPwWOCGv",
                     "parent_id": "NPzwNDRa",
                     "hashes": {
-                        "sha512": "278be245a10704137c1bff5aed34dd1b917979939edab23f67f0153f356716d99885d7a5ff313368bc19c12b4c219847a22fc6815db55788cc9b46118840ea40",
-                        "sha1": "3d7d0f8c1dfbb1585d1e2d05b90e654919b2cde6"
+                        "sha512": "c0c735dd7c0a0fff7f876bd4c37435d7efe9efcf5eec5bb7c8f60aef3bc8e1806b435120dba5d1fc2bef0d70f692615bf9fd2e5b7d11f6c5b6b73aff4704818c",
+                        "sha1": "9e50ff953cb3695ee4a4c7bd79765dc4e4f7ef6e"
                     },
                     "required_dependencies": [],
-                    "size": 19843875,
-                    "date_published": "2026-07-24T01:51:40.758109Z"
+                    "size": 19843881,
+                    "date_published": "2026-12-16T01:03:37.824652Z"
                 }
             ]
         },
