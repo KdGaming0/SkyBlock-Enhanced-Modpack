@@ -51,8 +51,9 @@ pipeline {
                     JAR="$HMC_HOME/headlessmc-launcher-${HMC_VERSION}.jar"
                     if [ ! -f "$JAR" ]; then
                         echo "Downloading HeadlessMC ${HMC_VERSION}..."
-                        curl -fsSL -o "$JAR" \
+                        curl -fsSL -o "${JAR}.tmp" \
                           "https://github.com/headlesshq/headlessmc/releases/download/${HMC_VERSION}/headlessmc-launcher-${HMC_VERSION}.jar"
+                        mv -f "${JAR}.tmp" "$JAR"
                     else
                         echo "HeadlessMC ${HMC_VERSION} already cached."
                     fi
@@ -79,8 +80,9 @@ pipeline {
                     JAR="$PAKKU_HOME/pakku-${PAKKU_VERSION}.jar"
                     if [ ! -f "$JAR" ]; then
                         echo "Downloading Pakku ${PAKKU_VERSION}..."
-                        curl -fsSL -o "$JAR" \
+                        curl -fsSL -o "${JAR}.tmp" \
                           "https://github.com/juraj-hrivnak/Pakku/releases/download/v${PAKKU_VERSION}/pakku.jar"
+                        mv -f "${JAR}.tmp" "$JAR"
                     else
                         echo "Pakku ${PAKKU_VERSION} already cached."
                     fi
@@ -95,9 +97,15 @@ pipeline {
                     rm -rf "$RUN_DIR"
                     mkdir -p "$RUN_DIR/mods" "$RUN_DIR/resourcepacks" "$RUN_DIR/shaderpacks" "$RUN_DIR/config"
 
-                    cp -v SkyBlock_Enhanced/mods/*.jar               "$RUN_DIR/mods/"          2>/dev/null || true
-                    cp -rv SkyBlock_Enhanced/resourcepacks/.         "$RUN_DIR/resourcepacks/" 2>/dev/null || true
-                    cp -rv SkyBlock_Enhanced/shaderpacks/.           "$RUN_DIR/shaderpacks/"   2>/dev/null || true
+                    cp -v SkyBlock_Enhanced/mods/*.jar                      "$RUN_DIR/mods/"          2>/dev/null || true
+                    cp -v SkyBlock_Enhanced/.pakku/overrides/mods/*.jar     "$RUN_DIR/mods/"          2>/dev/null || true
+                    cp -v SkyBlock_Enhanced/.pakku/client-overrides/mods/*.jar "$RUN_DIR/mods/"       2>/dev/null || true
+                    cp -rv SkyBlock_Enhanced/resourcepacks/.                "$RUN_DIR/resourcepacks/" 2>/dev/null || true
+                    cp -rv SkyBlock_Enhanced/.pakku/overrides/resourcepacks/. "$RUN_DIR/resourcepacks/" 2>/dev/null || true
+                    cp -rv SkyBlock_Enhanced/.pakku/client-overrides/resourcepacks/. "$RUN_DIR/resourcepacks/" 2>/dev/null || true
+                    cp -rv SkyBlock_Enhanced/shaderpacks/.                  "$RUN_DIR/shaderpacks/"   2>/dev/null || true
+                    cp -rv SkyBlock_Enhanced/.pakku/overrides/shaderpacks/. "$RUN_DIR/shaderpacks/"   2>/dev/null || true
+                    cp -rv SkyBlock_Enhanced/.pakku/client-overrides/shaderpacks/. "$RUN_DIR/shaderpacks/" 2>/dev/null || true
 
                     # 1) Default configs (1080p baseline) into the run dir
                     if [ -d "Default Configs/1080p_default_configs" ]; then
@@ -119,9 +127,10 @@ pipeline {
 
                     echo "Mods staged: $(ls -1 "$RUN_DIR/mods" | wc -l)"
 
-                    # --- PackCore: make the title screen CI-friendly ---
-                    # 1) Pre-complete the setup wizard
+                    # --- PackCore: stage packcore overrides + make title screen CI-friendly ---
                     mkdir -p "$RUN_DIR/packcore"
+                    cp -rv SkyBlock_Enhanced/.pakku/overrides/packcore/. "$RUN_DIR/packcore/" 2>/dev/null || true
+                    # 1) Pre-complete the setup wizard
                     jq -n '{
                     caxton_font: 1,
                     performance: 1,
@@ -193,7 +202,7 @@ pipeline {
                         tail -80 "$GAME_LOG" 2>/dev/null || true
                     }
                     crashed() {
-                        grep -qE 'A mod crashed on startup|Reported exception thrown!|Crash report saved to|Minecraft has crashed!|Exception in thread "(main|Render thread)"' "$LOG" "$GAME_LOG" 2>/dev/null ||
+                        grep -qE 'A mod crashed on startup|Incompatible mods found!|Reported exception thrown!|Crash report saved to|Minecraft has crashed!|Uncaught exception in thread|OutOfMemoryError|Exception in thread "(main|Render thread)"' "$LOG" "$GAME_LOG" 2>/dev/null ||
                             compgen -G "$RUN_DIR/crash-reports/crash-*.txt" >/dev/null
                     }
 
@@ -239,7 +248,7 @@ pipeline {
                         # and the resulting file must contain exactly one JSON object or array.
                         # An unchanged checksum is normal when the mod set is unchanged.
                         if grep -qF "$READY_MARKER" "$GAME_LOG" 2>/dev/null &&
-                           jq -e -s 'length == 1 and (.[0] | type == "object" or type == "array")' "$MODLIST" >/dev/null 2>&1; then
+                           sed '1s/^\\xef\\xbb\\xbf//' "$MODLIST" 2>/dev/null | jq -e -s 'length == 1 and (.[0] | type == "object" or type == "array")' >/dev/null 2>&1; then
                             if [ "$READY_AT" -lt 0 ]; then
                                 READY_AT=$SECONDS
                                 echo 'Crash Assistant refreshed valid modlist JSON; checking stability for 10 seconds...'
@@ -270,32 +279,9 @@ pipeline {
             }
         }
 
-        stage('Collect Updated Modlist') {
-            steps {
-                sh '''
-                    RUN_DIR="$WORKSPACE/run"
-                    SRC="$RUN_DIR/config/crash_assistant/modlist.json"
-                    DEST="SkyBlock_Enhanced/.pakku/client-overrides/config/crash_assistant/modlist.json"
-
-                    if [ ! -f "$SRC" ]; then
-                        echo "ERROR: $SRC not found after launch test."
-                        exit 1
-                    fi
-
-                    # Sanity check it is valid JSON before we let it replace the source of truth.
-                    jq empty "$SRC" || { echo "ERROR: refreshed modlist.json is not valid JSON."; exit 1; }
-
-                    cp -v "$SRC" "$DEST"
-                    echo "modlist.json copied back for the build/publish stage."
-                '''
-                archiveArtifacts artifacts: 'run/config/crash_assistant/modlist.json', fingerprint: true
-            }
-        }
-
-        // Verification build: proves the pack exports cleanly WITH the freshly
-        // collected modlist.json, before anything is committed or tagged.
-        // These artifacts are for inspection only - GitHub Actions rebuilds the
-        // same thing from the tagged commit and publishes that.
+        // Verification build: proves the pack exports cleanly from the pushed
+        // commit before tagging. These artifacts are for inspection only -
+        // GitHub Actions rebuilds from the tagged commit and publishes that.
         stage('Build Modpack (verify)') {
             steps {
                 sh '''
@@ -306,6 +292,58 @@ pipeline {
                     rm -rf build/curseforge build/modrinth build/serverpack
 
                     java -jar "$JAR" export
+
+                    python3 - <<'PY'
+import glob, json, os, sys, zipfile
+
+target = "overrides/config/crash_assistant/modlist.json"
+with open("pakku-lock.json", "r", encoding="utf-8") as f:
+    lock_data = json.load(f)
+
+cf_name_by_sha1 = {}
+for proj in lock_data.get("projects", []):
+    for fi in proj.get("files", []):
+        if fi.get("type") == "curseforge":
+            sha1 = fi.get("hashes", {}).get("sha1")
+            fname = fi.get("file_name")
+            if sha1 and fname:
+                cf_name_by_sha1[sha1] = fname
+
+zips = sorted(glob.glob(os.path.join("build", "curseforge", "*.zip")))
+if not zips:
+    print("ERROR: no CurseForge zip found to patch", file=sys.stderr)
+    sys.exit(1)
+
+for zip_path in zips:
+    tmp_path = zip_path + ".tmp"
+    renamed = 0
+    found = False
+    with zipfile.ZipFile(zip_path, "r") as zin, zipfile.ZipFile(tmp_path, "w") as zout:
+        for info in zin.infolist():
+            data = zin.read(info.filename)
+            if info.filename == target:
+                found = True
+                modlist = json.loads(data.decode("utf-8-sig"))
+                new_modlist = {}
+                for key, entry in modlist.items():
+                    sha1 = entry.get("modrinthHash") if isinstance(entry, dict) else None
+                    cf_name = cf_name_by_sha1.get(sha1) if sha1 else None
+                    if cf_name and cf_name != key:
+                        entry = dict(entry)
+                        entry["jarName"] = cf_name
+                        new_modlist[cf_name] = entry
+                        renamed += 1
+                    else:
+                        new_modlist[key] = entry
+                data = (json.dumps(new_modlist, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+            zout.writestr(info, data)
+    if not found:
+        os.remove(tmp_path)
+        print(f"ERROR: {target} not found in {zip_path}", file=sys.stderr)
+        sys.exit(1)
+    os.replace(tmp_path, zip_path)
+    print(f"Patched {zip_path}: {renamed} modlist.json entries renamed to CurseForge filenames")
+PY
 
                     ls build/curseforge/*.zip  >/dev/null 2>&1 || { echo "ERROR: no CurseForge zip produced"; exit 1; }
                     ls build/modrinth/*.mrpack >/dev/null 2>&1 || { echo "ERROR: no Modrinth mrpack produced"; exit 1; }
@@ -318,30 +356,30 @@ pipeline {
             }
         }
 
-        stage('Commit Modlist & Tag Release') {
+        stage('Tag Release') {
             steps {
                 withCredentials([usernamePassword(credentialsId: 'github-push',
                                                  usernameVariable: 'GIT_USER',
                                                  passwordVariable: 'GIT_TOKEN')]) {
                     sh '''#!/bin/bash
-                        MODLIST="$PACK_DIR/.pakku/client-overrides/config/crash_assistant/modlist.json"
-                        REMOTE="https://${GIT_USER}:${GIT_TOKEN}@github.com/KdGaming0/SkyBlock-Enhanced-Modpack.git"
-                        BRANCH="${BRANCH_NAME:-main}"
+                        set -euo pipefail
+                        REMOTE="https://github.com/KdGaming0/SkyBlock-Enhanced-Modpack.git"
                         TAG="${RELEASE_TAG}"
 
-                        git config user.name  "jenkins-ci"
-                        git config user.email "jenkins@example.com"
+                        ASKPASS=$(mktemp)
+                        trap 'rm -f "$ASKPASS"' EXIT
+                        chmod 700 "$ASKPASS"
+                        cat > "$ASKPASS" <<'EOF'
+#!/bin/sh
+case "$1" in
+  *Username*) printf '%s\\n' "$GIT_USER" ;;
+  *)          printf '%s\\n' "$GIT_TOKEN" ;;
+esac
+EOF
+                        export GIT_ASKPASS="$ASKPASS"
+                        export GIT_TERMINAL_PROMPT=0
 
-                        # Step 1: Commit the refreshed modlist
-                        if git diff --quiet -- "$MODLIST"; then
-                            echo "modlist.json unchanged - no commit needed."
-                        else
-                            git add "$MODLIST"
-                            git commit -m "chore(ci): refresh crash_assistant modlist.json for ${TAG}"
-                            git push "$REMOTE" HEAD:"$BRANCH"
-                        fi
-
-                        # Step 2: Prevent re-releasing an existing version
+                        # Prevent re-releasing an existing version
                         if git ls-remote --exit-code --tags "$REMOTE" "refs/tags/${TAG}" >/dev/null 2>&1; then
                             echo "ERROR: Tag ${TAG} already exists on GitHub!"
                             echo "Bump the version in pakku.json, or re-run release.sh"
@@ -349,9 +387,11 @@ pipeline {
                             exit 1
                         fi
 
-                        # Step 3: Tag the commit that contains the fresh modlist
+                        # Tag the pushed commit directly (modlist.json & base_mods.json
+                        # are already updated and committed by release.sh).
                         git tag -d "$TAG" 2>/dev/null || true
-                        git tag -a "$TAG" -m "SkyBlock Enhanced ${TAG}"
+                        git -c user.name="jenkins-ci" -c user.email="jenkins@example.com" \
+                            tag -a "$TAG" -m "SkyBlock Enhanced ${TAG}"
                         git push "$REMOTE" "$TAG"
 
                         echo "Pushed ${TAG} - GitHub Actions will publish the release."

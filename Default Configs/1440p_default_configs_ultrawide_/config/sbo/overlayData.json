@@ -1,0 +1,64 @@
+{
+  "overlays": {
+    "pickuplog": {
+      "x": 5.0,
+      "y": 5.0,
+      "scale": 1.0
+    },
+    "bobberOverlay": {
+      "x": 10.0,
+      "y": 10.0,
+      "scale": 1.0
+    },
+    "legionOverlay": {
+      "x": 10.0,
+      "y": 10.0,
+      "scale": 1.0
+    },
+    "Diana Stats": {
+      "x": 10.0,
+      "y": 10.0,
+      "scale": 1.0
+    },
+    "Diana MagicFind": {
+      "x": 10.0,
+      "y": 10.0,
+      "scale": 1.0
+    },
+    "Diana Mobs": {
+      "x": 186.47218,
+      "y": 16.333242,
+      "scale": 1.0
+    },
+    "mythosMobHp": {
+      "x": 420.594,
+      "y": 16.99999,
+      "scale": 1.0
+    },
+    "noShuriken": {
+      "x": 10.0,
+      "y": 10.0,
+      "scale": 3.0
+    },
+    "Diana Loot": {
+      "x": 8.665452,
+      "y": 16.667044,
+      "scale": 1.0
+    },
+    "lootshareParty": {
+      "x": 10.0,
+      "y": 60.0,
+      "scale": 1.0
+    },
+    "Diana Chains": {
+      "x": 10.0,
+      "y": 10.0,
+      "scale": 1.0
+    },
+    "Diana Crown Of Avarice": {
+      "x": 990.0538,
+      "y": 16.332716,
+      "scale": 1.0
+    }
+  }
+}

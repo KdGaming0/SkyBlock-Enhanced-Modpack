@@ -1,19 +1,21 @@
 {
     // The version of the config file. Do not change this unless you know what you are doing.
-    "rconfig:version": 2,
+    "rconfig:version": 3,
     "profileSpying": true,
     "profileChatClick": true,
     "profileChatClickOther": false,
-    // Valid Values: USD, EUR, JPY, GBP, AUD, CAD, CHF, CNH, HKD, NZD, CZK, ZWL, INR, BTC, ETH, DOGE
+    // Valid Values: AUD, ARS, BRL, CAD, CHF, CNH, CZK, CLP, DKK, EUR, GBP, HKD, HUF, INR, IDR, JPY, KRW, MXN, MYR, NZD, NOK, PLN, PHP, RUB, RON, SGD, SEK, THB, TRY, TWD, USD, UAH, VND, ZAR, ZWG, BTC, DOGE, ETH, LTC, SOL
     "currency": "USD",
     "alignCategoryButtonsLeft": true,
     "showPronouns": true,
+    "showPronounsDecoration": true,
     // Valid Values: OFF, OPEN_PV, BREAKDOWN
     "partyFinderMessage": "OPEN_PV",
     "disableOutsideHypixel": false,
     "skillOverflow": false,
     "displayScaling": false,
     "theme": "skyblock-pv:neu",
+    "seenAutoThemes": [],
     "socials": true,
     "rememberLastTab": true,
     // Valid Values: PARTY, FRIENDS, LOBBY
@@ -22,6 +24,7 @@
         "FRIENDS",
         "LOBBY"
     ],
+    "replaceStatisticsButton": true,
     "Dev": {
         "devMode": false,
         "hoppityParser": false,

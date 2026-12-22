@@ -1,1588 +1,507 @@
 {
-  "positions": {
-    "dynamic": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
+  "configs": {
+    "lotus_atoll": {
+      "hud": {
+        "widgets": {}
       },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
+      "tab": {
+        "widgets": {}
       },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "garden": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_farming": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 0,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "hub": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 255,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "farming_1": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "foraging_1": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 205,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "combat_1": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 240,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "combat_2": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "combat_3": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 175,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "hud_slayer",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 5,
-        "layer": "HUD"
-      }
-    },
-    "crimson_isle": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 235,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "mining_1": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "mining_2": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
+      "secondary_tab": {
+        "widgets": {}
       }
     },
     "mining_3": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 2,
-        "layer": "HUD"
+      "hud": {
+        "widgets": {
+          "commissions": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 6,
+              "relative_y": 180
+            }
+          },
+          "powders": {
+            "config": {},
+            "position": {
+              "parent": "commissions",
+              "parent_anchor": {
+                "v": "BOTTOM",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 0,
+              "relative_y": 2
+            }
+          }
+        }
       },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
+      "tab": {
+        "widgets": {}
       },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 6,
-        "relative_y": 180,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
+      "secondary_tab": {
+        "widgets": {}
       }
     },
-    "fishing_1": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
+    "garden": {
+      "hud": {
+        "widgets": {}
       },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
+      "tab": {
+        "widgets": {}
       },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "dungeon_hub": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "winter": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "rift": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 6,
-        "relative_y": 230,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "dark_auction": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "crystal_hollows": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 4,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
-      },
-      "hud_crystals": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 44,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 6,
-        "relative_y": 170,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "dungeon": {
-      "Dungeon Splits": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "CENTER",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "CENTER",
-          "h": "LEFT"
-        },
-        "relative_x": 5,
-        "relative_y": 0,
-        "layer": "HUD"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      }
-    },
-    "kuudra": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
-      }
-    },
-    "mineshaft": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
-      },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
-      },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
-      },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
-      },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
+      "secondary_tab": {
+        "widgets": {}
       }
     },
     "foraging_2": {
-      "powders": {
-        "parent": "commissions",
-        "parent_anchor": {
-          "v": "BOTTOM",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 0,
-        "relative_y": 8,
-        "layer": "HUD"
+      "hud": {
+        "widgets": {}
       },
-      "hud_slayer": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 125,
-        "layer": "DEFAULT"
+      "tab": {
+        "widgets": {}
       },
-      "sweepDetails": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 6,
-        "relative_y": 235,
-        "layer": "DEFAULT"
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "dungeon_hub": {
+      "hud": {
+        "widgets": {}
       },
-      "hud_fishing": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "RIGHT"
-        },
-        "relative_x": -8,
-        "relative_y": 8,
-        "layer": "DEFAULT"
+      "tab": {
+        "widgets": {}
       },
-      "commissions": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 4,
-        "relative_y": 164,
-        "layer": "HUD"
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "farming_1": {
+      "hud": {
+        "widgets": {}
       },
-      "hud_end": {
-        "parent": "screen",
-        "parent_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "this_anchor": {
-          "v": "TOP",
-          "h": "LEFT"
-        },
-        "relative_x": 8,
-        "relative_y": 185,
-        "layer": "HUD"
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "winter": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "fishing_1": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "dark_auction": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "kuudra": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "mining_2": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "combat_3": {
+      "hud": {
+        "widgets": {
+          "hud_slayer": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 8,
+              "relative_y": 175
+            }
+          },
+          "hud_end": {
+            "config": {
+              "zealot_kills": true,
+              "protector_location": true
+            },
+            "position": {
+              "parent": "hud_slayer",
+              "parent_anchor": {
+                "v": "BOTTOM",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 0,
+              "relative_y": 5
+            }
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "dynamic": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "dungeon": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "combat_2": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "mineshaft": {
+      "hud": {
+        "widgets": {
+          "commissions": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 4,
+              "relative_y": 164
+            }
+          },
+          "powders": {
+            "config": {},
+            "position": {
+              "parent": "commissions",
+              "parent_anchor": {
+                "v": "BOTTOM",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 0,
+              "relative_y": 8
+            }
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "foraging_3": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "mining_1": {
+      "hud": {
+        "widgets": {}
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "foraging_1": {
+      "hud": {
+        "widgets": {
+          "hud_slayer": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 8,
+              "relative_y": 205
+            }
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "rift": {
+      "hud": {
+        "widgets": {
+          "hud_slayer": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 6,
+              "relative_y": 230
+            }
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "combat_1": {
+      "hud": {
+        "widgets": {
+          "hud_slayer": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 8,
+              "relative_y": 240
+            }
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "hub": {
+      "hud": {
+        "widgets": {
+          "hud_slayer": {
+            "config": {
+              "scale": 1.0,
+              "draw_border": true,
+              "draw_title": true,
+              "rounded_corners": true,
+              "background_opacity": 0.8
+            },
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 8,
+              "relative_y": 255
+            }
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "crystal_hollows": {
+      "hud": {
+        "widgets": {
+          "commissions": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 6,
+              "relative_y": 170
+            }
+          },
+          "hud_crystals": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 8,
+              "relative_y": 44
+            }
+          },
+          "powders": {
+            "config": {},
+            "position": {
+              "parent": "commissions",
+              "parent_anchor": {
+                "v": "BOTTOM",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 0,
+              "relative_y": 4
+            }
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
+      }
+    },
+    "crimson_isle": {
+      "hud": {
+        "widgets": {
+          "hud_slayer": {
+            "config": {},
+            "position": {
+              "parent_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "this_anchor": {
+                "v": "TOP",
+                "h": "LEFT"
+              },
+              "relative_x": 8,
+              "relative_y": 235
+            }
+          }
+        }
+      },
+      "tab": {
+        "widgets": {}
+      },
+      "secondary_tab": {
+        "widgets": {}
       }
     }
-  }
+  },
+  "copies": {
+    "hud": {},
+    "tab": {},
+    "secondary_tab": {}
+  },
+  "version": 13,
+  "_defaults_version": 1
 }

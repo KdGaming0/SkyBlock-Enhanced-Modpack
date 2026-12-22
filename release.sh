@@ -1,10 +1,12 @@
 #!/usr/bin/env bash
-source .env.release
 # ╔══════════════════════════════════════════════════════════╗
 # ║         SkyBlock Enhanced · Release Wizard              ║
 # ║  Run from repo root: ./release.sh                       ║
 # ╚══════════════════════════════════════════════════════════╝
 set -euo pipefail
+
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+[[ -f "$REPO_ROOT/.env.release" ]] && source "$REPO_ROOT/.env.release"
 
 # ─── Colours ────────────────────────────────────────────────────────────────
 RED='\033[0;31m'; GREEN='\033[0;32m'; YELLOW='\033[1;33m'
@@ -47,10 +49,11 @@ JENKINS_USER="KD1"           # your Jenkins login
 JENKINS_API_TOKEN="${JENKINS_API_TOKEN:-}"     # from env by default
 JENKINS_BUILD_TOKEN="${JENKINS_BUILD_TOKEN:-}" # from env by default
 
-REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PACK_DIR="$REPO_ROOT/$PACK_DIR_NAME"
 PAKKU_JSON="$PACK_DIR/pakku.json"
 MODPACK_JSON="$PACK_DIR/.pakku/overrides/packcore/modpack.json"
+BASE_MODS_JSON="$PACK_DIR/.pakku/overrides/packcore/base_mods.json"
+MODLIST_JSON="$PACK_DIR/.pakku/client-overrides/config/crash_assistant/modlist.json"
 LOCK_FILE="$PACK_DIR/pakku-lock.json"
 ROOT_CHANGELOG="$REPO_ROOT/CHANGELOG.md"
 PACKCORE_MD_DIR="$PACK_DIR/.pakku/overrides/packcore/markdown"
@@ -60,6 +63,8 @@ NEW_VERSION=""
 BUMP_TYPE=""
 RELEASE_TYPE="release"      # "release" or "beta"
 TMP_OLD_LOCK=""
+TMP_DIFF_DIR=""
+TMP_CL_FILE=""
 PREV_TAG="none"              # previous release tag (resolved in step_pakku)
 CHANGELOG_BODY=""
 ROLLBACK_NEEDED=false
@@ -83,12 +88,346 @@ fi
 # Set VERBOSE=1 to see pakku diff debug output in step_changelog
 # e.g.: VERBOSE=1 ./release.sh
 
+# ─── PackCore base content list ──────────────────────────────────────────────
+# Generates packcore/base_mods.json with sorted top-level Fabric mod IDs,
+# resource packs, and shader packs (matching PackCore's ModDiffCalculator).
+update_base_mods() {
+    if ! command -v python3 &>/dev/null; then
+        print_err "python3 is required to update base_mods.json."
+        return 1
+    fi
+
+    print_step "Updating packcore/base_mods.json..."
+    local summary
+    if ! summary=$(python3 - "$PACK_DIR" "$BASE_MODS_JSON" <<'PY'
+import glob, json, os, sys, zipfile
+
+pack_dir, out_path = sys.argv[1], sys.argv[2]
+built_ins = {"minecraft", "java", "fabricloader"}
+jar_paths = sorted(
+    glob.glob(os.path.join(pack_dir, "mods", "*.jar"))
+    + glob.glob(os.path.join(pack_dir, ".pakku", "overrides", "mods", "*.jar"))
+    + glob.glob(os.path.join(pack_dir, ".pakku", "client-overrides", "mods", "*.jar"))
+)
+
+ids = set()
+for p in jar_paths:
+    try:
+        with zipfile.ZipFile(p, "r") as z:
+            if "fabric.mod.json" in z.namelist():
+                data = json.loads(z.read("fabric.mod.json").decode("utf-8-sig"), strict=False)
+                mid = str(data.get("id", "")).strip()
+                if mid and mid not in built_ins:
+                    ids.add(mid)
+    except Exception as e:
+        print(f"Warning: failed to read {os.path.basename(p)}: {e}", file=sys.stderr)
+
+def scan_packs(subdir):
+    entries = set()
+    for base in (
+        os.path.join(pack_dir, subdir),
+        os.path.join(pack_dir, ".pakku", "overrides", subdir),
+        os.path.join(pack_dir, ".pakku", "client-overrides", subdir),
+    ):
+        if not os.path.isdir(base):
+            continue
+        for name in os.listdir(base):
+            if name.startswith("."):
+                continue
+            full = os.path.join(base, name)
+            if os.path.isdir(full) or (os.path.isfile(full) and name.lower().endswith(".zip")):
+                entries.add(name)
+    return sorted(entries)
+
+base_mods = sorted(ids)
+base_rps = scan_packs("resourcepacks")
+base_shaders = scan_packs("shaderpacks")
+
+os.makedirs(os.path.dirname(out_path), exist_ok=True)
+tmp_path = out_path + ".tmp"
+with open(tmp_path, "w", encoding="utf-8") as f:
+    json.dump(
+        {
+            "baseMods": base_mods,
+            "baseResourcePacks": base_rps,
+            "baseShaders": base_shaders,
+        },
+        f,
+        indent=2,
+        ensure_ascii=False,
+    )
+    f.write("\n")
+os.replace(tmp_path, out_path)
+print(f"{len(base_mods)} mods, {len(base_rps)} resource packs, {len(base_shaders)} shaders")
+PY
+    ); then
+        print_err "Failed to update $BASE_MODS_JSON"
+        return 1
+    fi
+
+    print_ok "Updated ${BASE_MODS_JSON#"$REPO_ROOT"/} (${summary})"
+}
+
+# ─── Crash Assistant modlist.json ────────────────────────────────────────────
+# Generates config/crash_assistant/modlist.json with Modrinth base filenames,
+# Fabric metadata, CurseForge MurmurHash2, Modrinth SHA-1 hashes, and resource
+# packs so it stays fresh without needing a Jenkins round-trip.
+update_crash_assistant_modlist() {
+    if ! command -v python3 &>/dev/null; then
+        print_err "python3 is required to update Crash Assistant modlist.json."
+        return 1
+    fi
+
+    print_step "Updating Crash Assistant modlist.json..."
+    local count
+    if ! count=$(python3 - "$PACK_DIR" "$LOCK_FILE" "$MODLIST_JSON" <<'PY'
+import glob, hashlib, json, os, sys, zipfile
+
+pack_dir, lock_path, out_path = sys.argv[1], sys.argv[2], sys.argv[3]
+
+def cf_murmur2(data: bytes) -> int:
+    filtered = data.translate(None, b"\t\n\r ")
+    length = len(filtered)
+    m = 0x5bd1e995
+    r = 24
+    h = (1 ^ length) & 0xffffffff
+    i = 0
+    while length >= 4:
+        k = (filtered[i] | (filtered[i+1] << 8) | (filtered[i+2] << 16) | (filtered[i+3] << 24)) & 0xffffffff
+        k = (k * m) & 0xffffffff
+        k ^= (k >> r)
+        k = (k * m) & 0xffffffff
+        h = (h * m) & 0xffffffff
+        h ^= k
+        i += 4
+        length -= 4
+    if length == 3:
+        h ^= (filtered[i+2] << 16)
+    if length >= 2:
+        h ^= (filtered[i+1] << 8)
+    if length >= 1:
+        h ^= filtered[i]
+        h = (h * m) & 0xffffffff
+    h ^= (h >> 13)
+    h = (h * m) & 0xffffffff
+    h ^= (h >> 15)
+    return h & 0xffffffff
+
+modlist = {}
+mr_name_by_sha1 = {}
+lock_sha1s_by_name = {}
+
+# Include Fabric Loader entry and Modrinth filename map from pakku-lock.json
+try:
+    with open(lock_path, "r", encoding="utf-8") as f:
+        lock_data = json.load(f)
+    fabric_ver = lock_data.get("loaders", {}).get("fabric", "")
+    if fabric_ver:
+        loader_jar = f"fabric-loader-{fabric_ver}.jar"
+        key = f"{loader_jar} (modloader)"
+        modlist[key] = {
+            "jarName": key,
+            "modId": "fabric",
+            "name": "fabric",
+            "version": loader_jar,
+        }
+    for proj in lock_data.get("projects", []):
+        for fi in proj.get("files", []):
+            sha1 = fi.get("hashes", {}).get("sha1")
+            fname = fi.get("file_name")
+            if fname and sha1:
+                lock_sha1s_by_name.setdefault(fname, set()).add(sha1)
+                if fi.get("type") == "modrinth":
+                    mr_name_by_sha1[sha1] = fname
+except Exception as e:
+    print(f"Warning: could not read lock file metadata: {e}", file=sys.stderr)
+
+# Deduplicate by jar filename (prefer override dirs later if present)
+jars_by_name = {}
+for pattern in (
+    os.path.join(pack_dir, "mods", "*.jar"),
+    os.path.join(pack_dir, ".pakku", "overrides", "mods", "*.jar"),
+    os.path.join(pack_dir, ".pakku", "client-overrides", "mods", "*.jar"),
+):
+    for p in glob.glob(pattern):
+        jars_by_name[os.path.basename(p)] = p
+
+seen_mod_ids = {}
+hash_mismatches = []
+pending_entries = []
+for jar_name in sorted(jars_by_name.keys(), key=lambda s: s.lower()):
+    path = jars_by_name[jar_name]
+    try:
+        with open(path, "rb") as f:
+            raw = f.read()
+        sha1 = hashlib.sha1(raw).hexdigest()
+        if jar_name in lock_sha1s_by_name and sha1 not in lock_sha1s_by_name[jar_name]:
+            expected = ", ".join(sorted(lock_sha1s_by_name[jar_name]))
+            hash_mismatches.append(f"{jar_name} (got {sha1}, expected {expected})")
+        # Use Modrinth filename as the base when SHA-1 matches a Modrinth lockfile entry
+        entry_name = mr_name_by_sha1.get(sha1, jar_name)
+        entry = {"jarName": entry_name}
+        with zipfile.ZipFile(path, "r") as z:
+            if "fabric.mod.json" in z.namelist():
+                meta = json.loads(z.read("fabric.mod.json").decode("utf-8-sig"), strict=False)
+                mod_id = str(meta.get("id", "")).strip()
+                if mod_id:
+                    if mod_id in seen_mod_ids:
+                        print(
+                            f"Error: duplicate modId '{mod_id}' in {seen_mod_ids[mod_id]} and {jar_name}",
+                            file=sys.stderr,
+                        )
+                        sys.exit(1)
+                    seen_mod_ids[mod_id] = jar_name
+                    entry["modId"] = mod_id
+                    entry["name"] = str(meta.get("name", mod_id)).strip() or mod_id
+                    entry["version"] = str(meta.get("version", "")).strip()
+        entry["curseForgeHash"] = cf_murmur2(raw)
+        entry["modrinthHash"] = sha1
+        pending_entries.append((entry_name, entry))
+    except Exception as e:
+        print(f"Warning: failed to index {jar_name}: {e}", file=sys.stderr)
+
+if hash_mismatches:
+    print("Error: stale or mismatched jar(s) vs pakku-lock.json:", file=sys.stderr)
+    for msg in hash_mismatches:
+        print(f"  - {msg}", file=sys.stderr)
+    sys.exit(1)
+
+for entry_name, entry in sorted(pending_entries, key=lambda item: item[0].lower()):
+    modlist[entry_name] = entry
+
+# Include resource packs (matches config.toml: add_resourcepacks = true)
+rp_names = set()
+for rp_dir in (
+    os.path.join(pack_dir, "resourcepacks"),
+    os.path.join(pack_dir, ".pakku", "overrides", "resourcepacks"),
+    os.path.join(pack_dir, ".pakku", "client-overrides", "resourcepacks"),
+):
+    if not os.path.isdir(rp_dir):
+        continue
+    for name in os.listdir(rp_dir):
+        full = os.path.join(rp_dir, name)
+        if (os.path.isfile(full) and name.lower().endswith(".zip")) or (
+            os.path.isdir(full) and os.path.isfile(os.path.join(full, "pack.mcmeta"))
+        ):
+            rp_names.add(name)
+
+for name in sorted(rp_names, key=lambda s: s.lower()):
+    key = f"{name} (resourcepack)"
+    modlist[key] = {"jarName": key}
+
+os.makedirs(os.path.dirname(out_path), exist_ok=True)
+tmp_path = out_path + ".tmp"
+with open(tmp_path, "w", encoding="utf-8") as f:
+    json.dump(modlist, f, indent=2, ensure_ascii=False)
+    f.write("\n")
+os.replace(tmp_path, out_path)
+print(len(modlist))
+PY
+    ); then
+        print_err "Failed to update $MODLIST_JSON"
+        return 1
+    fi
+
+    print_ok "Updated ${MODLIST_JSON#"$REPO_ROOT"/} (${count} entries, Modrinth base naming)"
+}
+
+# Rewrites overrides/config/crash_assistant/modlist.json inside the exported
+# CurseForge zip for the current pakku.json version so jarName keys match
+# CurseForge's sanitized filenames.
+patch_curseforge_modlist() {
+    if ! command -v python3 &>/dev/null; then
+        print_err "python3 is required to patch CurseForge modlist.json."
+        return 1
+    fi
+
+    print_step "Patching CurseForge export modlist.json filenames..."
+    local result
+    if ! result=$(python3 - "$PACK_DIR" "$LOCK_FILE" "$PAKKU_JSON" <<'PY'
+import json, os, sys, zipfile
+
+pack_dir, lock_path, pakku_path = sys.argv[1], sys.argv[2], sys.argv[3]
+target = "overrides/config/crash_assistant/modlist.json"
+
+with open(pakku_path, "r", encoding="utf-8") as f:
+    pakku_data = json.load(f)
+
+pack_name = pakku_data.get("name", "")
+pack_version = pakku_data.get("version", "")
+if not pack_name or not pack_version:
+    print(f"Error: missing name or version in {pakku_path}", file=sys.stderr)
+    sys.exit(1)
+
+with open(lock_path, "r", encoding="utf-8") as f:
+    lock_data = json.load(f)
+
+cf_name_by_sha1 = {}
+for proj in lock_data.get("projects", []):
+    for fi in proj.get("files", []):
+        if fi.get("type") == "curseforge":
+            sha1 = fi.get("hashes", {}).get("sha1")
+            fname = fi.get("file_name")
+            if sha1 and fname:
+                cf_name_by_sha1[sha1] = fname
+
+zip_path = os.path.join(pack_dir, "build", "curseforge", f"{pack_name}-{pack_version}.zip")
+if not os.path.isfile(zip_path):
+    print(f"Error: expected CurseForge zip not found: {zip_path}", file=sys.stderr)
+    sys.exit(1)
+
+zips = [zip_path]
+
+patched_total = 0
+for zip_path in zips:
+    tmp_path = zip_path + ".tmp"
+    renamed = 0
+    found = False
+    with zipfile.ZipFile(zip_path, "r") as zin, zipfile.ZipFile(tmp_path, "w") as zout:
+        for info in zin.infolist():
+            data = zin.read(info.filename)
+            if info.filename == target:
+                found = True
+                modlist = json.loads(data.decode("utf-8-sig"))
+                new_modlist = {}
+                for key, entry in modlist.items():
+                    sha1 = entry.get("modrinthHash") if isinstance(entry, dict) else None
+                    cf_name = cf_name_by_sha1.get(sha1) if sha1 else None
+                    if cf_name and cf_name != key:
+                        entry = dict(entry)
+                        entry["jarName"] = cf_name
+                        new_modlist[cf_name] = entry
+                        renamed += 1
+                    else:
+                        new_modlist[key] = entry
+                data = (json.dumps(new_modlist, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+            zout.writestr(info, data)
+    if not found:
+        os.remove(tmp_path)
+        print(f"Error: {target} not found in {zip_path}", file=sys.stderr)
+        sys.exit(1)
+    os.replace(tmp_path, zip_path)
+    patched_total += renamed
+    print(f"{os.path.basename(zip_path)}: {renamed} renamed")
+PY
+    ); then
+        print_err "Failed to patch CurseForge modlist.json"
+        return 1
+    fi
+
+    print_ok "Patched CurseForge modlist.json ($result)"
+}
+
 # ─── Dependency check ───────────────────────────────────────────────────────
 check_deps() {
     local missing=()
-    for cmd in jq git; do
+    for cmd in jq git python3 curl; do
         command -v "$cmd" &>/dev/null || missing+=("$cmd")
     done
+    if (( ${#missing[@]} > 0 )); then
+        print_err "Missing required tools: ${missing[*]}"
+        exit 1
+    fi
 
     for f in "$PAKKU_JSON" "$LOCK_FILE"; do
         if [[ ! -f "$f" ]]; then
@@ -131,12 +470,13 @@ rollback_json() {
 
 trap_handler() {
     local ec=$?
+    [[ -n "${TMP_OLD_LOCK:-}" && -f "$TMP_OLD_LOCK" ]] && rm -f "$TMP_OLD_LOCK"
+    [[ -n "${TMP_DIFF_DIR:-}" && -d "$TMP_DIFF_DIR" ]] && rm -rf "$TMP_DIFF_DIR"
+    [[ -n "${TMP_CL_FILE:-}" && -f "$TMP_CL_FILE" ]] && rm -f "$TMP_CL_FILE"
     if [[ $ec -ne 0 ]]; then
         echo ""
         print_err "Script failed with exit code $ec."
         rollback_json
-        # Clean up temp files
-        [[ -n "${TMP_OLD_LOCK:-}" && -f "$TMP_OLD_LOCK" ]] && rm -f "$TMP_OLD_LOCK"
     fi
 }
 trap 'trap_handler' EXIT
@@ -324,7 +664,7 @@ step_version() {
     # If the current version is already a beta of the *same* base (e.g. 3.1.2-beta.1
     # and we're about to release 3.1.2-beta.2), suggest the next beta index.
     local next_beta_n=1
-    if [[ "$cur" =~ ^${base_version}-beta\.([0-9]+)$ ]]; then
+    if [[ "$cur" =~ ^${base_version//./\\.}-beta\.([0-9]+)$ ]]; then
         next_beta_n=$(( BASH_REMATCH[1] + 1 ))
     fi
     local V_BETA="${base_version}-beta.${next_beta_n}"
@@ -377,9 +717,10 @@ _apply_version_files() {
     # --- Update pakku.json ---
     local tmp_p
     tmp_p=$(mktemp)
-    if jq --arg v "$NEW_VERSION" '.version = $v' "$PAKKU_JSON" > "$tmp_p" && mv "$tmp_p" "$PAKKU_JSON"; then
+    if jq --arg v "$NEW_VERSION" '.version = $v' "$PAKKU_JSON" > "$tmp_p" && chmod 644 "$tmp_p" && mv "$tmp_p" "$PAKKU_JSON"; then
         print_ok "pakku.json updated"
     else
+        rm -f "$tmp_p"
         print_err "Failed to update pakku.json!"
         update_failed=true
     fi
@@ -388,9 +729,10 @@ _apply_version_files() {
     if [[ -f "$MODPACK_JSON" ]]; then
         local tmp_m
         tmp_m=$(mktemp)
-        if jq --arg v "$NEW_VERSION" '.modpackVersion = $v' "$MODPACK_JSON" > "$tmp_m" && mv "$tmp_m" "$MODPACK_JSON"; then
+        if jq --arg v "$NEW_VERSION" '.modpackVersion = $v' "$MODPACK_JSON" > "$tmp_m" && chmod 644 "$tmp_m" && mv "$tmp_m" "$MODPACK_JSON"; then
             print_ok "modpack.json updated (modpackVersion)"
         else
+            rm -f "$tmp_m"
             print_err "Failed to update modpack.json!"
             update_failed=true
         fi
@@ -494,12 +836,17 @@ step_pakku() {
         exit 1
     fi
 
+    update_base_mods || { cd "$REPO_ROOT"; exit 1; }
+    update_crash_assistant_modlist || { cd "$REPO_ROOT"; exit 1; }
+
     print_step "pakku export"
     if ! $PAKKU_CMD export; then
         cd "$REPO_ROOT"
         print_err "pakku export failed"
         exit 1
     fi
+
+    patch_curseforge_modlist || { cd "$REPO_ROOT"; exit 1; }
 
     cd "$REPO_ROOT"
     print_ok "Pakku pipeline complete"
@@ -560,7 +907,7 @@ _load_type_lookup() {
                | if test("resource") then "rp"
                  elif test("shader") then "shader"
                  else "mod" end) as $t
-            | ((.name // empty), (.files[]?.fileName // empty))
+            | ((.name | if type == "object" then .[] else . end), (.files[]?.file_name // empty))
             | select(. != null and . != "")
             | "\(.)\t\($t)"
         ' "$lock" 2>/dev/null)
@@ -962,8 +1309,17 @@ step_changelog() {
         fi
         if [[ -z "$PRIOR_CL" ]] && [[ -f "$ROOT_CHANGELOG" ]] \
             && [[ "$(head -n1 "$ROOT_CHANGELOG")" == "# 🛠 Update ${NEW_VERSION}" ]]; then
-            # Pull just the top entry (up to the second "---") out of CHANGELOG.md
-            PRIOR_CL=$(awk '/^---$/{c++; if(c==2){exit}} {print}' "$ROOT_CHANGELOG")
+            # Pull just the top entry (up to the next "# 🛠 Update " heading) out of CHANGELOG.md
+            PRIOR_CL=$(awk '
+                NR > 1 && /^# 🛠 Update / { exit }
+                { lines[++n] = $0 }
+                END {
+                    while (n > 0 && lines[n] ~ /^[[:space:]]*$/) n--
+                    if (n > 0 && lines[n] ~ /^---[[:space:]]*$/) n--
+                    while (n > 0 && lines[n] ~ /^[[:space:]]*$/) n--
+                    for (i = 1; i <= n; i++) print lines[i]
+                }
+            ' "$ROOT_CHANGELOG")
         fi
     fi
 
@@ -987,9 +1343,8 @@ step_changelog() {
     cd "$PACK_DIR"
 
     # ── Create a temp workspace to satisfy naming requirements ──────────────
-    local DIFF_DIR
-    DIFF_DIR=$(mktemp -d /tmp/pakku-diff-XXXXXX)
-    cp "$TMP_OLD_LOCK" "$DIFF_DIR/pakku-lock.json"
+    TMP_DIFF_DIR=$(mktemp -d /tmp/pakku-diff-XXXXXX)
+    cp "$TMP_OLD_LOCK" "$TMP_DIFF_DIR/pakku-lock.json"
 
     print_step "Running pakku diff (with filename alignment)..."
     local raw_diff=""
@@ -998,11 +1353,11 @@ step_changelog() {
     # Run diff using the specifically named temporary file
     if [[ "${VERBOSE:-}" == "1" ]]; then
         echo -e "  ${CYAN}[DEBUG]${NC} Comparing:"
-        echo -e "          Old: $DIFF_DIR/pakku-lock.json"
+        echo -e "          Old: $TMP_DIFF_DIR/pakku-lock.json"
         echo -e "          New: $(pwd)/pakku-lock.json"
     fi
 
-    raw_diff=$($PAKKU_CMD diff "$DIFF_DIR/pakku-lock.json" "pakku-lock.json" -v 2>&1) || {
+    raw_diff=$($PAKKU_CMD diff "$TMP_DIFF_DIR/pakku-lock.json" "pakku-lock.json" -v 2>&1) || {
         print_warn "pakku diff command returned an error."
     }
 
@@ -1019,7 +1374,8 @@ step_changelog() {
     fi
 
     # Cleanup the temp directory
-    rm -rf "$DIFF_DIR"
+    rm -rf "$TMP_DIFF_DIR"
+    TMP_DIFF_DIR=""
 
     cd "$REPO_ROOT"
 
@@ -1090,14 +1446,14 @@ step_changelog() {
             fi
             ;;
         3)
-            local tmp_cl
-            tmp_cl=$(mktemp /tmp/changelog-XXXXXX.md)
-            echo "$CHANGELOG_BODY" > "$tmp_cl"
+            TMP_CL_FILE=$(mktemp /tmp/changelog-XXXXXX.md)
+            echo "$CHANGELOG_BODY" > "$TMP_CL_FILE"
             echo -e "  Opening ${BOLD}${EDITOR:-nano}${NC}..."
             sleep 0.5
-            "${EDITOR:-nano}" "$tmp_cl"
-            CHANGELOG_BODY=$(cat "$tmp_cl")
-            rm -f "$tmp_cl"
+            "${EDITOR:-nano}" "$TMP_CL_FILE"
+            CHANGELOG_BODY=$(cat "$TMP_CL_FILE")
+            rm -f "$TMP_CL_FILE"
+            TMP_CL_FILE=""
             ;;
         *)
             print_err "Invalid choice"
@@ -1123,6 +1479,10 @@ step_changelog() {
     fi
 
     # ── Write files ──────────────────────────────────────────────────────────
+    if [[ "$DRY_RUN" == true ]]; then
+        print_warn "DRY-RUN: skipping writes to CHANGELOG.md and packcore/markdown/."
+        return
+    fi
 
     # Prepend to main CHANGELOG.md — unless the existing top entry is already
     # for this same version (e.g. a re-run after a failed CI attempt at the
@@ -1135,11 +1495,8 @@ step_changelog() {
         top_title=$(head -n1 <<< "$existing")
 
         if [[ "$top_title" == "# 🛠 Update ${NEW_VERSION}" ]]; then
-            # Each generated entry contains exactly one internal "---" (before
-            # the Troubleshooting footer), so the boundary between this top
-            # entry and the next one is the *second* "---" line encountered.
             local rest_after_top
-            rest_after_top=$(awk '/^---$/{c++; if(c==2){found=1; next}} found{print}' <<< "$existing")
+            rest_after_top=$(awk 'NR > 1 && /^# 🛠 Update / { found = 1 } found { print }' <<< "$existing")
             if [[ -n "$rest_after_top" ]]; then
                 printf '%s\n\n---\n\n%s\n' "$CHANGELOG_BODY" "$rest_after_top" > "$ROOT_CHANGELOG"
             else
@@ -1255,8 +1612,8 @@ _trigger_jenkins() {
 #  STEP 4 · GIT COMMIT & PUSH BRANCH  (Jenkins tags after its test passes)
 # ═══════════════════════════════════════════════════════════════════════════
 #
-#   Flow:  release.sh  →  push branch  →  Jenkins (launch-test + refresh
-#          modlist.json + create tag)  →  GitHub Actions (publish).
+#   Flow:  release.sh  →  push branch  →  Jenkins (launch-test + verify
+#          export + create tag)  →  GitHub Actions (publish).
 #
 #   This script NO LONGER creates or pushes tags. Jenkins owns tagging so
 #   that a release only ever gets tagged AFTER the headless launch-test
@@ -1288,10 +1645,33 @@ step_git() {
         fi
     fi
 
+    local current_branch
+    current_branch=$(git rev-parse --abbrev-ref HEAD)
+    if [[ "$current_branch" != "main" ]]; then
+        print_warn "Current branch is '${current_branch}', but Jenkins builds 'main'."
+        read -rp "  Continue pushing '${current_branch}' anyway? [y/N]: " branch_ok
+        branch_ok="${branch_ok:-N}"
+        if [[ ! "$branch_ok" =~ ^[Yy]$ ]]; then
+            print_err "Aborted — switch to 'main' before releasing."
+            exit 1
+        fi
+    fi
+
     # Jenkins reads this instead of deriving the tag from pakku.json, so a
     # hotfix can ship the same pack version under a distinct tag.
     printf '%s\n' "$intended_tag" > "$REPO_ROOT/.release-tag"
     print_ok "Wrote .release-tag → ${intended_tag}"
+
+    echo ""
+    print_step "Changes to be committed:"
+    git status --short | sed 's/^/    /'
+    echo ""
+    read -rp "  Stage and commit all listed changes? [Y/n]: " stage_ok
+    stage_ok="${stage_ok:-Y}"
+    if [[ ! "$stage_ok" =~ ^[Yy]$ ]]; then
+        print_err "Aborted by user."
+        exit 1
+    fi
 
     print_step "Staging all changes..."
     git add -A
@@ -1316,8 +1696,8 @@ step_git() {
         git commit --allow-empty -m "$commit_msg"
     fi
 
-    local current_branch
-    current_branch=$(git rev-parse --abbrev-ref HEAD)
+    # Commit succeeded — do not roll back JSON files if git push fails.
+    ROLLBACK_NEEDED=false
 
     print_step "Pushing branch ${current_branch} (Jenkins will pick this up)..."
     if ! git push origin "$current_branch"; then
@@ -1326,9 +1706,6 @@ step_git() {
         exit 1
     fi
 
-    # Push succeeded — the version files are now safely on the remote, so
-    # there's nothing to roll back.
-    ROLLBACK_NEEDED=false
     rm -f "$TMP_OLD_LOCK"
 
     print_ok "Pushed ${current_branch}"
@@ -1346,7 +1723,7 @@ step_git() {
 
     echo ""
     echo -e "${BOLD}${GREEN}  ✔ Branch pushed — handoff to Jenkins.${NC}"
-    echo -e "  Jenkins will now: launch-test → refresh modlist.json → tag ${BOLD}${intended_tag}${NC}"
+    echo -e "  Jenkins will now: launch-test → verify export → tag ${BOLD}${intended_tag}${NC}"
     echo -e "  The tag then triggers GitHub Actions to publish."
     echo ""
     [[ -n "$JENKINS_URL" ]] && echo -e "  Monitor Jenkins: ${CYAN}${JENKINS_URL}/job/${JENKINS_JOB}/${NC}"
@@ -1371,7 +1748,7 @@ Interactive release wizard for SkyBlock Enhanced.
 
 Flow: this script bumps the version, runs pakku, generates the changelog,
 then commits and PUSHES THE BRANCH. It does NOT tag. Jenkins picks up the
-push, runs the headless launch-test, refreshes modlist.json, and creates
+push, runs the headless launch-test, verifies export, and creates
 the release tag — which triggers GitHub Actions to publish.
 
 Retry: if a previous attempt's tag never made it to the remote (e.g. the
@@ -1431,11 +1808,10 @@ main() {
     # passes. Those tags won't exist locally until we fetch them, and
     # step_pakku uses the latest tag as the changelog baseline — so pull
     # them down first or the changelog will diff against a stale baseline.
-    if [[ "$DRY_RUN" != true ]]; then
-        print_step "Fetching remote tags (Jenkins creates release tags)..."
-        git fetch --tags --quiet origin 2>/dev/null \
-            || print_warn "Could not fetch tags — changelog baseline may be stale."
-    fi
+    # Fetch remote tags even in --dry-run (read-only) so the changelog baseline is accurate.
+    print_step "Fetching remote tags (Jenkins creates release tags)..."
+    git fetch --tags --quiet origin 2>/dev/null \
+        || print_warn "Could not fetch tags — changelog baseline may be stale."
 
     step_version
     step_pakku

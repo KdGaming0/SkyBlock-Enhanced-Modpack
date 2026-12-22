@@ -3,7 +3,7 @@
     "name": "Room Clear",
     "enabled": false,
     "settings": {
-      "Mode": "Both",
+      "Mode": "BOTH",
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -19,6 +19,8 @@
       "Health Display": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -29,18 +31,17 @@
     "name": "Melody Message",
     "enabled": true,
     "settings": {
-      "Send Melody Message": true,
-      "Melody Message": "Melody Terminal start!",
       "Melody Progress": false,
       "Melody Send Coords": false,
-      "Broadcast Progress": true,
       "Progress GUI": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
-      "Show Own": false,
+      "Show Player": "NONE",
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -51,27 +52,38 @@
       "Splits Display HUD": {
         "x": 21,
         "y": 508,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": true
       },
       "Current Split HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Fixed Width": true,
       "Boss Entry Split": true,
-      "Send Splits": true,
+      "Show 0 splits": false,
       "Show Tick Time": true,
-      "Split Location": "Both",
+      "Location": "BOTH",
       "KuudraT5": {},
       "KuudraT4": {},
       "KuudraT3": {},
       "KuudraT2": {},
       "KuudraT1": {},
       "DungeonE": {},
-      "DungeonF1": {},
+      "DungeonF1": {
+        "§2Blood Open": 789.284,
+        "§bBlood Clear": 67.012,
+        "§dPortal Entry": 7.875,
+        "§cBonzo\u0027s Sike": 18.364,
+        "§4Cleared": 7.093,
+        "§1Total": 889.628
+      },
       "DungeonF2": {},
       "DungeonF3": {},
       "DungeonF4": {},
@@ -107,9 +119,11 @@
     "enabled": true,
     "settings": {
       "Spirit Bear": {
-        "x": 453,
-        "y": 336,
-        "scale": 2.6000001,
+        "relX": 0.2425829,
+        "relY": 0.24857143,
+        "width": 56,
+        "height": 9,
+        "scale": 1.2000005,
         "enabled": true
       },
       "Keybind": "key.keyboard.unknown"
@@ -149,13 +163,12 @@
     "name": "Leap Menu",
     "enabled": false,
     "settings": {
-      "Sorting": "Odin Sorting",
-      "On Key Release": false,
+      "Sorting": "ODIN",
       "Only Classes": false,
       "Color Style": false,
       "Background Color": "#262626BF",
-      "Render Scale": 1.0000000149011612,
-      "Mode": "Corners",
+      "Render Scale": 1.0,
+      "Mode": "CORNERS",
       "Top Left": "key.keyboard.unknown",
       "Top Right": "key.keyboard.unknown",
       "Bottom Left": "key.keyboard.unknown",
@@ -166,22 +179,14 @@
       "Mage": "key.keyboard.unknown",
       "Tank": "key.keyboard.unknown",
       "Leap Announce": true,
-      "Keybind": "key.keyboard.unknown"
+      "Only Left Click": false
     }
   },
   {
     "name": "King Relic",
     "enabled": false,
     "settings": {
-      "Relic Hud": {
-        "x": 10,
-        "y": 10,
-        "scale": 2.0,
-        "enabled": false
-      },
-      "Relic Time": true,
       "Relic Beacon": true,
-      "Relic Spawn Ticks": 38.0,
       "Relics": {},
       "Keybind": "key.keyboard.unknown"
     }
@@ -193,6 +198,8 @@
       "Breaker Display": {
         "x": 1260,
         "y": 1259,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": true
       },
@@ -221,6 +228,7 @@
       "Send Mimic Message": false,
       "Send Prince Message": true,
       "Send Bat Message": true,
+      "Mark Trapped Chests": true,
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -258,18 +266,18 @@
       "First Color": "#55FF557F",
       "Second Color": "#FFAA007F",
       "Third Color": "#FF55557F",
-      "Style": "Filled Outline",
+      "Style": "FILLED_OUTLINE",
       "Announce Progress": true,
       "Block Wrong Clicks": true,
       "Block Wrong on Start": true,
-      "Max Start Clicks": 4.0,
+      "Max Start Clicks": 4,
       "Custom Click Sounds": false,
       "Correct Sound": "entity.experience_orb.pickup",
-      "Correct Sound Pitch": 0.9999999776482582,
-      "Correct Sound Volume": 0.9999999776482582,
+      "Correct Sound Pitch": 1.0,
+      "Correct Sound Volume": 1.0,
       "Wrong Sound": "entity.blaze.hurt",
-      "Wrong Sound Pitch": 0.9999999776482582,
-      "Wrong Sound Volume": 0.9999999776482582,
+      "Wrong Sound Pitch": 1.0,
+      "Wrong Sound Volume": 1.0,
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -282,6 +290,23 @@
       "Openable Door Color": "#55FF55CC",
       "Wither Color": "#000000CC",
       "Blood Color": "#FF5555CC",
+      "Keybind": "key.keyboard.unknown"
+    }
+  },
+  {
+    "name": "Quiver Display",
+    "enabled": false,
+    "settings": {
+      "Show Name": true,
+      "Count Color": "#55FF55FF",
+      "Quiver HUD": {
+        "relX": 0.01,
+        "relY": 0.01,
+        "width": 0,
+        "height": 0,
+        "scale": 1.0,
+        "enabled": true
+      },
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -322,9 +347,14 @@
       "Disable in Boss": true,
       "Background Outline": "#1A1A1AFF",
       "Background Color": "#000000B2",
-      "Text Scaling": 0.45000000670552254,
-      "Player Names Scaling": 0.7500000111758709,
+      "Room Text": "BOTH",
+      "Text Scaling": 0.45000002,
+      "Player Names Scaling": 0.75,
       "Player Name Color": "#464646FF",
+      "Own Player Head": false,
+      "Player Head Scale": 1.0,
+      "Player Class Color Size": 1,
+      "Player Pointer Scale": 1.0,
       "Normal Room": "#6B3A11FF",
       "Puzzle Room": "#750085FF",
       "Trap Room": "#D87F33FF",
@@ -332,6 +362,7 @@
       "Entrance Room": "#148500FF",
       "Fairy Room": "#F4138BFF",
       "Champion Room": "#FEDF00FF",
+      "Pending Room": "#37415AFF",
       "Unknown Room": "#282828FF",
       "Normal Door": "#6B3A11FF",
       "Wither Door": "#000000FF",
@@ -339,10 +370,13 @@
       "Fairy Door": "#F4138BFF",
       "Unknown Door": "#1C1C1CFF",
       "Disable Prediction": false,
+      "Parse map websocket": true,
       "Dungeon Map": {
-        "x": 10,
-        "y": 10,
-        "scale": 2.0,
+        "relX": 0.0067658997,
+        "relY": 0.043835618,
+        "width": 128,
+        "height": 128,
+        "scale": 0.89999974,
         "enabled": true
       },
       "Keybind": "key.keyboard.unknown"
@@ -352,35 +386,35 @@
     "name": "Terminal Solver",
     "enabled": false,
     "settings": {
-      "Render type": "Odin",
-      "Normal Term Size": 3.0,
-      "Term Size": 2.0000000298023224,
+      "Render type": "ODIN",
+      "Normal Term Size": 3,
+      "Term Size": 2.0,
       "Roundness": 5.0,
-      "Slot gap": 2.0,
-      "Stop Tooltips": true,
-      "Middle Click GUI": true,
-      "Block Incorrect Clicks": true,
+      "Slot gap": 2,
+      "Client Prediction": true,
+      "Resolve timeout": 600,
       "Stop Melody Solver": false,
-      "Melody Size": 1.5000000223517418,
-      "Show Numbers": true,
-      "First Click Protection": 500.0,
-      "Hide Clicked": false,
-      "Resolve timeout": 600.0,
-      "Debug": false,
+      "Melody Size": 1.5,
+      "Rubix Mode": "FEWEST_CLICKS",
+      "Final Click Prot Time": 350,
       "Background": "#1A1A1AFF",
       "Panes": "#55FF55FF",
+      "Rubix Text": "#FFFFFFFF",
       "Rubix 1": "#55FF55FF",
       "Rubix 2": "#2A802AFF",
       "Rubix -1": "#AA0000FF",
       "Rubix -2": "#550000FF",
-      "Order 1": "#55FF55FF",
-      "Order 2": "#2A802AFF",
-      "Order 3": "#154015FF",
+      "Numbers Text": "#FFFFFFFF",
+      "Numbers 1": "#55FF55FF",
+      "Numbers 2": "#2A802AFF",
+      "Numbers 3": "#154015FF",
+      "Numbers 4": "#0B200BFF",
       "Starts With": "#55FF55FF",
       "Select": "#55FF55FF",
       "Melody Column": "#AA00AAFF",
       "Melody Pointer": "#55FF55FF",
       "Melody Background": "#262626FF",
+      "Debug": false,
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -388,7 +422,7 @@
     "name": "No Cursor Reset",
     "enabled": false,
     "settings": {
-      "Unhook Timeout": 150.0,
+      "Unhook Timeout": 150,
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -402,9 +436,9 @@
       "Floor": "F7",
       "Master Mode": true,
       "Inform Kicked": false,
-      "Minimum PB": 400.0,
-      "Minimum Secrets": 0.0,
-      "Magical Power": 1300.0,
+      "Minimum PB": 400,
+      "Minimum Secrets": 0,
+      "Magical Power": 1300,
       "Api Off Kick": false,
       "Kick Cache": true,
       "Keybind": "key.keyboard.unknown"
@@ -426,6 +460,16 @@
     }
   },
   {
+    "name": "Temporary Waypoints",
+    "enabled": false,
+    "settings": {
+      "From Party Chat": true,
+      "From All Chat": false,
+      "Personal Waypoint": false,
+      "Keybind": "key.keyboard.unknown"
+    }
+  },
+  {
     "name": "Hide Players",
     "enabled": false,
     "settings": {
@@ -442,8 +486,8 @@
       "Bind set key": "key.keyboard.unknown",
       "Bind Color": "#55FF55FF",
       "Line Width": 0.5,
-      "Line Display": "Hover",
-      "Profile": "Profile 1",
+      "Line Display": "HOVER",
+      "Profile": "PROFILE_1",
       "ProfileData": {}
     }
   },
@@ -453,15 +497,17 @@
     "settings": {
       "Allow Edits": false,
       "Allow Text Edit": false,
-      "Title Scale": 1.0000000149011612,
+      "Title Scale": 1.0,
       "Global Depth": false,
       "Editor HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": true
       },
-      "Waypoint Type": "None",
+      "Waypoint Type": "NONE",
       "Color": "#55FF55FF",
       "Filled": false,
       "Depth check": false,
@@ -486,47 +532,61 @@
       "Display in Ticks": false,
       "Display Symbol": true,
       "Show Prefix": true,
-      "Necron Hud": {
-        "x": 10,
-        "y": 10,
-        "scale": 2.0,
-        "enabled": false
-      },
       "Goldor Hud": {
-        "x": 453,
-        "y": 309,
-        "scale": 2.6000001,
+        "relX": 0.24006909,
+        "relY": 0.27714285,
+        "width": 51,
+        "height": 9,
+        "scale": 1.2000005,
         "enabled": true
       },
       "Start timer": true,
       "Storm Pad Hud": {
-        "x": 453,
-        "y": 281,
-        "scale": 2.6000001,
+        "relX": 0.23965517,
+        "relY": 0.30571428,
+        "width": 50,
+        "height": 9,
+        "scale": 1.2000005,
         "enabled": true
       },
       "Storm Lightning Hud": {
-        "x": 453,
-        "y": 227,
-        "scale": 2.6000001,
+        "relX": 0.25645757,
+        "relY": 0.22,
+        "width": 82,
+        "height": 9,
+        "scale": 1.2000005,
         "enabled": true
       },
       "Storm PY Hud": {
-        "x": 453,
-        "y": 254,
-        "scale": 2.6000001,
+        "relX": 0.2347973,
+        "relY": 0.33333334,
+        "width": 44,
+        "height": 9,
+        "scale": 1.1000005,
         "enabled": true
       },
-      "Outbounds Hud": {
-        "x": 10,
-        "y": 10,
-        "scale": 2.0,
+      "Storm Tick Hud": {
+        "relX": 0.01,
+        "relY": 0.01,
+        "width": 0,
+        "height": 0,
+        "scale": 1.0,
         "enabled": false
       },
-      "Secrets Hud": {
-        "x": 10,
-        "y": 10,
-        "scale": 2.0,
+      "Fire Freeze Hud": {
+        "relX": 0.01,
+        "relY": 0.01,
+        "width": 0,
+        "height": 0,
+        "scale": 1.0,
+        "enabled": false
+      },
+      "Server Lag Hud": {
+        "relX": 0.01,
+        "relY": 0.01,
+        "width": 0,
+        "height": 0,
+        "scale": 1.0,
         "enabled": false
       },
       "Keybind": "key.keyboard.unknown"
@@ -540,6 +600,8 @@
       "Party Commands": true,
       "Guild Commands": false,
       "Private Commands": true,
+      "Co-op Commands": true,
+      "Delay": 6,
       "Warp": true,
       "Coords (coords)": false,
       "Allinvite": true,
@@ -569,17 +631,29 @@
     }
   },
   {
-    "name": "Positional Messages",
+    "name": "Kuudra Tracker",
     "enabled": false,
     "settings": {
-      "Only in Dungeons": true,
-      "Once Per World": false,
-      "Show Positions": true,
-      "Height": 0.2,
-      "Depth Check": true,
-      "Show Message": true,
-      "Message Size": 1.0000000149011612,
-      "Pos Messages": [],
+      "Lines": 10,
+      "Kuudra Tracker HUD": {
+        "relX": 0.01,
+        "relY": 0.01,
+        "width": 0,
+        "height": 0,
+        "scale": 1.0,
+        "enabled": false
+      },
+      "Single Items": {},
+      "Multi Items": {},
+      "Paid Chests": 0,
+      "Free Chests": 0,
+      "Total Keys": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -587,7 +661,7 @@
     "name": "Terminal Simulator",
     "enabled": false,
     "settings": {
-      "Ping": 0.0,
+      "Ping": 0,
       "TermsimPBs": {},
       "Keybind": "key.keyboard.unknown"
     }
@@ -597,52 +671,25 @@
     "enabled": true,
     "settings": {
       "Dragon Timer": true,
-      "Timer Style": "Milliseconds",
+      "Timer Style": "MILLISECONDS",
       "Timer Symbol": true,
       "Dragon Timer HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Dragon Boxes": true,
+      "Target Tracer": true,
       "Dragon Title": true,
-      "Dragon Tracer": false,
-      "Send Dragon Confirmation": true,
       "Send Dragon Time Alive": true,
-      "Send Dragon Spawning": true,
       "Send Dragon Spawned": true,
       "Send Ice Sprayed": true,
       "Dragon Health": true,
-      "Dragon Priority": true,
-      "Normal Power": 0.0,
-      "Easy Power": 0.0,
-      "Purple Solo Debuff": "Tank",
-      "Solo Debuff on All Splits": true,
-      "Paul Buff": false,
+      "No Hit Tint": true,
       "DragonPBs": {},
-      "Keybind": "key.keyboard.unknown"
-    }
-  },
-  {
-    "name": "Inactive Waypoints",
-    "enabled": false,
-    "settings": {
-      "Show Terminals": true,
-      "Show Devices": true,
-      "Show Levers": true,
-      "Render Text": true,
-      "Render Beacon": true,
-      "Render Box": true,
-      "Hide Default": true,
-      "Color": "#FFFF5566",
-      "Depth check": false,
-      "Term Info": {
-        "x": 10,
-        "y": 10,
-        "scale": 2.0,
-        "enabled": false
-      },
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -650,7 +697,6 @@
     "name": "Secrets Counter",
     "enabled": false,
     "settings": {
-      "Secrets Counter": true,
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -661,6 +707,8 @@
       "Invulnerability Timer": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -674,23 +722,24 @@
     "settings": {
       "Invincibility Alert": true,
       "Announce Invincibility": true,
-      "Show": "Always",
-      "Equipped Mask": "#AA00AAFF",
+      "Only In Dungeons": true,
       "Show Spirit Mask": true,
       "Show Bonzo Mask": true,
       "Show Phoenix Pet": true,
-      "Only In Dungeons": true,
-      "Show On Item": true,
-      "Phoenix As Top Left": false,
-      "Display As Durability": false,
-      "Cooldown Color": "#262626FF",
       "Invincibility Timer": {
-        "x": 453,
-        "y": 81,
-        "scale": 3.4000003,
+        "relX": 0.23013245,
+        "relY": 0.0751634,
+        "width": 28,
+        "height": 42,
+        "scale": 1.3000015,
         "enabled": true
       },
       "Show In Boss": true,
+      "Show": "ALWAYS",
+      "Equipped Mask": "#AA00AAFF",
+      "Show on Item": false,
+      "Display As Durability": false,
+      "Cooldown Color": "#262626FF",
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -698,14 +747,9 @@
     "name": "Waypoints",
     "enabled": false,
     "settings": {
-      "From Party Chat": true,
-      "From All Chat": false,
-      "Personal Waypoint": false,
-      "Ping Waypoint": false,
-      "Ping Keybind": "key.keyboard.unknown",
-      "Send Pinged Location": false,
-      "Ping Waypoint Time": 15000.0,
-      "Ping Distance": 64.0,
+      "Text Scale": 1.0,
+      "Show Through Walls": false,
+      "Waypoints": [],
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -715,11 +759,13 @@
     "settings": {
       "Show Player Names": true,
       "Show Only Pre-Run": false,
-      "Puzzle HUD Position": {
-        "x": 10,
-        "y": 10,
-        "scale": 2.0,
-        "enabled": false
+      "Puzzle HUD": {
+        "relX": 0.01,
+        "relY": 0.01,
+        "width": 0,
+        "height": 0,
+        "scale": 1.0,
+        "enabled": true
       },
       "Keybind": "key.keyboard.unknown"
     }
@@ -730,7 +776,7 @@
     "settings": {
       "Highlight Starred Mobs": false,
       "Highlight color": "#FFFFFFFF",
-      "Render Style": "Filled Outline",
+      "Render Style": "FILLED_OUTLINE",
       "Hide non-starred names": true,
       "Teammate Class Glow": true,
       "Keybind": "key.keyboard.unknown"
@@ -774,6 +820,8 @@
       "Spring Boots": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -791,12 +839,10 @@
     "name": "Player Size",
     "enabled": false,
     "settings": {
-      "Dev Size": true,
+      "Use Client Size": false,
       "Size X": 1.0,
       "Size Y": 1.0,
       "Size Z": 1.0,
-      "Wings": false,
-      "Wings Color": "#FFFFFFFF",
       "Passcode": "odin",
       "Keybind": "key.keyboard.unknown"
     }
@@ -811,6 +857,8 @@
       "Build Helper": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -822,51 +870,30 @@
     "name": "Map Info",
     "enabled": false,
     "settings": {
+      "300 Score Alert": true,
       "Highlight Portal": true,
       "Disable in boss": true,
-      "300 Score Title": true,
-      "Print Score Time": true,
-      "Paul Settings": "Automatic",
-      "Full Hud": {
-        "x": 10,
-        "y": 10,
-        "scale": 2.0,
-        "enabled": false
-      },
-      "Flip Crypts and Score": false,
-      "Include Remaining": false,
-      "Remaining Secrets": "Minimum",
-      "Width": 160.0,
-      "Deaths": "Deaths",
-      "Hud Background": false,
-      "Hud Margin": 0.0,
-      "Hud Background Color": "#5555557F",
-      "Compact Secrets": {
-        "x": 10,
-        "y": 10,
-        "scale": 2.0,
-        "enabled": false
-      },
-      "Compact Include remaining": false,
-      "Min Secrets": "Minimum",
-      "Secret Background": false,
-      "Secret Margin": 0.0,
-      "Secret Background Color": "#5555557F",
-      "Compact Score": {
-        "x": 10,
-        "y": 10,
-        "scale": 2.0,
-        "enabled": false
-      },
-      "Score Background": false,
-      "Score Margin": 0.0,
-      "Score Background Color": "#5555557F",
       "Room Secrets": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
+      "Full Hud": {
+        "x": 10,
+        "y": 10,
+        "width": 0,
+        "height": 0,
+        "scale": 2.0,
+        "enabled": false
+      },
+      "Include Remaining": false,
+      "Remaining Secrets": "MINIMUM",
+      "Width": 160,
+      "Deaths": "DEATHS",
+      "Background Color": "#55555500",
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -877,7 +904,7 @@
       "Show Bits": true,
       "Show Class EXP": true,
       "Show Combat Stats": true,
-      "Show Team Stats": "Both",
+      "Show Team Stats": "BOTH",
       "Show Teammates": false,
       "Keybind": "key.keyboard.unknown"
     }
@@ -890,6 +917,8 @@
       "Fresh timer": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -902,7 +931,7 @@
     "settings": {
       "Mana Drain": true,
       "Auto Requeue": true,
-      "Requeue Delay": 20.0,
+      "Requeue Delay": 20,
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -913,12 +942,14 @@
       "Warp Cooldown": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Announce Kick": false,
       "Auto Requeue": false,
-      "Requeue Delay": 2.0,
+      "Requeue Delay": 2,
       "Disable on leave/kick": true,
       "Keybind": "key.keyboard.unknown"
     }
@@ -929,13 +960,12 @@
     "settings": {
       "Click Sounds": true,
       "Click Sound": "entity.blaze.hurt",
-      "Click Sound Pitch": 0.9999999776482582,
-      "Click Sound Volume": 0.9999999776482582,
+      "Click Sound Pitch": 1.0,
+      "Click Sound Volume": 1.0,
       "Complete Sounds": false,
       "Completion Sound": "entity.experience_orb.pickup",
-      "Completion Sound Pitch": 0.9999999776482582,
-      "Completion Sound Volume": 0.9999999776482582,
-      "Cancel Last Click": false,
+      "Completion Sound Pitch": 1.0,
+      "Completion Sound Volume": 1.0,
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -943,36 +973,39 @@
     "name": "Click GUI",
     "enabled": false,
     "settings": {
+      "Click GUI Size": 2.0,
       "Chat notifications": true,
       "Color": "#3296DCFF",
-      "Rounded Panel Bottoms": true,
-      "API URL": "https://api.odtheking.com/hypixel/",
+      "API url": "https://hypixel.odtheking.com/",
       "Socket URL": "wss://ws.odtheking.com/",
       "Developer Message": false,
-      "Panel Settings": {
+      "Core loggings": false,
+      "First join": false,
+      "Favorite Colors": {},
+      "Panel Data": {
         "Dungeon": {
-          "x": 10.0,
-          "y": 10.0,
+          "x": 10,
+          "y": 10,
           "extended": true
         },
         "Boss": {
-          "x": 270.0,
-          "y": 10.0,
+          "x": 180,
+          "y": 10,
           "extended": true
         },
         "Render": {
-          "x": 530.0,
-          "y": 10.0,
+          "x": 350,
+          "y": 10,
           "extended": true
         },
         "Skyblock": {
-          "x": 790.0,
-          "y": 10.0,
+          "x": 520,
+          "y": 10,
           "extended": true
         },
         "Nether": {
-          "x": 1050.0,
-          "y": 10.0,
+          "x": 690,
+          "y": 10,
           "extended": true
         }
       },
@@ -985,9 +1018,13 @@
     "settings": {
       "Hide Claimed": true,
       "Use Salvaged": false,
+      "Kuudra Pet Bonus": 0.0,
+      "Lava Leech Bonus": 0.0,
       "Croesus Chest HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -1000,13 +1037,15 @@
     "settings": {
       "Name Color": "#3296DCFF",
       "Value Color": "#FFFFFFFF",
-      "Direction": "Horizontal",
+      "Direction": "HORIZONTAL",
       "Show FPS": true,
       "Show TPS": true,
       "Show Ping": true,
       "Performance HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": true
       },
@@ -1030,6 +1069,8 @@
       "Blessing Display": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": true
       },
@@ -1041,17 +1082,17 @@
     "enabled": false,
     "settings": {
       "Show Guess": true,
-      "Color": "#FFAA00D8",
+      "Success Color": "#55FF55FF",
       "Show when failed": true,
       "Fail Color": "#FF5555D8",
-      "Render Style": "Outline",
+      "Box Style": "FILLED_OUTLINE",
       "Use Server Position": false,
       "Full Block": false,
       "Depth": false,
       "Custom Sounds": false,
       "Etherwarp Sound": "entity.experience_orb.pickup",
-      "Etherwarp Sound Pitch": 0.9999999776482582,
-      "Etherwarp Sound Volume": 0.9999999776482582,
+      "Etherwarp Sound Pitch": 1.0,
+      "Etherwarp Sound Volume": 1.0,
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -1082,28 +1123,37 @@
       "Use Optimized Patterns": false,
       "Blaze Solver": true,
       "Blaze Solver Next Line": true,
-      "Blaze Solver Lines": 1.0,
+      "Blaze Solver Line": 2,
       "Blaze Solver Lines Width": 2.0,
-      "Blaze Style": "Outline",
+      "Blaze Style": "OUTLINE",
       "First Color": "#55FF55BF",
       "Second Color": "#FFAA00BF",
       "Third Color": "#FF5555BF",
       "Other Color": "#FFFFFF4C",
       "Send Complete": false,
+      "Hide Blazes": true,
       "Creeper Beams Solver": true,
-      "Beams Style": "Filled Outline",
+      "Beams Style": "FILLED_OUTLINE",
       "Beams Tracer": false,
-      "Beams Color Alpha": 0.7000000104308128,
+      "Beams Color Alpha": 0.7,
       "Weirdos Solver": true,
       "Weirdos Correct Color": "#55FF55B2",
       "Weirdos Wrong Color": "#FF5555B2",
-      "Weirdos Style": "Filled Outline",
+      "Weirdos Style": "FILLED_OUTLINE",
       "Quiz Solver": true,
       "Quiz Color": "#55FF55BF",
       "Quiz Depth": false,
+      "Quiz Timer Hud": {
+        "relX": 0.01,
+        "relY": 0.01,
+        "width": 0,
+        "height": 0,
+        "scale": 1.0,
+        "enabled": false
+      },
       "Boulder Solver": true,
       "Show All Boulder Clicks": false,
-      "Boulder Style": "Outline",
+      "Boulder Style": "OUTLINE",
       "Boulder Color": "#55FF557F",
       "Puzzle Timers": true,
       "Draft prompt": true,
@@ -1114,13 +1164,12 @@
     "name": "Blood Camp",
     "enabled": false,
     "settings": {
-      "Move Prediction": true,
-      "Move Message": true,
-      "Party Move Message": false,
-      "Kill Title": true,
+      "Move alert": true,
       "Move HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
@@ -1131,9 +1180,8 @@
       "Box Size": 1.0,
       "Line": true,
       "Time Left": true,
-      "Offset": 40.0,
-      "Tick": 38.0,
-      "Interpolation": true,
+      "Offset": 40,
+      "Tick": 38,
       "Ping Offset": true,
       "Mob Box Offset": 0.0,
       "Watcher Bar": true,
@@ -1146,23 +1194,26 @@
     "settings": {
       "Highlight State": true,
       "Highlight Profitable": true,
-      "Include Essence": true,
       "Hide Claimed": true,
       "Include Key": false,
       "Minimized": false,
       "Croesus Chest HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Chest Count HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
-      "Chest Warning Threshold": 55.0,
+      "Chest Warning Threshold": 55,
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -1185,7 +1236,7 @@
       "Next Page": "key.keyboard.unknown",
       "Previous Page": "key.keyboard.unknown",
       "Disable Unequip": false,
-      "Close If Already Equipped": false,
+      "Close If Equipped": false,
       "Pet 1": "key.keyboard.1",
       "Pet 2": "key.keyboard.2",
       "Pet 3": "key.keyboard.3",
@@ -1241,51 +1292,73 @@
       "Hide Mana": true,
       "Hide Overflow Mana": true,
       "Hide Defense": true,
+      "Hide Vitality": true,
       "Separate Overflow Mana": true,
       "Hide 0 Overflow": true,
       "Show Icons": true,
+      "Health Color": "#FF5555FF",
       "Health HUD": {
         "x": 10,
         "y": 10,
-        "scale": 2.0,
-        "enabled": false
-      },
-      "Health Color": "#FF5555FF",
-      "Mana HUD": {
-        "x": 10,
-        "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Mana Color": "#55FFFFFF",
-      "Overflow Mana HUD": {
+      "Mana HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Overflow Mana Color": "#00AAAAFF",
-      "Defense HUD": {
+      "Overflow Mana HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Defense Color": "#55FF55FF",
-      "EHP HUD": {
+      "Defense HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
+      "Vitality Color": "#AA0000FF",
+      "Vitality HUD": {
+        "relX": 0.01,
+        "relY": 0.01,
+        "width": 0,
+        "height": 0,
+        "scale": 1.0,
+        "enabled": false
+      },
       "EHP color": "#00AA00FF",
-      "Speed HUD": {
+      "EHP HUD": {
         "x": 10,
         "y": 10,
+        "width": 0,
+        "height": 0,
         "scale": 2.0,
         "enabled": false
       },
       "Speed color": "#FFFFFFFF",
+      "Speed HUD": {
+        "x": 10,
+        "y": 10,
+        "width": 0,
+        "height": 0,
+        "scale": 2.0,
+        "enabled": false
+      },
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -1293,11 +1366,31 @@
     "name": "Mage Beam",
     "enabled": true,
     "settings": {
-      "Duration": 40.0,
+      "Duration": 40,
       "Color": "#00DFF9FF",
       "Depth Check": true,
       "Hide Particles": true,
-      "Min Points": 3.0,
+      "Min Points": 3,
+      "Keybind": "key.keyboard.unknown"
+    }
+  },
+  {
+    "name": "Terminals Status",
+    "enabled": false,
+    "settings": {
+      "Term Info": {
+        "relX": 0.01,
+        "relY": 0.01,
+        "width": 0,
+        "height": 0,
+        "scale": 1.0,
+        "enabled": false
+      },
+      "Show": "All",
+      "Style": "Full",
+      "Waypoint color": "#FFFF55FF",
+      "Through Walls": true,
+      "Hide Default": true,
       "Keybind": "key.keyboard.unknown"
     }
   },
@@ -1306,18 +1399,19 @@
     "enabled": true,
     "settings": {
       "Secret Boxes": true,
-      "Style": "Filled Outline",
-      "Color": "#FFAA0066",
+      "Box style": "FILLED_OUTLINE",
+      "Box color": "#FFAA00CC",
       "Depth check": true,
       "Locked Color": "#FF555566",
-      "Time To Stay": 7.0,
+      "Time To Stay": 7,
       "Box In Boss": false,
       "Item Boxes": true,
       "Secret Chime": true,
       "Chime Sound": "block.wool.break",
-      "Chime Sound Pitch": 0.9999999776482582,
-      "Chime Sound Volume": 0.6899999845772982,
+      "Chime Sound Pitch": 1.0,
+      "Chime Sound Volume": 0.69,
       "Chime In Boss": true,
+      "Close Chest On Input": false,
       "Keybind": "key.keyboard.unknown"
     }
   }

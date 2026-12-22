@@ -16,6 +16,9 @@
     },
     "Terminals": {
       "termNumbers": false,
+      "showLevers": true,
+      "showDevs": true,
+      "termForce": false,
       "selectedRole": 4,
       "preset": 1,
       "showTermClass": false,
@@ -64,6 +67,22 @@
     },
     "Join Info": {
       "joinInfo": false
+    },
+    "Healer Wish Alert": {
+      "pleaseWish": false,
+      "pleaseWish.message": "\u00266Wish"
+    },
+    "ADG Helper": {
+      "healerTT": false,
+      "healerTT.hud": false,
+      "healerTT.inTicks": false,
+      "healerTT.leap": 399,
+      "healerTT.leapMessage": "\u0026bLeap Mage!",
+      "healerTT.pad": 599,
+      "healerTT.padMessage": "\u0026dPad!",
+      "bossWP": false,
+      "bossWP.editing": false,
+      "bossWP.addWaypoint": 0
     }
   },
   "StellaNav": {
@@ -97,7 +116,9 @@
       "secretsAnchor": 3,
       "prioMiddle": false,
       "replaceText": false,
-      "roomPrediction": false
+      "roomPrediction": false,
+      "hideQuestion": true,
+      "showPrince": false
     },
     "Player Icons": {
       "iconScale": 1.0,
@@ -154,13 +175,16 @@
       "secretRoutes.stopRenderAfterGreen": false,
       "secretRoutes.fileName": "default.json",
       "secretRoutes.nextStep": 93,
-      "secretRoutes.lastStep": 91,
-      "secretRoutes.addCustom": -1
+      "secretRoutes.lastStep": 91
     },
     "Route Rendering": {
       "secretRoutes.text": true,
       "secretRoutes.startEsp": false,
+      "secretRoutes.showLine": true,
       "secretRoutes.textScale": 1.0,
+      "secretRoutes.lineWidth": 3.0,
+      "secretRoutes.lineColor": "#ff0000ff",
+      "secretRoutes.boxWidth": 3.0,
       "secretRoutes.startColor": "#00ff00ff",
       "secretRoutes.mineColor": "#ffa500ff",
       "secretRoutes.superboomColor": "#ff0000ff",
@@ -174,7 +198,8 @@
     },
     "Route Recording": {
       "secretRoutes.recordingHud": false,
-      "secretRoutes.recordingHud.minimized": false
+      "secretRoutes.recordingHud.minimized": false,
+      "secretRoutes.addCustom": -1
     }
   },
   "Msc.": {
@@ -192,6 +217,7 @@
     },
     "Pet Display": {
       "petDisplay": false,
+      "hidePet": false,
       "autopetMessages": false
     },
     "Health \u0026 Mana": {
@@ -212,7 +238,10 @@
       "bars.manaColor": "#0080ffff",
       "bars.ofmColor": "#8000ffff",
       "bars.defNum": false,
-      "bars.defenseColor": "#00ff80ff"
+      "bars.defenseColor": "#00ff80ff",
+      "bars.vitalityBar": false,
+      "bars.vitalityNum": false,
+      "bars.vitalityColor": "#b40000ff"
     },
     "Soulflow Display": {
       "soulflowDisplay": false
@@ -225,6 +254,18 @@
     },
     "Clean Prefixes": {
       "cleanPrefix": false
+    },
+    "Slot Locking": {
+      "slotLocking": false,
+      "slotLocking.lockKb": 0,
+      "slotLocking.lockColor": "#f38ba8ff",
+      "slotLocking.protectKb": 0,
+      "slotLocking.starred": false,
+      "slotLocking.bind": false,
+      "slotLocking.bindKb": 0,
+      "slotLocking.bindColor": "#865dd4ff",
+      "slotLocking.perSlotColor": false,
+      "slotLocking.bindLines": 1
     }
   }
 }

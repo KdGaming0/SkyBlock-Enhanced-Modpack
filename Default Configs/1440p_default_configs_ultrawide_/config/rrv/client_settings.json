@@ -1,22 +1,76 @@
 {
-  "enabled": "when_searching",
-  "background": false,
-  "itemWrapMode": true,
-  "appendModNamespace": true,
-  "rightIndex": true,
-  "centerSearch": true,
-  "showButtons": true,
-  "wrapScrolling": "on_buttons",
-  "sidePanel": "disabled",
-  "sidePanelEnabled": "with_item_view",
-  "namespaceTooltip": "hide",
-  "showProgressBar": false,
-  "fluidUnitDroplets": false,
-  "centerRecipeScreen": true,
-  "showRecipeId": false,
-  "recipeBookButton": false,
-  "recipeBookTheme": true,
-  "localFallback": "disabled",
-  "workstationDisplay": "hide",
-  "recipeSharing": false
+  "general": {
+    "show_item_view": "when_searching",
+    "show_side_panel": "with_item_view",
+    "client_settings_button": true,
+    "side_panel_settings_button": true
+  },
+  "style": {
+    "background": true,
+    "item_wrap_mode": true,
+    "namespace_tooltip": "hide",
+    "right_index": true,
+    "center_search": true,
+    "show_buttons": true,
+    "show_progress_bar": true,
+    "center_recipe_screen": true,
+    "recipe_book_theme": false,
+    "workstation_display": "in_footer",
+    "item_view_panel_max_width": 6,
+    "side_panel_max_width": 6
+  },
+  "advanced": {
+    "fluid_unit_droplets": false,
+    "show_recipe_id": false,
+    "local_fallback": "when_needed",
+    "index_sources": {
+      "registry": true,
+      "unique_recipe_output": false,
+      "resource_packs": true,
+      "creative": true
+    },
+    "search_filters": {
+      "item_tag": {
+        "prefix": "#",
+        "color": "light_purple",
+        "enabled": true
+      },
+      "creative_tab": {
+        "prefix": "%",
+        "color": "blue",
+        "enabled": true
+      },
+      "namespace": {
+        "prefix": "@",
+        "color": "gold",
+        "enabled": true
+      },
+      "id": {
+        "prefix": ":",
+        "color": "green",
+        "enabled": true
+      },
+      "data_component": {
+        "prefix": "$",
+        "color": "gray",
+        "enabled": true
+      },
+      "jei:color": {
+        "prefix": "^",
+        "color": "yellow",
+        "enabled": false
+      }
+    },
+    "search_tooltips": true,
+    "update_on_background_thread": true
+  },
+  "behaviour": {
+    "recipe_book_button": false,
+    "wrap_scrolling": "on_buttons",
+    "side_panel_contents": "disabled",
+    "recipe_sharing": true
+  },
+  "development": {
+    "show_exclusion_areas": false
+  }
 }

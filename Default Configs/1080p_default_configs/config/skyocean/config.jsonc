@@ -1,8 +1,8 @@
 {
     // The version of the config file. Do not change this unless you know what you are doing.
-    "rconfig:version": 13,
+    "rconfig:version": 15,
     "disableMessageTextShadow": false,
-    // Valid Values: DEFAULT, RAINBOW, BISEXUAL, GAY, LESBIAN, PANSEXUAL, ASEXUAL, NON_BINARY, TRANS, DISABLED
+    // Valid Values: DEFAULT, RAINBOW, BISEXUAL, GAY, LESBIAN, PANSEXUAL, ASEXUAL, NON_BINARY, TRANS, GENDERFLUID, DISABLED
     "prefixGradient": "DEFAULT",
     "clickablePrefix": true,
     // Valid Values: PREFIX, SUFFIX, LORE, NOTHING
@@ -12,10 +12,26 @@
         "whiteNonMessage": true,
         "piggyRepairHelper": true,
         "replyBoop": true,
+        "hideBlazetekkMessages": false,
+        "enableStylizedChatPrefixes": false,
+        // Valid Values: PARTY, GUILD, OFFICER, FRIEND, SKYBLOCK_COOP, NPC
+        "allowedStylizedChatPrefixes": [
+            "PARTY",
+            "GUILD",
+            "OFFICER",
+            "FRIEND",
+            "SKYBLOCK_COOP",
+            "NPC"
+        ],
+        "enableBridgeFormatter": false,
+        "bridgeFormatterIgn": "",
+        "bridgeFormatterStylizedChatPrefix": false,
         "enableSackNotification": true,
         "sackNotificationItems": [
             "Glossy Gemstone"
-        ]
+        ],
+        "markdownChat": false,
+        "allowUnderscoreItalic": false
     },
     "slayer": {
         "enableBlazeHighlight": true,
@@ -36,11 +52,35 @@
             "warning": false,
             "circleSurface": false,
             "circleOutline": true,
+            "circleColumn": false,
+            "circleMatchesPlayerY": false,
             "hideParticles": true,
             // Range: 0 - 100
             "surfaceTransparency": 50,
             // Range: 0 - 100
-            "outlineTransparency": 100
+            "outlineTransparency": 100,
+            // Range: 0 - 100
+            "columnTransparency": 25,
+            // Valid Values: OFF, MANUAL, AUTOMATIC
+            "announce": "OFF",
+            // Valid Values: PARTY_ONLY, CURRENT
+            "chatType": "PARTY_ONLY"
+        },
+        "wormhole": {
+            "warning": false,
+            "circleSurface": true,
+            "circleOutline": true,
+            "circleColumn": false,
+            "circleMatchesPlayerY": false,
+            "hideParticles": true,
+            // [Color Format: RGB]
+            "color": 11141290,
+            // Range: 0 - 100
+            "surfaceTransparency": 50,
+            // Range: 0 - 100
+            "outlineTransparency": 100,
+            // Range: 0 - 100
+            "columnTransparency": 25
         }
     },
     "foraging": {
@@ -50,6 +90,9 @@
         "hotfDisplayTotalLeft": true,
         "hotfReminder": true,
         "reminderTitle": true,
+        "hotfRepeatReminder": false,
+        // Range: 5 - 180
+        "hotfReminderInterval": 30,
         "galatea": {
             "muteThePhantoms": false,
             "moongladeBeaconColor": true,
@@ -72,6 +115,7 @@
             "startingSound": true,
             "rngSound": true,
             "backgroundMusic": true,
+            "useRegularSounds": false,
             "hueShiftingShader": true,
             // Valid Values: SLOWER, SLOW, NORMAL, FAST, FASTER, INSANE
             "shiftingShaderSpeed": "NORMAL",
@@ -93,11 +137,57 @@
             "hideItemsWithNoValue": true,
             "showTotalValue": true
         },
+        "sackHud": {
+            "enabled": true,
+            "background": true,
+            // Valid Values: LIGHT, DARK
+            "editorTheme": "DARK"
+        },
         "minionHelper": true,
+        "accessoriesHelper": true,
+        // Valid Values: MAXED, UPGRADE, UPGRADEABLE, MISSING, DUPLICATE, DOWNGRADE
+        "disabledAccessoryIcons": [
+            "MAXED"
+        ],
         "inventoryButtons": false,
+        "renderBehindBackgroundIfInactive": true,
         "salvagingHelper": false,
         "salvagingHelperHighlight": false,
-        "salvagingHelperBlockSalvage": false
+        "salvagingHelperBlockSalvage": false,
+        "enabled": false,
+        // Range: 1 - 16
+        "sampleAmount": 8,
+        // Range: 0 - 2
+        "sampleDistance": 1.0,
+        // Range: 0 - 1
+        "alphaCutoff": 0.03,
+        // Range: 0 - 1
+        "outlineAlpha": 1.0,
+        "baseRarityGlint": false,
+        // Valid Values: SQUARE, CIRCLE
+        "kernelType": "SQUARE",
+        // [Color Format: RGB]
+        "common": 16777215,
+        // [Color Format: RGB]
+        "uncommon": 5635925,
+        // [Color Format: RGB]
+        "rare": 4561919,
+        // [Color Format: RGB]
+        "epic": 10696174,
+        // [Color Format: RGB]
+        "legendary": 16748544,
+        // [Color Format: RGB]
+        "mythic": 16733695,
+        // [Color Format: RGB]
+        "divine": 5636095,
+        // [Color Format: RGB]
+        "ultimate": 13709864,
+        // [Color Format: RGB]
+        "special": 16733525,
+        // [Color Format: RGB]
+        "verySpecial": 16733525,
+        // [Color Format: RGB]
+        "admin": 16733525
     },
     "lore_modifiers": {
         "enableDrillCleanup": false,
@@ -115,17 +205,22 @@
         "modifyCommissions": true,
         "chAreaWalls": false,
         "puzzlerSolver": false,
+        "fetchurHelper": true,
         "forgeReminder": true,
         // Range: 1 - 30
         "forgeReminderDelay": 5,
         // Valid Values: WARP, CALL_FRED, BOTH
         "forgeReminderAction": "WARP",
+        "forgeReminderBusy": false,
         "hotmStackSize": false,
         "hotmTotalProgress": true,
         "hotmDisplayShiftCost": true,
         "hotmDisplayTotalLeft": true,
         "hotmReminder": true,
         "reminderTitle": true,
+        "hotmRepeatReminder": false,
+        // Range: 5 - 180
+        "hotmReminderInterval": 30,
         "metalDetectorSolver": false,
         "playDingOnFind": true,
         "showTitleOnFind": true,
@@ -153,6 +248,10 @@
         // Range: 50 - 2000
         "sequenceInputDelay": 250
     },
+    "text_replacements": {
+        "enabled": true,
+        "outsideSkyblock": true
+    },
     "gambling": {
         "dungeonsGambling": false,
         "gamblingInCroesus": true,
@@ -165,20 +264,9 @@
         // Range: 1 - 10
         "vanguardTime": 3
     },
-    "misc": {
-        "ministerInCalendar": false,
-        "previousServer": false,
-        // Type: Integer
-        "previousServerTime": 360,
-        "anvilHelper": false,
-        "itemStarStacksize": false,
-        "revertMasterStars": false,
+    "environmental": {
         "hideLightning": false,
-        "fullTextShadow": false,
-        "showHiddenPetCandy": false,
-        "hideEntityFire": false,
-        "hideImplosions": false,
-        // Valid Values: PRIVATE_ISLAND, HUB, DUNGEON_HUB, THE_BARN, THE_PARK, GOLD_MINES, DEEP_CAVERNS, DWARVEN_MINES, CRYSTAL_HOLLOWS, MINESHAFT, SPIDERS_DEN, THE_END, CRIMSON_ISLE, GARDEN, BACKWATER_BAYOU, LOTUS_ATOLL, GALATEA, THE_RIFT, DARK_AUCTION, THE_CATACOMBS, KUUDRA, JERRYS_WORKSHOP
+        // Valid Values: PRIVATE_ISLAND, HUB, DUNGEON_HUB, THE_BARN, THE_PARK, GOLD_MINES, DEEP_CAVERNS, DWARVEN_MINES, CRYSTAL_HOLLOWS, MINESHAFT, SPIDERS_DEN, THE_END, CRIMSON_ISLE, GARDEN, BACKWATER_BAYOU, LOTUS_ATOLL, GALATEA, TORRHUS_CANYON, SAFARI, THE_RIFT, DARK_AUCTION, THE_CATACOMBS, KUUDRA, JERRYS_WORKSHOP
         "islandCloudHider": [
             "DWARVEN_MINES",
             "CRYSTAL_HOLLOWS",
@@ -187,19 +275,48 @@
             "DUNGEON_HUB",
             "KUUDRA"
         ],
+        "netherFogDarkening": true,
+        // Range: 0 - 1
+        "netherFogScale": 0.25,
+        // Valid Values: NONE, TIME, MINUTES, BOTH
+        "nextWeatherInstantDisplayMode": "MINUTES",
+        // Range: 0 - 10
+        "nextWeatherHoverAmount": 4,
+        "alertOtherIslands": false,
+        "weatherTitleAlert": true
+    },
+    "misc": {
+        "ministerInCalendar": false,
+        "previousServer": false,
+        // Type: Integer
+        "previousServerTime": 360,
+        "anvilHelper": false,
+        "itemStarStacksize": false,
+        "revertMasterStars": false,
+        "quickJoinButton": false,
+        "quickJoinText": "Join {ip}",
+        "quickJoinIp": "mc.hypixel.net",
+        "fullTextShadow": false,
+        "showHiddenPetCandy": false,
+        "hideEntityFire": false,
+        "showOwnNameTag": false,
+        "hideImplosions": false,
         "museumArmourPieces": true,
         "customizationVanillaIntegration": false,
         "totemAnimation": false,
         "queueEstimation": true,
-        "netherFogDarkening": true,
-        // Range: 0 - 1
-        "netherFogScale": 0.25,
+        "ratHitbox": false,
+        "stereoPantsMute": false,
+        "itemSearchKeybindOnHover": false,
         // Valid Values: WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
         "itemSearchItemHighlight": "RED",
         // Valid Values: FILL, GLASS_PANE
         "itemSearchHighlightMode": "GLASS_PANE",
         // Range: 10 - 60
         "highlightTime": 10,
+        // Valid Values: BAZAAR, NPC
+        "priceSource": "BAZAAR",
+        "showTotalValue": true,
         "useReiSearchBar": false,
         "preserveLastSearch": false,
         "itemSearchWarpToIsland": false,
@@ -208,7 +325,6 @@
         "transparentArmorSelf": 100,
         // Range: 0 - 100
         "transparentArmorOthers": 100,
-        "ratHitbox": false,
         "mob_icons": {
             "enabled": false,
             // Valid Values: NORMAL, SHORT
@@ -258,7 +374,11 @@
             // [Color Format: RGB]
             "glacial": 16777215,
             // [Color Format: RGB]
-            "woodland": 16777215
+            "woodland": 16777215,
+            // [Color Format: RGB]
+            "critter": 16777215,
+            // [Color Format: RGB]
+            "timid": 16777215
         },
         "crafthelper": {
             "enabled": true,
@@ -266,7 +386,7 @@
             "hideCompleted": true,
             "parentAmount": true,
             "noRootItems": false,
-            // Valid Values: BUNDLE, CHEST, STORAGE, WARDROBE, SACKS, ACCESSORY_BAG, FORGE, INVENTORY, VAULT, MUSEUM, RIFT, DRILL_UPGRADE, ROD_UPGRADE, HUNT_AXE, TOOLKIT, SACK_OF_SACKS, HUNTING_BOX, FARMING_TOOLKIT
+            // Valid Values: BUNDLE, CHEST, STORAGE, WARDROBE, SACKS, ACCESSORY_BAG, FORGE, INVENTORY, VAULT, MUSEUM, RIFT, DRILL_UPGRADE, ROD_UPGRADE, HUNT_AXE, TOOLKIT, SACK_OF_SACKS, HUNTING_BOX, FARMING_TOOLKIT, EQUIPMENT_WARDROBE, CRYSTAL
             "disallowedSources": [],
             // Valid Values: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT, LEFT_OF_INVENTORY, RIGHT_OF_INVENTORY
             "position": "LEFT_OF_INVENTORY",
@@ -286,7 +406,7 @@
             "compactedCutoffDegree": 0
         },
         "fun": {
-            // Valid Values: NONE, SELF, PLAYERS, EVERYONE
+            // Valid Values: NONE, SELF, PLAYERS, OTHERS, EVERYONE
             "playerAnimals": "NONE",
             "entityType": "minecraft:cat",
             "outsideSkyblock": false,
@@ -297,34 +417,10 @@
                 "collar_color_other": "DEFAULT",
                 "baby_own": false,
                 "baby_other": false,
-                // Valid Values: RANDOM, WHITE, CREAMY, CHESTNUT, BROWN, BLACK, GRAY, DARK_BROWN
-                "horse_variant_own": "RANDOM",
-                // Valid Values: RANDOM, WHITE, CREAMY, CHESTNUT, BROWN, BLACK, GRAY, DARK_BROWN
-                "horse_variant_other": "RANDOM",
-                // Valid Values: RANDOM, NONE, WHITE, WHITE_FIELD, WHITE_DOTS, BLACK_DOTS
-                "horse_marking_own": "RANDOM",
-                // Valid Values: RANDOM, NONE, WHITE, WHITE_FIELD, WHITE_DOTS, BLACK_DOTS
-                "horse_marking_other": "RANDOM",
-                // Valid Values: RANDOM, LUCY, WILD, GOLD, CYAN, BLUE
-                "axolotl_variant_own": "RANDOM",
-                // Valid Values: RANDOM, LUCY, WILD, GOLD, CYAN, BLUE
-                "axolotl_variant_other": "RANDOM",
-                // Valid Values: RANDOM, KOB, SUNSTREAK, SNOOPER, DASHER, BRINELY, SPOTTY, FLOPPER, STRIPEY, GLITTER, BLOCKFISH, BETTY, CLAYFISH
-                "tropical_pattern_own": "RANDOM",
-                // Valid Values: RANDOM, KOB, SUNSTREAK, SNOOPER, DASHER, BRINELY, SPOTTY, FLOPPER, STRIPEY, GLITTER, BLOCKFISH, BETTY, CLAYFISH
-                "tropical_pattern_other": "RANDOM",
-                // Valid Values: RANDOM, TEMPERATE, WARM, COLD
-                "cow_variant_own": "RANDOM",
-                // Valid Values: RANDOM, TEMPERATE, WARM, COLD
-                "cow_variant_other": "RANDOM",
                 // Valid Values: RANDOM, SMALL, MEDIUM, LARGE
                 "salmon_variant_own": "RANDOM",
                 // Valid Values: RANDOM, SMALL, MEDIUM, LARGE
                 "salmon_variant_other": "RANDOM",
-                // Valid Values: RANDOM, TEMPERATE, WARM, COLD
-                "frog_variant_own": "RANDOM",
-                // Valid Values: RANDOM, TEMPERATE, WARM, COLD
-                "frog_variant_other": "RANDOM",
                 // Valid Values: RANDOM, CREAMY, WHITE, BROWN, GRAY
                 "llama_variant_own": "RANDOM",
                 // Valid Values: RANDOM, CREAMY, WHITE, BROWN, GRAY
@@ -333,14 +429,16 @@
                 "llama_trader_own": "RANDOM",
                 // Valid Values: RANDOM, ALWAYS, NEVER
                 "llama_trader_other": "RANDOM",
-                // Valid Values: RANDOM, PALE, SPOTTED, SNOWY, BLACK, ASHEN, RUSTY, WOODS, CHESTNUT, STRIPED
-                "wolf_variant_own": "RANDOM",
-                // Valid Values: RANDOM, PALE, SPOTTED, SNOWY, BLACK, ASHEN, RUSTY, WOODS, CHESTNUT, STRIPED
-                "wolf_variant_other": "RANDOM",
-                // Valid Values: RANDOM, TAME, WILD, ANGRY
-                "wolf_state_own": "RANDOM",
-                // Valid Values: RANDOM, TAME, WILD, ANGRY
-                "wolf_state_other": "RANDOM",
+                // Valid Values: RANDOM, DESERT, JUNGLE, PLAINS, SAVANNA, SNOW, SWAMP, TAIGA
+                "villager_type_own": "RANDOM",
+                // Valid Values: RANDOM, DESERT, JUNGLE, PLAINS, SAVANNA, SNOW, SWAMP, TAIGA
+                "villager_type_other": "RANDOM",
+                // Valid Values: RANDOM, NONE, ARMORER, BUTCHER, CARTOGRAPHER, CLERIC, FARMER, FISHERMAN, FLETCHER, LEATHERWORKER, LIBRARIAN, MASON, NITWIT, SHEPHERD, TOOLSMITH, WEAPONSMITH
+                "villager_profession_own": "RANDOM",
+                // Valid Values: RANDOM, NONE, ARMORER, BUTCHER, CARTOGRAPHER, CLERIC, FARMER, FISHERMAN, FLETCHER, LEATHERWORKER, LIBRARIAN, MASON, NITWIT, SHEPHERD, TOOLSMITH, WEAPONSMITH
+                "villager_profession_other": "RANDOM",
+                "snow_golem_block_own": "minecraft:air",
+                "snow_golem_block_other": "minecraft:air",
                 // Valid Values: RANDOM, WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
                 "sheep_color_own": "RANDOM",
                 // Valid Values: RANDOM, WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
@@ -353,50 +451,22 @@
                 "sheep_sheared_own": "RANDOM",
                 // Valid Values: RANDOM, ALWAYS, NEVER
                 "sheep_sheared_other": "RANDOM",
+                // Valid Values: RANDOM, LUCY, WILD, GOLD, CYAN, BLUE
+                "axolotl_variant_own": "RANDOM",
+                // Valid Values: RANDOM, LUCY, WILD, GOLD, CYAN, BLUE
+                "axolotl_variant_other": "RANDOM",
                 // Valid Values: RANDOM, TEMPERATE, WARM, COLD
-                "pig_variant_own": "RANDOM",
+                "frog_variant_own": "RANDOM",
                 // Valid Values: RANDOM, TEMPERATE, WARM, COLD
-                "pig_variant_other": "RANDOM",
-                // Valid Values: RANDOM, RED, BROWN
-                "mooshroom_variant_own": "RANDOM",
-                // Valid Values: RANDOM, RED, BROWN
-                "mooshroom_variant_other": "RANDOM",
-                // Valid Values: RANDOM, RED, SNOW
-                "fox_variant_own": "RANDOM",
-                // Valid Values: RANDOM, RED, SNOW
-                "fox_variant_other": "RANDOM",
-                "fox_eepy_own": false,
-                "fox_eepy_other": false,
-                // Type: Double
-                "fox_sleep_delay_own": 5.0,
-                // Type: Double
-                "fox_sleep_delay_other": 5.0,
-                // Valid Values: RANDOM, RED_BLUE, BLUE, GREEN, YELLOW_BLUE, GRAY
-                "parrot_variant_own": "RANDOM",
-                // Valid Values: RANDOM, RED_BLUE, BLUE, GREEN, YELLOW_BLUE, GRAY
-                "parrot_variant_other": "RANDOM",
-                // Valid Values: RANDOM, WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
-                "shulker_color_own": "RANDOM",
-                // Valid Values: RANDOM, WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
-                "shulker_color_other": "RANDOM",
+                "frog_variant_other": "RANDOM",
                 // Valid Values: RANDOM, NORMAL, LAZY, WORRIED, PLAYFUL, BROWN, WEAK, AGGRESSIVE
                 "panda_gene_own": "RANDOM",
                 // Valid Values: RANDOM, NORMAL, LAZY, WORRIED, PLAYFUL, BROWN, WEAK, AGGRESSIVE
                 "panda_gene_other": "RANDOM",
-                // Valid Values: RANDOM, ALWAYS, NEVER
-                "bogged_sheared_own": "RANDOM",
-                // Valid Values: RANDOM, ALWAYS, NEVER
-                "bogged_sheared_other": "RANDOM",
-                // Valid Values: RANDOM, UNAFFECTED, EXPOSED, WEATHERED, OXIDIZED
-                "copper_state_own": "RANDOM",
-                // Valid Values: RANDOM, UNAFFECTED, EXPOSED, WEATHERED, OXIDIZED
-                "copper_state_other": "RANDOM",
-                "copper_block_own": "minecraft:air",
-                "copper_block_other": "minecraft:air",
-                // Valid Values: DEFAULT, TABBY, BLACK, RED, SIAMESE, BRITISH_SHORTHAIR, CALICO, PERSIAN, RAGDOLL, WHITE, JELLIE, ALL_BLACK
-                "cat_variant_own": "DEFAULT",
-                // Valid Values: DEFAULT, TABBY, BLACK, RED, SIAMESE, BRITISH_SHORTHAIR, CALICO, PERSIAN, RAGDOLL, WHITE, JELLIE, ALL_BLACK
-                "cat_variant_other": "DEFAULT",
+                // Valid Values: RANDOM, NONE, LOW, MEDIUM, HIGH
+                "iron_golem_state_own": "RANDOM",
+                // Valid Values: RANDOM, NONE, LOW, MEDIUM, HIGH
+                "iron_golem_state_other": "RANDOM",
                 // Valid Values: RANDOM, TEMPERATE, WARM, COLD
                 "chicken_variant_own": "RANDOM",
                 // Valid Values: RANDOM, TEMPERATE, WARM, COLD
@@ -409,21 +479,76 @@
                 "rabbit_variant_own": "RANDOM",
                 // Valid Values: RANDOM, BROWN, WHITE, BLACK, WHITE_SPLOTCHED, GOLD, SALT, EVIL
                 "rabbit_variant_other": "RANDOM",
-                // Valid Values: RANDOM, DESERT, JUNGLE, PLAINS, SAVANNA, SNOW, SWAMP, TAIGA
-                "villager_type_own": "RANDOM",
-                // Valid Values: RANDOM, DESERT, JUNGLE, PLAINS, SAVANNA, SNOW, SWAMP, TAIGA
-                "villager_type_other": "RANDOM",
-                // Valid Values: RANDOM, NONE, ARMORER, BUTCHER, CARTOGRAPHER, CLERIC, FARMER, FISHERMAN, FLETCHER, LEATHERWORKER, LIBRARIAN, MASON, NITWIT, SHEPHERD, TOOLSMITH, WEAPONSMITH
-                "villager_profession_own": "RANDOM",
-                // Valid Values: RANDOM, NONE, ARMORER, BUTCHER, CARTOGRAPHER, CLERIC, FARMER, FISHERMAN, FLETCHER, LEATHERWORKER, LIBRARIAN, MASON, NITWIT, SHEPHERD, TOOLSMITH, WEAPONSMITH
-                "villager_profession_other": "RANDOM",
-                "snow_golem_block_own": "minecraft:air",
-                "snow_golem_block_other": "minecraft:air",
-                // Valid Values: RANDOM, NONE, LOW, MEDIUM, HIGH
-                "iron_golem_state_own": "RANDOM",
-                // Valid Values: RANDOM, NONE, LOW, MEDIUM, HIGH
-                "iron_golem_state_other": "RANDOM"
-            }
+                // Valid Values: RANDOM, ALWAYS, NEVER
+                "bogged_sheared_own": "RANDOM",
+                // Valid Values: RANDOM, ALWAYS, NEVER
+                "bogged_sheared_other": "RANDOM",
+                // Valid Values: RANDOM, KOB, SUNSTREAK, SNOOPER, DASHER, BRINELY, SPOTTY, FLOPPER, STRIPEY, GLITTER, BLOCKFISH, BETTY, CLAYFISH
+                "tropical_pattern_own": "RANDOM",
+                // Valid Values: RANDOM, KOB, SUNSTREAK, SNOOPER, DASHER, BRINELY, SPOTTY, FLOPPER, STRIPEY, GLITTER, BLOCKFISH, BETTY, CLAYFISH
+                "tropical_pattern_other": "RANDOM",
+                // Valid Values: RANDOM, UNAFFECTED, EXPOSED, WEATHERED, OXIDIZED
+                "copper_state_own": "RANDOM",
+                // Valid Values: RANDOM, UNAFFECTED, EXPOSED, WEATHERED, OXIDIZED
+                "copper_state_other": "RANDOM",
+                "copper_block_own": "minecraft:air",
+                "copper_block_other": "minecraft:air",
+                // Valid Values: RANDOM, PALE, SPOTTED, SNOWY, BLACK, ASHEN, RUSTY, WOODS, CHESTNUT, STRIPED
+                "wolf_variant_own": "RANDOM",
+                // Valid Values: RANDOM, PALE, SPOTTED, SNOWY, BLACK, ASHEN, RUSTY, WOODS, CHESTNUT, STRIPED
+                "wolf_variant_other": "RANDOM",
+                // Valid Values: RANDOM, TAME, WILD, ANGRY
+                "wolf_state_own": "RANDOM",
+                // Valid Values: RANDOM, TAME, WILD, ANGRY
+                "wolf_state_other": "RANDOM",
+                // Valid Values: DEFAULT, TABBY, BLACK, RED, SIAMESE, BRITISH_SHORTHAIR, CALICO, PERSIAN, RAGDOLL, WHITE, JELLIE, ALL_BLACK
+                "cat_variant_own": "DEFAULT",
+                // Valid Values: DEFAULT, TABBY, BLACK, RED, SIAMESE, BRITISH_SHORTHAIR, CALICO, PERSIAN, RAGDOLL, WHITE, JELLIE, ALL_BLACK
+                "cat_variant_other": "DEFAULT",
+                // Valid Values: RANDOM, RED, SNOW
+                "fox_variant_own": "RANDOM",
+                // Valid Values: RANDOM, RED, SNOW
+                "fox_variant_other": "RANDOM",
+                "fox_eepy_own": false,
+                "fox_eepy_other": false,
+                // Type: Double
+                "fox_sleep_delay_own": 5.0,
+                // Type: Double
+                "fox_sleep_delay_other": 5.0,
+                // Valid Values: RANDOM, RED, BROWN
+                "mooshroom_variant_own": "RANDOM",
+                // Valid Values: RANDOM, RED, BROWN
+                "mooshroom_variant_other": "RANDOM",
+                // Valid Values: RANDOM, WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
+                "shulker_color_own": "RANDOM",
+                // Valid Values: RANDOM, WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
+                "shulker_color_other": "RANDOM",
+                // Valid Values: RANDOM, TEMPERATE, WARM, COLD
+                "pig_variant_own": "RANDOM",
+                // Valid Values: RANDOM, TEMPERATE, WARM, COLD
+                "pig_variant_other": "RANDOM",
+                // Valid Values: RANDOM, RED_BLUE, BLUE, GREEN, YELLOW_BLUE, GRAY
+                "parrot_variant_own": "RANDOM",
+                // Valid Values: RANDOM, RED_BLUE, BLUE, GREEN, YELLOW_BLUE, GRAY
+                "parrot_variant_other": "RANDOM",
+                // Valid Values: RANDOM, TEMPERATE, WARM, COLD
+                "cow_variant_own": "RANDOM",
+                // Valid Values: RANDOM, TEMPERATE, WARM, COLD
+                "cow_variant_other": "RANDOM",
+                // Valid Values: RANDOM, WHITE, CREAMY, CHESTNUT, BROWN, BLACK, GRAY, DARK_BROWN
+                "horse_variant_own": "RANDOM",
+                // Valid Values: RANDOM, WHITE, CREAMY, CHESTNUT, BROWN, BLACK, GRAY, DARK_BROWN
+                "horse_variant_other": "RANDOM",
+                // Valid Values: RANDOM, NONE, WHITE, WHITE_FIELD, WHITE_DOTS, BLACK_DOTS
+                "horse_marking_own": "RANDOM",
+                // Valid Values: RANDOM, NONE, WHITE, WHITE_FIELD, WHITE_DOTS, BLACK_DOTS
+                "horse_marking_other": "RANDOM"
+            },
+            "timberSilly": false,
+            // Valid Values: SUGARCOAT, FLASHBANG
+            "timberTexture": "SUGARCOAT",
+            // Valid Values: TIMBER, SUGARCOAT, FLASHBANG, NONE
+            "timberSound": "TIMBER"
         }
     },
     "buttons": {
@@ -533,7 +658,9 @@
             // Type: Integer
             "y": 200,
             // Type: Float
-            "scale": 1.0
+            "scale": 1.0,
+            // Valid Values: START, CENTER, END
+            "alignment": "START"
         },
         "cropFeverCoinRain": {
             // Type: Integer
@@ -541,7 +668,29 @@
             // Type: Integer
             "y": 0,
             // Type: Float
-            "scale": 1.0
+            "scale": 1.0,
+            // Valid Values: START, CENTER, END
+            "alignment": "START"
+        },
+        "mamow": {
+            // Type: Integer
+            "x": 0,
+            // Type: Integer
+            "y": 0,
+            // Type: Float
+            "scale": 1.0,
+            // Valid Values: START, CENTER, END
+            "alignment": "START"
+        },
+        "sackHud": {
+            // Type: Integer
+            "x": -300,
+            // Type: Integer
+            "y": 10,
+            // Type: Float
+            "scale": 1.0,
+            // Valid Values: START, CENTER, END
+            "alignment": "START"
         }
     }
 }

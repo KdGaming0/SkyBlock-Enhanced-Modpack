@@ -1,6 +1,6 @@
 {
     // The version of the config file. Do not change this unless you know what you are doing.
-    "rconfig:version": 0,
+    "rconfig:version": 3,
     "General": {
         // Valid Values: MEME, NORMAL, OFF
         "soundMode": "NORMAL",
@@ -9,7 +9,7 @@
     },
     "Alerts": {
         "alertOnRareSeaCreatures": true,
-        // Valid Values: ABYSSAL_MINER, AGARIMOO, ALLIGATOR, ATOLL_CROAKER, BANSHEE, BAYOU_SLUDGE, BLUE_RINGED_OCTOPUS, BLUE_SHARK, BLOATED_MITHRIL_GRUBBER, BOGGED, CARROT_KING, CATFISH, DEEP_SEA_PROTECTOR, DROWNED_CAPTAIN, DUMPSTER_DIVER, ENT, FIERY_SCUTTLER, FIRE_EEL, FIREPROOF_WITCH, FLAMING_WORM, FROG_MAN, FROG_PRINCE, FROZEN_STEVE, FROSTY, GORF, GREAT_WHITE_SHARK, GRIM_REAPER, GRINCH, GUARDIAN_DEFENDER, INKLING, JUMPIN_JACK, LARGE_MITHRIL_GRUBBER, LAVA_BLAZE, LAVA_FLAME, LAVA_LEECH, LAVA_PIGMAN, LORD_JAWBUS, LOTUS_GUARDIAN, MAGMA_PILLAR, MAGMA_SLUG, MANTA_RAY, MEDIUM_MITHRIL_GRUBBER, MOOGMA, NESSIE, NIGHTMARE, NURSE_SHARK, NUTCRACKER, OASIS_RABBIT, OASIS_SHEEP, PHANTOM_FISHER, PLHLEGBLAST, POISONED_WATER_WORM, PUDDLE_JUMPER, PYROCLASTIC_WORM, RAGNAROK, REINDRAKE, RIDER_OF_THE_DEEP, SCARECROW, SEA_ARCHER, SEA_LEECH, SEA_WALKER, SEA_WITCH, SMALL_MITHRIL_GRUBBER, SNAPPING_TURTLE, SQUID, STRIDERSURFER, TADGANG, TAURUS, THE_LOCH_EMPEROR, THUNDER, TIGER_SHARK, TITANOBOA, TRASH_GOBBLER, VANQUISHER, VOLCANIC_SNAIL, WATER_HYDRA, WATER_WORM, WEREWOLF, WETWING, WIKI_TIKI, YETI
+        // Valid Values: ABYSSAL_MINER, AGARIMOO, ALLIGATOR, ATOLL_CROAKER, BANSHEE, BAYOU_SLUDGE, BLUE_RINGED_OCTOPUS, BLUE_SHARK, BLOATED_MITHRIL_GRUBBER, BOGGED, BRINELING, CARROT_KING, CATFISH, DROWNED_CAPTAIN, DUMPSTER_DIVER, ENT, FIERY_SCUTTLER, FIRE_EEL, FIREPROOF_WITCH, FLAMING_WORM, FROG_MAN, FROG_PRINCE, FROZEN_STEVE, FROSTY, GIANT_ISOPOD, GORF, HAGGARD, HUB_GUARDIAN, GREAT_WHITE_SHARK, GRIM_REAPER, GRINCH, INKLING, JUMPIN_JACK, LARGE_MITHRIL_GRUBBER, LAVA_BLAZE, LAVA_FLAME, LAVA_LEECH, LAVA_PIGMAN, LORD_JAWBUS, LOTUS_GUARDIAN, MAGMA_PILLAR, MAGMA_SLUG, MANTA_RAY, MEDIUM_MITHRIL_GRUBBER, MOOGMA, NESSIE, NIGHTMARE, NURSE_SHARK, NUTCRACKER, OASIS_RABBIT, OASIS_SHEEP, OUTPOST_PROTECTOR, PHANTOM_FISHER, PLHLEGBLAST, POISONED_WATER_WORM, PUDDLE_JUMPER, PYROCLASTIC_WORM, RAGNAROK, REINDRAKE, RIDER_OF_THE_DEEP, SCARECROW, SEA_ARCHER, SEA_LEECH, SEA_WALKER, SEA_WITCH, SILKBREEZE, SMALL_MITHRIL_GRUBBER, SPRAWL, SNAPPING_TURTLE, SQUID, STRIDERSURFER, TADGANG, TAURUS, THE_LOCH_EMPEROR, THUNDER, TIGER_SHARK, TITANOBOA, TORRID, TRASH_GOBBLER, VANQUISHER, VOLCANIC_SNAIL, WATER_HYDRA, WATER_WORM, WEREWOLF, WETWING, WIKI_TIKI, YETI
         "alertOnSeaCreaturesList": [
             "ABYSSAL_MINER",
             "ALLIGATOR",
@@ -34,35 +34,264 @@
             "VANQUISHER",
             "WATER_HYDRA",
             "WIKI_TIKI",
-            "YETI"
+            "YETI",
+            "HUB_GUARDIAN"
         ],
         "alertOnSeaCreaturesIncludeCocooned": true,
         // Valid Values: OWN_AND_PARTY, OWN
         "alertOnRareSeaCreaturesSource": "OWN_AND_PARTY",
-        "alertOnAnyReindrake": false,
-        "alertOnPlayerDeath": true,
+        "ownSeaCreatureAlertTemplates": {
+            "catchTitleTemplate": [
+                "{scRarityColor}§l{scName}§r"
+            ],
+            "catchSubtitleTemplate": [
+                ""
+            ],
+            "doubleHookTitleTemplate": [
+                "{scRarityColor}§l{scName}§r §c§lX2§r"
+            ],
+            "doubleHookSubtitleTemplate": [
+                ""
+            ],
+            "cocoonTitleTemplate": [
+                "{scRarityColor}§l{scName} §ccocooned§r"
+            ],
+            "cocoonSubtitleTemplate": [
+                ""
+            ]
+        },
+        "partySeaCreatureAlertTemplates": {
+            "catchTitleTemplate": [
+                "{scRarityColor}§l{scName}§r"
+            ],
+            "catchSubtitleTemplate": [
+                "{playerName}§r"
+            ],
+            "doubleHookTitleTemplate": [
+                "{scRarityColor}§l{scName}§r §c§lX2§r"
+            ],
+            "doubleHookSubtitleTemplate": [
+                "{playerName}§r"
+            ],
+            "cocoonTitleTemplate": [
+                "{scRarityColor}§l{scName} §ccocooned§r"
+            ],
+            "cocoonSubtitleTemplate": [
+                "{playerName}§r"
+            ]
+        },
+        // Range: 1 - 200
+        "seaCreatureAlertDurationTicks": 50,
+        "customSeaCreatureAlertSounds": {
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "ABYSSAL_MINER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "AGARIMOO": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "ALLIGATOR": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "ATOLL_CROAKER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "BANSHEE": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "BAYOU_SLUDGE": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "BLUE_RINGED_OCTOPUS": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "BLUE_SHARK": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "BLOATED_MITHRIL_GRUBBER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "BOGGED": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "BRINELING": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "CARROT_KING": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "CATFISH": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "DROWNED_CAPTAIN": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "DUMPSTER_DIVER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "ENT": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "FIERY_SCUTTLER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "FIRE_EEL": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "FIREPROOF_WITCH": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "FLAMING_WORM": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "FROG_MAN": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "FROG_PRINCE": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "FROZEN_STEVE": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "FROSTY": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "GIANT_ISOPOD": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "GORF": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "HAGGARD": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "HUB_GUARDIAN": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "GREAT_WHITE_SHARK": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "GRIM_REAPER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "GRINCH": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "INKLING": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "JUMPIN_JACK": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "LARGE_MITHRIL_GRUBBER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "LAVA_BLAZE": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "LAVA_FLAME": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "LAVA_LEECH": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "LAVA_PIGMAN": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "LORD_JAWBUS": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "LOTUS_GUARDIAN": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "MAGMA_PILLAR": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "MAGMA_SLUG": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "MANTA_RAY": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "MEDIUM_MITHRIL_GRUBBER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "MOOGMA": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "NESSIE": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "NIGHTMARE": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "NURSE_SHARK": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "NUTCRACKER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "OASIS_RABBIT": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "OASIS_SHEEP": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "OUTPOST_PROTECTOR": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "PHANTOM_FISHER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "PLHLEGBLAST": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "POISONED_WATER_WORM": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "PUDDLE_JUMPER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "PYROCLASTIC_WORM": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "RAGNAROK": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "REINDRAKE": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "RIDER_OF_THE_DEEP": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "SCARECROW": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "SEA_ARCHER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "SEA_LEECH": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "SEA_WALKER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "SEA_WITCH": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "SILKBREEZE": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "SMALL_MITHRIL_GRUBBER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "SPRAWL": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "SNAPPING_TURTLE": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "SQUID": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "STRIDERSURFER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "TADGANG": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "TAURUS": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "THE_LOCH_EMPEROR": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "THUNDER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "TIGER_SHARK": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "TITANOBOA": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "TORRID": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "TRASH_GOBBLER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "VANQUISHER": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "VOLCANIC_SNAIL": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "WATER_HYDRA": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "WATER_WORM": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "WEREWOLF": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "WETWING": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "WIKI_TIKI": "feesh_notification.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "YETI": "feesh_notification.ogg"
+        },
         "alertOnRareDrops": true,
-        // Valid Values: LUCKY_CLOVER_CORE, DEEP_SEA_ORB, RADIOACTIVE_VIAL, MAGMA_CORE, TIKI_MASK, TITANOBOA_SHED, SNAKE_EYES, SCUTTLER_SHELL, BURNT_TEXTS, FLASH_1, MAGMARIZER_6, VIBRANT_CORAL, TRUE_ICE, PRINCES_CROWN_JEWEL, MEGALODON_LEGENDARY, MEGALODON_EPIC, FLYING_FISH_LEGENDARY, SQUID_LEGENDARY, SQUID_EPIC, SQUID_RARE, SQUID_UNCOMMON, SQUID_COMMON, PHOENIX, CARMINE_DYE, AQUAMARINE_DYE, ICEBERG_DYE, MIDNIGHT_DYE, TREASURE_DYE, PERIWINKLE_DYE, BONE_DYE
+        "alertOnRareDropsDeleted": true,
+        // Valid Values: ALL, LUCKY_CLOVER_CORE, DEEP_SEA_ORB, RADIOACTIVE_VIAL, MAGMA_CORE, TIKI_MASK, TITANOBOA_SHED, SNAKE_EYES, OCTOPUS_TENDRIL, TROUBLED_BUBBLE, SCUTTLER_SHELL, BURNT_TEXTS, FLASH_1, MAGMARIZER_6, PISCARY_6, VIBRANT_CORAL, TRUE_ICE, PRINCES_CROWN_JEWEL, DISTANT_ECHO, REINFORCED_NETTING, WATER_HYACINTH, SEVERED_PINCER, CHAIN_OF_THE_END_TIMES, BRIMSTONE_HANDLE, MOUND_OF_SEAGRASS, ISOPOD_HUSK, BABY_YETI_COMMON, MEGALODON_COMMON, FLYING_FISH_COMMON, SQUID_COMMON, PHOENIX, CARMINE_DYE, AQUAMARINE_DYE, ICEBERG_DYE, MIDNIGHT_DYE, TREASURE_DYE, PERIWINKLE_DYE, BONE_DYE
         "alertOnRareDropTypes": [
-            "LUCKY_CLOVER_CORE",
+            "ALL",
+            "ALL",
             "LUCKY_CLOVER_CORE",
             "DEEP_SEA_ORB",
             "RADIOACTIVE_VIAL",
             "MAGMA_CORE",
             "TIKI_MASK",
             "TITANOBOA_SHED",
+            "SNAKE_EYES",
+            "OCTOPUS_TENDRIL",
+            "TROUBLED_BUBBLE",
             "SCUTTLER_SHELL",
             "BURNT_TEXTS",
             "FLASH_1",
+            "MAGMARIZER_6",
+            "PISCARY_6",
             "VIBRANT_CORAL",
             "TRUE_ICE",
-            "MEGALODON_LEGENDARY",
-            "MEGALODON_EPIC",
-            "FLYING_FISH_LEGENDARY",
-            "SQUID_LEGENDARY",
-            "SQUID_EPIC",
-            "SQUID_RARE",
-            "SQUID_UNCOMMON",
+            "PRINCES_CROWN_JEWEL",
+            "DISTANT_ECHO",
+            "REINFORCED_NETTING",
+            "WATER_HYACINTH",
+            "SEVERED_PINCER",
+            "CHAIN_OF_THE_END_TIMES",
+            "BRIMSTONE_HANDLE",
+            "MOUND_OF_SEAGRASS",
+            "ISOPOD_HUSK",
+            "BABY_YETI_COMMON",
+            "MEGALODON_COMMON",
+            "FLYING_FISH_COMMON",
             "SQUID_COMMON",
             "PHOENIX",
             "CARMINE_DYE",
@@ -75,10 +304,118 @@
         ],
         // Valid Values: OWN_AND_PARTY, OWN
         "alertOnRareDropsSource": "OWN",
-        // Valid Values: OWN, OWN_AND_PARTY, OFF
-        "rareDropAlertShowPriceFor": "OWN_AND_PARTY",
         // Valid Values: SELL_OFFER, INSTA_SELL, NPC_SELL
         "alertOnRareDropsPriceMode": "SELL_OFFER",
+        "ownRareDropAlertTemplates": {
+            "dropTitleTemplate": [
+                "{dropRarityColor}§l{dropName}§r §7#§f{dropNumber}§r"
+            ],
+            "dropSubtitleTemplate": [
+                "§a+ §6{price} §fcoins§r"
+            ],
+            "deletedDropTitleTemplate": [
+                "§c§lDELETED {dropRarityColor}§l{dropName}§r §7#§f{dropNumber}§r"
+            ],
+            "deletedDropSubtitleTemplate": [
+                "§c- §6{price} §fcoins§r"
+            ]
+        },
+        "partyRareDropAlertTemplates": {
+            "dropTitleTemplate": [
+                "{dropRarityColor}§l{dropName}§r §7#§f{dropNumber}§r"
+            ],
+            "dropSubtitleTemplate": [
+                "{playerName}§r"
+            ],
+            "deletedDropTitleTemplate": [
+                "§c§lDELETED {dropRarityColor}§l{dropName}§r §7#§f{dropNumber}§r"
+            ],
+            "deletedDropSubtitleTemplate": [
+                "{playerName}§r"
+            ]
+        },
+        // Range: 1 - 200
+        "rareDropAlertDurationTicks": 80,
+        "customRareDropAlertSounds": {
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "PET_ITEM_LUCKY_CLOVER_DROP": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "DEEP_SEA_ORB": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "RADIOACTIVE_VIAL": "feesh_minecraft-challenge-completed.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "MAGMA_CORE": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "TIKI_MASK": "feesh_minecraft-challenge-completed.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "TITANOBOA_SHED": "feesh_minecraft-challenge-completed.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "SNAKE_EYES": "feesh_minecraft-challenge-completed.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "OCTOPUS_TENDRIL": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "TROUBLED_BUBBLE": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "SCUTTLER_SHELL": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "BURNT_TEXTS": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "ENCHANTMENT_ULTIMATE_FLASH_1": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "ENCHANTMENT_MAGMARIZER_6": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "ENCHANTMENT_PISCARY_6": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "VIBRANT_CORAL": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "HILT_OF_TRUE_ICE": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "WATER_HYACINTH": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "DISTANT_ECHO": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "REINFORCED_NETTING": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "SEVERED_PINCER": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "CHAIN_END_TIMES": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "BRIMSTONE_HANDLE": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "MOUND_OF_SEAGRASS": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "ISOPOD_HUSK": "feesh_oh-my-god.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "PRINCE_CROWN_JEWEL": "feesh_minecraft-challenge-completed.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "BABY_YETI_0": "feesh_goofy-laugh.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "FLYING_FISH_0": "feesh_wow.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "MEGALODON_0": "feesh_wow.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "SQUID_0": "feesh_wow.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "PHOENIX_?": "feesh_minecraft-challenge-completed.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "DYE_CARMINE": "feesh_giga-chad.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "DYE_MIDNIGHT": "feesh_giga-chad.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "DYE_AQUAMARINE": "feesh_giga-chad.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "DYE_ICEBERG": "feesh_giga-chad.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "DYE_TREASURE": "feesh_giga-chad.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "DYE_PERIWINKLE": "feesh_giga-chad.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "DYE_BONE": "feesh_giga-chad.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "DELETED_DROP": "feesh_sad-trombone.ogg",
+            // Custom .ogg file name from the sounds folder, or embedded feesh_*.ogg sound file.
+            "DELETED_DYE": "feesh_sad-trombone.ogg"
+        },
         "alertOnNessieDestination": true,
         "autoShareNessieDestination": false,
         "alertOnPuddleJumperTimer": false,
@@ -102,7 +439,7 @@
         // Range: 5 - 60
         "seaCreaturesCountThreshold_Default": 50,
         "alertOnDeployableExpiresSoon": false,
-        // Valid Values: TOTEM_OF_CORRUPTION, BLACK_HOLE, UMBERELLA, FLARE, DWARVEN_LANTERN
+        // Valid Values: TOTEM_OF_CORRUPTION, BLACK_HOLE, UMBERELLA, FLARE, DWARVEN_LANTERN, FLUX
         "alertOnDeployableTypes": [
             "TOTEM_OF_CORRUPTION",
             "TOTEM_OF_CORRUPTION",
@@ -111,35 +448,62 @@
             "FLARE",
             "DWARVEN_LANTERN"
         ],
+        // Range: 1 - 60
+        "deployableExpiresSoonSeconds": 10,
+        // Range: 1 - 30
+        "shortLivingDeployableExpiresSoonSeconds": 5,
         "alertOnConsumableExpiresSoon": true,
         "alertOnSaltExpired": true,
         "alertOnPetLevelUp": false,
         "showPetLevelUpPrice": false,
+        "alertOnHotspotSeen": false,
+        "alertOnHotspotPerksFilter": "",
         "alertOnHotspotGone": true,
         "alertOnWormholeGone": true,
-        "alertOnRainEndingSoon": false,
+        "alertOnWeatherStartingSoon": false,
+        "alertOnWeatherEndingSoon": false,
+        // Valid Values: ACID_RAIN, ASHFALL, BLIZZARD, BLOOMING, BLOSSOMING, BREEZE, HELLSTORM, MIST, MOONFALL, RAIN, ROCKFALL, SMOG, SNOWSTORM, THUNDER, THUNDERSTORM, TROPICAL_RAIN, VOIDSTORM, WISPFALL
+        "alertOnWeatherEventTypes": [
+            "ACID_RAIN",
+            "ASHFALL",
+            "BLIZZARD",
+            "BLOOMING",
+            "BLOSSOMING",
+            "BREEZE",
+            "HELLSTORM",
+            "MIST",
+            "MOONFALL",
+            "RAIN",
+            "ROCKFALL",
+            "SMOG",
+            "SNOWSTORM",
+            "THUNDER",
+            "THUNDERSTORM",
+            "TROPICAL_RAIN",
+            "VOIDSTORM",
+            "WISPFALL"
+        ],
+        "alertOnDayNight": false,
+        "alertOnDayNightOnlyWhenFishing": false,
         "alertOnFishingFestivalEnded": true,
         "trackPersonalBestFishingFestival": true,
         "alertOnFishingBagDisabled": true,
         "alertOnBaitChanged": true,
         "alertOnBaitRunningOut": true,
+        "alertOnAnyReindrake": false,
+        "alertOnPlayerDeath": true,
         "alertOnNonFishingArmor": false,
         "alertOnLootshareMessage": false,
         "alertOnChumBucketAutoPickup": false,
         "alertOnGoldenFishSpawn": false,
         "alertOnThunderBottleCharged": true,
-        "alertOnWormTheFishCaught": false
+        "alertOnOutOfAir": true,
+        "alertOnWormTheFishCaught": false,
+        "alertOnFishingWithWrongTool": false
     },
     "Chat": {
-        "compactSeaCreaturesMessages": false,
-        "compactDoubleHookMessageTemplate": [
-            "§b§lDOUBLE HOOK!"
-        ],
-        "compactCatchMessageTemplate": [
-            "§7{Article} {sc} §7has spawned!"
-        ],
         "shareRareSeaCreatures": false,
-        // Valid Values: ABYSSAL_MINER, AGARIMOO, ALLIGATOR, ATOLL_CROAKER, BANSHEE, BAYOU_SLUDGE, BLUE_RINGED_OCTOPUS, BLUE_SHARK, BLOATED_MITHRIL_GRUBBER, BOGGED, CARROT_KING, CATFISH, DEEP_SEA_PROTECTOR, DROWNED_CAPTAIN, DUMPSTER_DIVER, ENT, FIERY_SCUTTLER, FIRE_EEL, FIREPROOF_WITCH, FLAMING_WORM, FROG_MAN, FROG_PRINCE, FROZEN_STEVE, FROSTY, GORF, GREAT_WHITE_SHARK, GRIM_REAPER, GRINCH, GUARDIAN_DEFENDER, INKLING, JUMPIN_JACK, LARGE_MITHRIL_GRUBBER, LAVA_BLAZE, LAVA_FLAME, LAVA_LEECH, LAVA_PIGMAN, LORD_JAWBUS, LOTUS_GUARDIAN, MAGMA_PILLAR, MAGMA_SLUG, MANTA_RAY, MEDIUM_MITHRIL_GRUBBER, MOOGMA, NESSIE, NIGHTMARE, NURSE_SHARK, NUTCRACKER, OASIS_RABBIT, OASIS_SHEEP, PHANTOM_FISHER, PLHLEGBLAST, POISONED_WATER_WORM, PUDDLE_JUMPER, PYROCLASTIC_WORM, RAGNAROK, REINDRAKE, RIDER_OF_THE_DEEP, SCARECROW, SEA_ARCHER, SEA_LEECH, SEA_WALKER, SEA_WITCH, SMALL_MITHRIL_GRUBBER, SNAPPING_TURTLE, SQUID, STRIDERSURFER, TADGANG, TAURUS, THE_LOCH_EMPEROR, THUNDER, TIGER_SHARK, TITANOBOA, TRASH_GOBBLER, VANQUISHER, VOLCANIC_SNAIL, WATER_HYDRA, WATER_WORM, WEREWOLF, WETWING, WIKI_TIKI, YETI
+        // Valid Values: ABYSSAL_MINER, AGARIMOO, ALLIGATOR, ATOLL_CROAKER, BANSHEE, BAYOU_SLUDGE, BLUE_RINGED_OCTOPUS, BLUE_SHARK, BLOATED_MITHRIL_GRUBBER, BOGGED, BRINELING, CARROT_KING, CATFISH, DROWNED_CAPTAIN, DUMPSTER_DIVER, ENT, FIERY_SCUTTLER, FIRE_EEL, FIREPROOF_WITCH, FLAMING_WORM, FROG_MAN, FROG_PRINCE, FROZEN_STEVE, FROSTY, GIANT_ISOPOD, GORF, HAGGARD, HUB_GUARDIAN, GREAT_WHITE_SHARK, GRIM_REAPER, GRINCH, INKLING, JUMPIN_JACK, LARGE_MITHRIL_GRUBBER, LAVA_BLAZE, LAVA_FLAME, LAVA_LEECH, LAVA_PIGMAN, LORD_JAWBUS, LOTUS_GUARDIAN, MAGMA_PILLAR, MAGMA_SLUG, MANTA_RAY, MEDIUM_MITHRIL_GRUBBER, MOOGMA, NESSIE, NIGHTMARE, NURSE_SHARK, NUTCRACKER, OASIS_RABBIT, OASIS_SHEEP, OUTPOST_PROTECTOR, PHANTOM_FISHER, PLHLEGBLAST, POISONED_WATER_WORM, PUDDLE_JUMPER, PYROCLASTIC_WORM, RAGNAROK, REINDRAKE, RIDER_OF_THE_DEEP, SCARECROW, SEA_ARCHER, SEA_LEECH, SEA_WALKER, SEA_WITCH, SILKBREEZE, SMALL_MITHRIL_GRUBBER, SPRAWL, SNAPPING_TURTLE, SQUID, STRIDERSURFER, TADGANG, TAURUS, THE_LOCH_EMPEROR, THUNDER, TIGER_SHARK, TITANOBOA, TORRID, TRASH_GOBBLER, VANQUISHER, VOLCANIC_SNAIL, WATER_HYDRA, WATER_WORM, WEREWOLF, WETWING, WIKI_TIKI, YETI
         "shareSeaCreaturesList": [
             "ABYSSAL_MINER",
             "ALLIGATOR",
@@ -164,11 +528,12 @@
             "VANQUISHER",
             "WATER_HYDRA",
             "WIKI_TIKI",
-            "YETI"
+            "YETI",
+            "HUB_GUARDIAN"
         ],
         "shareSeaCreaturesIncludeCocooned": true,
         "shareRareSeaCreaturesAllChat": false,
-        // Valid Values: THUNDER, LORD_JAWBUS, RAGNAROK, VANQUISHER, WIKI_TIKI, TITANOBOA
+        // Valid Values: THUNDER, LORD_JAWBUS, RAGNAROK, VANQUISHER, WIKI_TIKI, TITANOBOA, GIANT_ISOPOD, FROG_PRINCE
         "shareRareSeaCreaturesTypesAllChat": [
             "THUNDER",
             "THUNDER",
@@ -180,27 +545,39 @@
         ],
         "messageOnPlayerDeath": false,
         "messageOnRareDrops": false,
-        // Valid Values: LUCKY_CLOVER_CORE, DEEP_SEA_ORB, RADIOACTIVE_VIAL, MAGMA_CORE, TIKI_MASK, TITANOBOA_SHED, SNAKE_EYES, SCUTTLER_SHELL, BURNT_TEXTS, FLASH_1, MAGMARIZER_6, VIBRANT_CORAL, TRUE_ICE, PRINCES_CROWN_JEWEL, MEGALODON_LEGENDARY, MEGALODON_EPIC, FLYING_FISH_LEGENDARY, SQUID_LEGENDARY, SQUID_EPIC, SQUID_RARE, SQUID_UNCOMMON, SQUID_COMMON, PHOENIX, CARMINE_DYE, AQUAMARINE_DYE, ICEBERG_DYE, MIDNIGHT_DYE, TREASURE_DYE, PERIWINKLE_DYE, BONE_DYE
+        "messageOnRareDropsDeleted": true,
+        // Valid Values: ALL, LUCKY_CLOVER_CORE, DEEP_SEA_ORB, RADIOACTIVE_VIAL, MAGMA_CORE, TIKI_MASK, TITANOBOA_SHED, SNAKE_EYES, OCTOPUS_TENDRIL, TROUBLED_BUBBLE, SCUTTLER_SHELL, BURNT_TEXTS, FLASH_1, MAGMARIZER_6, PISCARY_6, VIBRANT_CORAL, TRUE_ICE, PRINCES_CROWN_JEWEL, DISTANT_ECHO, REINFORCED_NETTING, WATER_HYACINTH, SEVERED_PINCER, CHAIN_OF_THE_END_TIMES, BRIMSTONE_HANDLE, MOUND_OF_SEAGRASS, ISOPOD_HUSK, BABY_YETI_COMMON, MEGALODON_COMMON, FLYING_FISH_COMMON, SQUID_COMMON, PHOENIX, CARMINE_DYE, AQUAMARINE_DYE, ICEBERG_DYE, MIDNIGHT_DYE, TREASURE_DYE, PERIWINKLE_DYE, BONE_DYE
         "messageOnRareDropTypes": [
-            "LUCKY_CLOVER_CORE",
+            "ALL",
+            "ALL",
             "LUCKY_CLOVER_CORE",
             "DEEP_SEA_ORB",
             "RADIOACTIVE_VIAL",
             "MAGMA_CORE",
             "TIKI_MASK",
             "TITANOBOA_SHED",
+            "SNAKE_EYES",
+            "OCTOPUS_TENDRIL",
+            "TROUBLED_BUBBLE",
             "SCUTTLER_SHELL",
             "BURNT_TEXTS",
             "FLASH_1",
+            "MAGMARIZER_6",
+            "PISCARY_6",
             "VIBRANT_CORAL",
             "TRUE_ICE",
-            "MEGALODON_LEGENDARY",
-            "MEGALODON_EPIC",
-            "FLYING_FISH_LEGENDARY",
-            "SQUID_LEGENDARY",
-            "SQUID_EPIC",
-            "SQUID_RARE",
-            "SQUID_UNCOMMON",
+            "PRINCES_CROWN_JEWEL",
+            "DISTANT_ECHO",
+            "REINFORCED_NETTING",
+            "WATER_HYACINTH",
+            "SEVERED_PINCER",
+            "CHAIN_OF_THE_END_TIMES",
+            "BRIMSTONE_HANDLE",
+            "MOUND_OF_SEAGRASS",
+            "ISOPOD_HUSK",
+            "BABY_YETI_COMMON",
+            "MEGALODON_COMMON",
+            "FLYING_FISH_COMMON",
             "SQUID_COMMON",
             "PHOENIX",
             "CARMINE_DYE",
@@ -213,17 +590,40 @@
         ],
         "includeDropNumberIntoDropMessage": true,
         "includeMagicFindIntoRareDropMessage": true,
+        "compactSeaCreaturesMessages": false,
+        "compactSeaCreaturesMessagesUseGradientColors": false,
+        "compactDoubleHookMessageTemplate": [
+            "§b§lDOUBLE HOOK!"
+        ],
+        "compactCatchMessageTemplate": [
+            "§7{Article} {sc} §7has spawned!"
+        ],
+        "enablePartyCommands": true,
         "messageOnHotspotFound": false,
         "autoMessageOnHotspotFound": false,
         // Valid Values: PARTY_CHAT, ALL_CHAT
         "autoMessageOnHotspotFoundSource": "PARTY_CHAT",
         "shareTrophyFrogDiscovered": false,
-        "shareTrophyFishDiscovered": false
+        "shareTrophyFishDiscovered": false,
+        "hideTrophyFrogCatches": false,
+        "hideTrophyFishCatches": false,
+        // Valid Values: BRONZE, SILVER, GOLD, DIAMOND
+        "hideTrophyCatchRarities": [
+            "BRONZE",
+            "SILVER"
+        ],
+        "hideLootshareMessagesInFrozenBlaze": false
     },
     "Overlays": {
         "overlayButtonsRequireCtrlClick": false,
         // Range: 10 - 300
         "trackersAutoPauseSeconds": 180,
+        // Valid Values: SEA_CREATURES_TRACKER, FISHING_PROFIT_TRACKER, EFFICIENCY_TRACKER, JERRY_WORKSHOP_TRACKER, BAYOU_TRACKER, WATER_HOTSPOTS_TRACKER, CRIMSON_ISLE_TRACKER, GALATEA_WATER_TRACKER, HUB_TRACKER, TORRHUS_CANYON_TRACKER, LOTUS_ATOLL_TRACKER, TREASURE_FISHING_TRACKER, MAGMA_CORE_FISHING_TRACKER
+        "bulkResetTrackersList": [
+            "SEA_CREATURES_TRACKER",
+            "FISHING_PROFIT_TRACKER",
+            "EFFICIENCY_TRACKER"
+        ],
         "overlaysBackground": false,
         // [Color Format: RGBA]
         "overlaysBackgroundColor1": 1174405120,
@@ -250,6 +650,7 @@
         "fishingProfitTrackerOverlay": false,
         // Valid Values: SELL_OFFER, INSTA_SELL, NPC_SELL
         "fishingProfitTrackerPriceMode": "SELL_OFFER",
+        "fishingProfitTrackerIncludeMaxLevelPets": true,
         // Valid Values: NORMAL, ESSENCE, NPC_PRICE
         "priceModeForCrimsonIsleTrashGearDrops": "NPC_PRICE",
         // Type: Integer
@@ -258,7 +659,12 @@
         "fishingProfitTrackerHideCheaperThanTotal": 1000000,
         // Range: 1 - 50
         "fishingProfitTrackerShowTop": 15,
+        "shouldShowTotalProfitInFishingProfitTracker": false,
+        "shouldShowCostsInFishingProfitTracker": true,
+        "shouldShowNetProfitInFishingProfitTracker": true,
+        "shouldShowCatchesInFishingProfitTracker": true,
         "shouldAnnounceRareDropsWhenPickup": true,
+        "shouldBeInactiveWhenInTrophyArmor": false,
         "shouldHideTimerInTotal": false,
         "resetFishingProfitTrackerOnGameClosed": true,
         "fishingProfitTrackerCustomStyle": true,
@@ -272,7 +678,7 @@
         "barnFishingTimerOverlay": false,
         "barnFishingTimerCustomStyle": true,
         "deployablesTimerOverlay": false,
-        // Valid Values: TOTEM_OF_CORRUPTION, BLACK_HOLE, UMBERELLA, FLARE, DWARVEN_LANTERN
+        // Valid Values: TOTEM_OF_CORRUPTION, BLACK_HOLE, UMBERELLA, FLARE, DWARVEN_LANTERN, FLUX
         "deployablesOverlayTypes": [
             "TOTEM_OF_CORRUPTION",
             "TOTEM_OF_CORRUPTION",
@@ -285,7 +691,7 @@
         "consumablesTimerOverlay": false,
         "consumablesTimerCustomStyle": true,
         "seaCreaturesHpOverlay": false,
-        // Valid Values: ABYSSAL_MINER, AGARIMOO, ALLIGATOR, ATOLL_CROAKER, BANSHEE, BAYOU_SLUDGE, BLUE_RINGED_OCTOPUS, BLUE_SHARK, BLOATED_MITHRIL_GRUBBER, BOGGED, CARROT_KING, CATFISH, DEEP_SEA_PROTECTOR, DROWNED_CAPTAIN, DUMPSTER_DIVER, ENT, FIERY_SCUTTLER, FIRE_EEL, FIREPROOF_WITCH, FLAMING_WORM, FLIPFLOPPER, FROG_MAN, FROG_PRINCE, FROZEN_STEVE, FROSTY, GORF, GREAT_WHITE_SHARK, GRIM_REAPER, GRINCH, GUARDIAN_DEFENDER, INKLING, JAWBUS_FOLLOWER, JUMPIN_JACK, LARGE_MITHRIL_GRUBBER, LAVA_BLAZE, LAVA_FLAME, LAVA_LEECH, LAVA_PIGMAN, LORD_JAWBUS, LOTUS_GUARDIAN, MAGMA_PILLAR, MAGMA_SLUG, MANTA_RAY, MEDIUM_MITHRIL_GRUBBER, MOOGMA, NESSIE, NIGHTMARE, NURSE_SHARK, NUTCRACKER, OASIS_RABBIT, OASIS_SHEEP, PHANTOM_FISHER, PLHLEGBLAST, POISONED_WATER_WORM, PUDDLE_JUMPER, PYROCLASTIC_WORM, RAGNAROK, REINDRAKE, RIDER_OF_THE_DEEP, SCARECROW, SEA_ARCHER, SEA_LEECH, SEASHINE, SEA_WALKER, SEA_WITCH, SMALL_MITHRIL_GRUBBER, SNAPPING_TURTLE, SQUID, STRIDERSURFER, TADGANG, TAURUS, THE_LOCH_EMPEROR, THUNDER, TIGER_SHARK, TITANOBOA, TRASH_GOBBLER, VANQUISHER, VOLCANIC_SNAIL, WATER_HYDRA, WATER_WORM, WEREWOLF, WETWING, WIKI_TIKI, WIKI_TIKI_LASER_TOTEM, YETI
+        // Valid Values: ABYSSAL_MINER, AGARIMOO, ALLIGATOR, ATOLL_CROAKER, BANSHEE, BAYOU_SLUDGE, BLUE_RINGED_OCTOPUS, BLUE_SHARK, BLOATED_MITHRIL_GRUBBER, BOGGED, BRINELING, CARROT_KING, CATFISH, DROWNED_CAPTAIN, DUMPSTER_DIVER, ENT, FIERY_SCUTTLER, FIRE_EEL, FIREPROOF_WITCH, FLAMING_WORM, FLIPFLOPPER, FROG_MAN, FROG_PRINCE, FROZEN_STEVE, FROSTY, GIANT_ISOPOD, GORF, HAGGARD, HUB_GUARDIAN, GREAT_WHITE_SHARK, GRIM_REAPER, GRINCH, INKLING, JAWBUS_FOLLOWER, JUMPIN_JACK, LARGE_MITHRIL_GRUBBER, LAVA_BLAZE, LAVA_FLAME, LAVA_LEECH, LAVA_PIGMAN, LORD_JAWBUS, LOTUS_GUARDIAN, MAGMA_PILLAR, MAGMA_SLUG, MANTA_RAY, MEDIUM_MITHRIL_GRUBBER, MOOGMA, NESSIE, NIGHTMARE, NURSE_SHARK, NUTCRACKER, OASIS_RABBIT, OASIS_SHEEP, OUTPOST_PROTECTOR, PHANTOM_FISHER, PLHLEGBLAST, POISONED_WATER_WORM, PUDDLE_JUMPER, PYROCLASTIC_WORM, RAGNAROK, REINDRAKE, RIDER_OF_THE_DEEP, SCARECROW, SEA_ARCHER, SEA_LEECH, SEASHINE, SEA_WALKER, SEA_WITCH, SILKBREEZE, SMALL_MITHRIL_GRUBBER, SPRAWL, SNAPPING_TURTLE, SQUID, STRIDERSURFER, TADGANG, TAURUS, THE_LOCH_EMPEROR, THUNDER, TIGER_SHARK, TITANOBOA, TORRID, TRASH_GOBBLER, VANQUISHER, VOLCANIC_SNAIL, WATER_HYDRA, WATER_WORM, WEREWOLF, WETWING, WIKI_TIKI, WIKI_TIKI_LASER_TOTEM, YETI
         "seaCreaturesHpTrackedList": [
             "ABYSSAL_MINER",
             "ALLIGATOR",
@@ -312,10 +718,12 @@
             "WATER_HYDRA",
             "WIKI_TIKI",
             "WIKI_TIKI_LASER_TOTEM",
-            "YETI"
+            "YETI",
+            "HUB_GUARDIAN"
         ],
         // Range: 1 - 20
         "seaCreaturesHpOverlayMaxCount": 7,
+        "seaCreaturesHpOverlayPlaySoundOnNewMob": true,
         "seaCreaturesHpCustomStyle": true,
         "fishingHookTimerOverlay": false,
         // Valid Values: UNTIL_REEL_IN, SINCE_CASTED
@@ -325,11 +733,15 @@
         "fishingHookTimerCustomStyle": true,
         "baitTrackerOverlay": false,
         "baitTrackerCustomStyle": true,
-        "seaCreaturesPerHourTrackerOverlay": false,
-        "seaCreaturesPerHourCountDoubleHookAsTwo": true,
-        "seaCreaturesPerHourTrackerCustomStyle": true,
-        "rainTimerOverlay": false,
-        "rainTimerCustomStyle": true,
+        "efficiencyTrackerOverlay": false,
+        // Valid Values: CATCHES_PER_HOUR, SC_CATCHES_PER_HOUR, SC_PER_HOUR, SC_PER_HOUR_WITH_BS
+        "efficiencyTrackerStats": [
+            "CATCHES_PER_HOUR",
+            "SC_PER_HOUR"
+        ],
+        "efficiencyTrackerCustomStyle": true,
+        "weatherTimerOverlay": false,
+        "weatherTimerCustomStyle": true,
         "fishingFestivalTrackerOverlay": false,
         "fishingFestivalTrackerCustomStyle": true,
         "jerryWorkshopTrackerOverlay": false,
@@ -347,8 +759,14 @@
         "galateaWaterTrackerOverlay": false,
         "resetGalateaWaterTrackerOnGameClosed": false,
         "galateaWaterTrackerCustomStyle": true,
+        "torrhusCanyonTrackerOverlay": false,
+        "resetTorrhusCanyonTrackerOnGameClosed": false,
+        "torrhusCanyonTrackerCustomStyle": true,
         "lotusAtollTrackerOverlay": false,
         "resetLotusAtollTrackerOnGameClosed": false,
+        "hubTrackerOverlay": false,
+        "resetHubTrackerOnGameClosed": false,
+        "hubTrackerCustomStyle": true,
         "lotusAtollTrackerCustomStyle": true,
         "treasureFishingTrackerOverlay": false,
         "resetTreasureFishingTrackerSessionOnGameClosed": true,
@@ -367,15 +785,30 @@
         "trashBooksHighlighterNames": [
             "Corruption I,Corruption 1"
         ],
-        "katWrongPetsHighlighter": false,
         "showThunderBottleProgress": false,
         "showMobyDuckProgress": false,
-        "showAutoRecombFlag": false
+        "showAutoRecombFlag": false,
+        "showRodPartsSlotText": false,
+        // Valid Values: HOOK, LINE, SINKER
+        "showRodPartsSlotTextList": [
+            "HOOK",
+            "LINE",
+            "SINKER"
+        ],
+        "showExpertiseKillsTooltip": false,
+        "compactRodPartTooltip": false
     },
     "World Rendering": {
-        "hideOtherPlayersFishingHooks": false,
+        "replaceLavaWithWater": false,
+        // Valid Values: CRIMSON_ISLE, CRYSTAL_HOLLOWS
+        "lavaReplacementWorlds": [
+            "CRIMSON_ISLE"
+        ],
+        "tintReplacedLava": false,
+        // [Color Format: RGB]
+        "lavaTintColor": -12618012,
         "highlightSeaCreatures": false,
-        // Valid Values: ABYSSAL_MINER, AGARIMOO, ALLIGATOR, ATOLL_CROAKER, BANSHEE, BAYOU_SLUDGE, BLUE_RINGED_OCTOPUS, BLUE_SHARK, BLOATED_MITHRIL_GRUBBER, BOGGED, CARROT_KING, CATFISH, DEEP_SEA_PROTECTOR, DROWNED_CAPTAIN, DUMPSTER_DIVER, ENT, FIERY_SCUTTLER, FIRE_EEL, FIREPROOF_WITCH, FLAMING_WORM, FLIPFLOPPER, FROG_MAN, FROG_PRINCE, FROZEN_STEVE, FROSTY, GORF, GREAT_WHITE_SHARK, GRIM_REAPER, GRINCH, GUARDIAN_DEFENDER, INKLING, JAWBUS_FOLLOWER, JUMPIN_JACK, LARGE_MITHRIL_GRUBBER, LAVA_BLAZE, LAVA_FLAME, LAVA_LEECH, LAVA_PIGMAN, LORD_JAWBUS, LOTUS_GUARDIAN, MAGMA_PILLAR, MAGMA_SLUG, MANTA_RAY, MEDIUM_MITHRIL_GRUBBER, MOOGMA, NESSIE, NIGHTMARE, NURSE_SHARK, NUTCRACKER, OASIS_RABBIT, OASIS_SHEEP, PHANTOM_FISHER, PLHLEGBLAST, POISONED_WATER_WORM, PUDDLE_JUMPER, PYROCLASTIC_WORM, RAGNAROK, REINDRAKE, RIDER_OF_THE_DEEP, SCARECROW, SEA_ARCHER, SEA_LEECH, SEASHINE, SEA_WALKER, SEA_WITCH, SMALL_MITHRIL_GRUBBER, SNAPPING_TURTLE, SQUID, STRIDERSURFER, TADGANG, TAURUS, THE_LOCH_EMPEROR, THUNDER, TIGER_SHARK, TITANOBOA, TRASH_GOBBLER, VANQUISHER, VOLCANIC_SNAIL, WATER_HYDRA, WATER_WORM, WEREWOLF, WETWING, WIKI_TIKI, WIKI_TIKI_LASER_TOTEM, YETI
+        // Valid Values: ABYSSAL_MINER, AGARIMOO, ALLIGATOR, ATOLL_CROAKER, BANSHEE, BAYOU_SLUDGE, BLUE_RINGED_OCTOPUS, BLUE_SHARK, BLOATED_MITHRIL_GRUBBER, BOGGED, BRINELING, CARROT_KING, CATFISH, DROWNED_CAPTAIN, DUMPSTER_DIVER, ENT, FIERY_SCUTTLER, FIRE_EEL, FIREPROOF_WITCH, FLAMING_WORM, FLIPFLOPPER, FROG_MAN, FROG_PRINCE, FROZEN_STEVE, FROSTY, GIANT_ISOPOD, GORF, HAGGARD, HUB_GUARDIAN, GREAT_WHITE_SHARK, GRIM_REAPER, GRINCH, INKLING, JAWBUS_FOLLOWER, JUMPIN_JACK, LARGE_MITHRIL_GRUBBER, LAVA_BLAZE, LAVA_FLAME, LAVA_LEECH, LAVA_PIGMAN, LORD_JAWBUS, LOTUS_GUARDIAN, MAGMA_PILLAR, MAGMA_SLUG, MANTA_RAY, MEDIUM_MITHRIL_GRUBBER, MOOGMA, NESSIE, NIGHTMARE, NURSE_SHARK, NUTCRACKER, OASIS_RABBIT, OASIS_SHEEP, OUTPOST_PROTECTOR, PHANTOM_FISHER, PLHLEGBLAST, POISONED_WATER_WORM, PUDDLE_JUMPER, PYROCLASTIC_WORM, RAGNAROK, REINDRAKE, RIDER_OF_THE_DEEP, SCARECROW, SEA_ARCHER, SEA_LEECH, SEASHINE, SEA_WALKER, SEA_WITCH, SILKBREEZE, SMALL_MITHRIL_GRUBBER, SPRAWL, SNAPPING_TURTLE, SQUID, STRIDERSURFER, TADGANG, TAURUS, THE_LOCH_EMPEROR, THUNDER, TIGER_SHARK, TITANOBOA, TORRID, TRASH_GOBBLER, VANQUISHER, VOLCANIC_SNAIL, WATER_HYDRA, WATER_WORM, WEREWOLF, WETWING, WIKI_TIKI, WIKI_TIKI_LASER_TOTEM, YETI
         "highlightSeaCreaturesList": [
             "ABYSSAL_MINER",
             "ALLIGATOR",
@@ -404,15 +837,19 @@
             "WATER_HYDRA",
             "WIKI_TIKI",
             "WIKI_TIKI_LASER_TOTEM",
-            "YETI"
+            "YETI",
+            "HUB_GUARDIAN"
         ],
+        "hideOtherPlayersFishingHooks": false,
         "hidePlayersNearBobber": false,
         // Range: 1 - 10
         "hidePlayersNearBobberDistance": 5,
         // Range: 0 - 5
         "hidePlayersNearBobberUnhideDelay": 0,
+        "hideTadgangNametags": false,
         "muteJadeDragon": false,
-        "muteReindrakeGifts": false
+        "muteReindrakeGifts": false,
+        "muteDolphinStunnedSound": false
     },
     "Commands": {
         // Valid Values: SELL_OFFER, INSTA_SELL

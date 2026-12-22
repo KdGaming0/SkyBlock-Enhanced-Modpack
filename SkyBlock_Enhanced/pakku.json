@@ -1,19 +1,16 @@
 {
-  "name": "SkyBlock Enhanced",
-  "version": "5.4.17",
-  "description": "The only Hypixel SkyBlock modpack you need. Built for modern Minecraft — 60+ optimized mods, a guided setup wizard, and a config system no other pack comes close to match.",
-  "overrides": [
-    "packcore"
-  ],
-  "projects": {
-    "sodium": {
-      "update_strategy": "NONE"
-    },
-    "sodium-extra": {
-      "update_strategy": "NONE"
-    },
-    "moreculling": {
-      "update_strategy": "NONE"
+    "name": "SkyBlock Enhanced",
+    "version": "6.0.0",
+    "description": "A pre-configured Hypixel SkyBlock modpack built for smooth FPS, a clean UI, and quick setup.",
+    "overrides": [
+        "packcore"
+    ],
+    "projects": {
+        "furfsky-reborn": {
+            "update_strategy": "NONE"
+        },
+        "hypixel-plus": {
+            "update_strategy": "NONE"
+        }
     }
-  }
 }

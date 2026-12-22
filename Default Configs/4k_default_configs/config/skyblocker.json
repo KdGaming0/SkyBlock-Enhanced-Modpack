@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 12,
   "general": {
     "enableTips": false,
     "acceptReparty": true,
@@ -45,6 +45,7 @@
       "itemBackgroundStyle": "CIRCULAR",
       "itemBackgroundOpacity": 0.5,
       "itemRarityBackgrounds": false,
+      "itemRarityBackgroundsLegacyColors": false,
       "jacobMedalBackgrounds": true,
       "legacyAttributeBackgrounds": true
     },
@@ -60,7 +61,8 @@
       "rareDungeonDropEffects": true,
       "rareDropEffects": true,
       "rareDyeDropEffects": true,
-      "trophyDropEffects": true
+      "trophyDropEffects": true,
+      "displayItemName": true
     },
     "lockedSlots": [],
     "protectedItems": [
@@ -98,6 +100,9 @@
     "showCustomizeButton": true,
     "showConfigButton": false,
     "trueQuiverCount": true,
+    "skyblockInventoryScreen": {
+      "openEquipmentToStatsPage": false
+    },
     "chestValue": {
       "enableChestValue": true,
       "color": "DARK_GREEN",
@@ -115,6 +120,13 @@
         "hotm_perk_level": true
       },
       "slotTextToggled": true
+    },
+    "storageOverlay": {
+      "enabled": false,
+      "storagesPerRow": 3,
+      "backpackWidth": 9,
+      "rememberSearch": false,
+      "rememberOpened": false
     },
     "radialMenu": {
       "enabled": false,
@@ -144,9 +156,7 @@
       "displayIcons": true,
       "compactWidgets": false,
       "enableHudBackground": true,
-      "effectsFromFooter": false,
-      "defaultPositioning": "CENTERED",
-      "nameSorting": "DEFAULT"
+      "defaultPositioning": "CENTERED"
     },
     "fancyAuctionHouse": {
       "enabled": false,
@@ -157,7 +167,11 @@
       "enableBarsRift": true,
       "riftHealthHP": false,
       "enableVanillaStyleManaBar": false,
+      "enableVanillaStyleManaBarBlinking": true,
+      "useHungerBarSprites": false,
       "intelligenceDisplay": "ACCURATE",
+      "showEstimatedTilde": true,
+      "hasSeenVitalityAtLeastOnce": true,
       "barPositions": {
         "healthBarPosition": "LAYER1",
         "manaBarPosition": "LAYER1",
@@ -180,6 +194,7 @@
       "enableTeleportOverlays": true,
       "showWhenInAir": true,
       "teleportOverlayColor": 2138445204,
+      "highlightType": "HIGHLIGHT",
       "enableWeirdTransmission": false,
       "enableInstantTransmission": false,
       "enableEtherTransmission": true,
@@ -188,6 +203,7 @@
     },
     "smoothAOTE": {
       "predictive": false,
+      "thirdPerson": true,
       "enableWeirdTransmission": false,
       "enableInstantTransmission": false,
       "enableEtherTransmission": false,
@@ -198,11 +214,13 @@
     "searchOverlay": {
       "enableBazaar": true,
       "enableAuctionHouse": true,
+      "enableIronmanAuctionHouse": false,
       "enableMuseum": true,
       "keepPreviousSearches": true,
       "maxSuggestions": 3,
       "historyLength": 3,
       "enableCommands": true,
+      "commandAutocomplete": true,
       "bazaarHistory": [],
       "auctionHistory": [
         "New Year Cake (Year 301)"
@@ -246,13 +264,6 @@
     "gyroOverlay": {
       "gyroOverlayMode": "CIRCLE_OUTLINE",
       "gyroOverlayColor": 2138445204
-    },
-    "itemPickup": {
-      "enabled": false,
-      "sackNotifications": false,
-      "showItemName": false,
-      "lifeTime": 3,
-      "splitNotifications": false
     }
   },
   "helpers": {
@@ -281,37 +292,8 @@
     },
     "fishing": {
       "enableFishingHelper": false,
-      "enableFishingTimer": false,
       "hideOtherPlayersRods": false,
-      "enableFishingHud": false,
-      "fishingHudEnabledLocations": [
-        "PRIVATE_ISLAND",
-        "GARDEN",
-        "THE_FARMING_ISLAND",
-        "THE_PARK",
-        "SPIDERS_DEN",
-        "BLAZING_FORTRESS",
-        "CRIMSON_ISLE",
-        "GOLD_MINE",
-        "DEEP_CAVERNS",
-        "DWARVEN_MINES",
-        "BACKWATER_BAYOU",
-        "DUNGEON_HUB",
-        "WINTER_ISLAND",
-        "THE_RIFT",
-        "DARK_AUCTION",
-        "CRYSTAL_HOLLOWS",
-        "DUNGEON",
-        "KUUDRAS_HOLLOW",
-        null,
-        "GALATEA",
-        "UNKNOWN",
-        "HUB",
-        "HUB"
-      ],
-      "enableSeaCreatureCounter": false,
       "fishingHookDisplay": "OFF",
-      "onlyShowHudInBarn": true,
       "timerLength": 340,
       "seaCreatureTimerNotification": false,
       "seaCreatureCapNotification": false,
@@ -320,6 +302,7 @@
     "fairySouls": {
       "enableFairySoulsHelper": false,
       "highlightFoundSouls": true,
+      "highlightOnBingo": true,
       "highlightOnlyNearbySouls": false
     },
     "chocolateFactory": {
@@ -338,13 +321,18 @@
     "bazaar": {
       "enableBazaarHelper": true,
       "enableReorderHelper": true,
-      "enableOrderTracker": true
+      "enableOrderTracker": true,
+      "enableBazaarMax": true
     },
     "itemPrice": {
       "enableItemPriceLookup": true
     },
     "greatSpookEvent": {
       "enableMathTeacherHelper": false
+    },
+    "centuryRaffle": {
+      "enableRaffleTaskHighlight": true,
+      "enableRaffleRewardHighlight": true
     }
   },
   "dungeons": {
@@ -360,10 +348,10 @@
     "starredMobBoundingBoxes": true,
     "highlightDoorKeys": true,
     "allowDroppingProtectedItems": true,
-    "dungeonSplits": false,
     "hideSoulweaverSkulls": false,
     "dungeonMap": {
       "enableMap": false,
+      "showScoreMap": false,
       "fancyMap": true,
       "showSelfHead": true,
       "showRoomLabels": true,
@@ -473,6 +461,9 @@
     "princeMessage": {
       "sendPrinceMessage": true
     },
+    "batMessage": {
+      "sendBatMessage": true
+    },
     "doorHighlight": {
       "enableDoorHighlight": true,
       "doorHighlightType": "OUTLINE"
@@ -507,15 +498,18 @@
     }
   },
   "foraging": {
-    "galatea": {
-      "enableForestNodeHelper": true,
+    "enableTreeFelledNotification": false,
+    "moongladeMarsh": {
       "solveForestTemplePuzzle": true,
       "enableLushlilacHighlighter": false,
       "enableSeaLumiesHighlighter": true,
       "seaLumiesMinimumCount": 3,
-      "enableTreeBreakProgress": false,
-      "enableTunerSolver": false,
-      "enableSweepDetailsWidget": false
+      "enableTunerSolver": false
+    },
+    "torrhusCanyon": {
+      "solveDesertTemplePuzzles": true,
+      "enableRubyVeilshroomHighlighter": true,
+      "enableHoneyhiveHighlighter": true
     },
     "sweepOverlay": {
       "enableSweepOverlay": true,
@@ -552,9 +546,8 @@
     "commissionHighlight": true,
     "callMismyla": true,
     "redialOnBadSignal": true,
-    "enablePickobulusHelper": false,
     "pickobulusHelper": {
-      "enablePickobulusHud": false,
+      "enablePickobulusHelper": false,
       "hideHudOnCooldown": false
     },
     "dwarvenMines": {
@@ -568,7 +561,6 @@
       "nucleusWaypoints": false,
       "chestHighlighter": false,
       "chestHighlightColor": -2147483393,
-      "enablePowderTracker": false,
       "countNaturalChestsInTracker": true,
       "powderTrackerFilter": []
     },
@@ -596,6 +588,7 @@
     "glacite": {
       "coldOverlay": false,
       "fossilSolver": false,
+      "solveFossilMuncher": true,
       "enableCorpseFinder": true,
       "enableParsingChatCorpseFinder": true,
       "autoShareCorpses": true,
@@ -608,14 +601,6 @@
     }
   },
   "farming": {
-    "farmingHud": {
-      "enabled": false,
-      "counter": true,
-      "coins": true,
-      "type": "BOTH",
-      "includeSeedsPrice": true,
-      "experience": true
-    },
     "pestHighlighter": {
       "enabled": true,
       "vinylHighlighter": true,
@@ -628,7 +613,9 @@
     },
     "plotsWidget": {
       "enabled": true,
-      "closeScreenOnPlotClick": false
+      "closeScreenOnPlotClick": false,
+      "x": 0,
+      "y": 0
     },
     "visitorHelper": {
       "enabled": false,
@@ -644,17 +631,51 @@
     "huntingBox": {
       "enabled": true
     },
-    "huntingMobs": {
+    "moongladeMobs": {
       "silencePhantoms": false,
       "highlightHideonleaf": true,
       "hideonleafGlowColor": -256,
       "highlightShellwise": true,
       "shellwiseGlowColor": -38881,
       "highlightCoralot": true,
-      "coralotGlowColor": -16776961
+      "coralotGlowColor": -16776961,
+      "highlightInvisibug": true,
+      "invisibugGlowColor": -16711681
     },
-    "lassoHud": {
-      "enabled": false
+    "torrhusMobs": {
+      "highlightHideonsun": true,
+      "hideonsunHighlightColor": -16711681,
+      "highlightBlueJay": true,
+      "blueJayHighlightColor": -16711936
+    },
+    "safari": {
+      "silencePhantoms": true,
+      "highlightSparklingCritters": false,
+      "sparklingCritterHighlightColor": -28672,
+      "critterCapsuleHelper": false,
+      "critterCapsuleHelperColor": -16711936
+    },
+    "cavernBiome": {
+      "highlightRockmiteMounds": true,
+      "rockmiteMoundHighlightColor": -6635315
+    },
+    "forestBiome": {
+      "highlightHideonfloor": true,
+      "hideonfloorHighlightColor": -65281
+    },
+    "hauntedBiome": {
+      "highlightDuplico": true,
+      "duplicoHighlightColor": -65536,
+      "highlightBloodbat": true,
+      "bloodbatHighlightColor": -4194560,
+      "ignoreSlotLockingForShiningCoins": false
+    },
+    "icyBiome": {
+      "hideColdOverlay": false
+    },
+    "floorDrops": {
+      "highlightFloorDrops": true,
+      "floorDropHighlightColor": -425955
     }
   },
   "otherLocations": {
@@ -676,13 +697,8 @@
     "end": {
       "enableEnderNodeHelper": true,
       "enderNodeWaypointType": "OUTLINED_HIGHLIGHT",
-      "hudEnabled": true,
-      "zealotKillsEnabled": true,
-      "protectorLocationEnabled": true,
       "waypoint": true,
-      "muteEndermanSounds": false,
-      "x": 10,
-      "y": 10
+      "muteEndermanSounds": false
     },
     "spidersDen": {
       "relics": {
@@ -752,6 +768,7 @@
     "hideImplosion": "PASS",
     "hideSpiritSceptre": "PASS",
     "hideMoltenWave": "PASS",
+    "hideRareCrops": "PASS",
     "hideAds": "PASS",
     "hideTeleportPad": "PASS",
     "hideCombo": "PASS",
@@ -759,10 +776,12 @@
     "hideShowOff": "PASS",
     "hideToggleSkyMall": "PASS",
     "hideToggleLottery": "PASS",
+    "hideToggleBeekeeper": "PASS",
     "hideMimicKill": "PASS",
     "hideDeath": "PASS",
     "hideMana": false,
     "hideDungeonBreaker": "PASS",
+    "hideCritterCapture": "PASS",
     "chatRuleConfig": {
       "announcementLength": 60
     }
@@ -823,7 +842,7 @@
       "itemData": {
         "item": "minecraft:player_head",
         "count": 1,
-        "components": "[minecraft:profile\u003d{id:[I;-2081424676,-57521078,-2073572414,158072763],name:\"\",properties:[{name:\"textures\",value:\"ewogICJ0aW1lc3RhbXAiIDogMTU5MTMxMDU4NTYwOSwKICAicHJvZmlsZUlkIiA6ICI0MWQzYWJjMmQ3NDk0MDBjOTA5MGQ1NDM0ZDAzODMxYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNZWdha2xvb24iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODBhMDc3ZTI0OGQxNDI3NzJlYTgwMDg2NGY4YzU3OGI5ZDM2ODg1YjI5ZGFmODM2YjY0YTcwNjg4MmI2ZWMxMCIKICAgIH0KICB9Cn0\u003d\"}]}]"
+        "components": "[minecraft:profile={id:[I;-2081424676,-57521078,-2073572414,158072763],name:\"\",properties:[{name:\"textures\",value:\"ewogICJ0aW1lc3RhbXAiIDogMTU5MTMxMDU4NTYwOSwKICAicHJvZmlsZUlkIiA6ICI0MWQzYWJjMmQ3NDk0MDBjOTA5MGQ1NDM0ZDAzODMxYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNZWdha2xvb24iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODBhMDc3ZTI0OGQxNDI3NzJlYTgwMDg2NGY4YzU3OGI5ZDM2ODg1YjI5ZGFmODM2YjY0YTcwNjg4MmI2ZWMxMCIKICAgIH0KICB9Cn0=\"}]}]"
       },
       "uiTitle": "Sack of Sacks",
       "tooltip": "Sacks",
@@ -835,7 +854,7 @@
       "itemData": {
         "item": "minecraft:player_head",
         "count": 1,
-        "components": "[minecraft:profile\u003d{name:\"5da6bec64bd942bc\",id:[I;1571208902,1272529596,-1566400349,-679283814],properties:[{name:\"textures\",value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTYxYTkxOGMwYzQ5YmE4ZDA1M2U1MjJjYjkxYWJjNzQ2ODkzNjdiNGQ4YWEwNmJmYzFiYTkxNTQ3MzA5ODVmZiJ9fX0\u003d\"}]}]"
+        "components": "[minecraft:profile={name:\"5da6bec64bd942bc\",id:[I;1571208902,1272529596,-1566400349,-679283814],properties:[{name:\"textures\",value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTYxYTkxOGMwYzQ5YmE4ZDA1M2U1MjJjYjkxYWJjNzQ2ODkzNjdiNGQ4YWEwNmJmYzFiYTkxNTQ3MzA5ODVmZiJ9fX0=\"}]}]"
       },
       "uiTitle": "Accessory Bag(?: \\(\\d/\\d\\))?",
       "tooltip": "Accessories",
@@ -859,7 +878,7 @@
       "itemData": {
         "item": "minecraft:player_head",
         "count": 1,
-        "components": "[minecraft:profile\u003d{name:\"421a8ef40eff47f4\",id:[I;1109036788,251611124,-2126904485,-130621758],properties:[{name:\"textures\",value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzljODg4MWU0MjkxNWE5ZDI5YmI2MWExNmZiMjZkMDU5OTEzMjA0ZDI2NWRmNWI0MzliM2Q3OTJhY2Q1NiJ9fX0\u003d\"}]}]"
+        "components": "[minecraft:profile={name:\"421a8ef40eff47f4\",id:[I;1109036788,251611124,-2126904485,-130621758],properties:[{name:\"textures\",value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzljODg4MWU0MjkxNWE5ZDI5YmI2MWExNmZiMjZkMDU5OTEzMjA0ZDI2NWRmNWI0MzliM2Q3OTJhY2Q1NiJ9fX0=\"}]}]"
       },
       "uiTitle": "none",
       "tooltip": "Home",
@@ -871,7 +890,7 @@
       "itemData": {
         "item": "minecraft:player_head",
         "count": 1,
-        "components": "[minecraft:profile\u003d{name:\"e30e30d02878417c\",id:[I;-485609264,678969724,-1929747597,-718202427],properties:[{name:\"textures\",value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjQ4ODBkMmMxZTdiODZlODc1MjJlMjA4ODI2NTZmNDViYWZkNDJmOTQ5MzJiMmM1ZTBkNmVjYWE0OTBjYjRjIn19fQ\u003d\u003d\"}]}]"
+        "components": "[minecraft:profile={name:\"e30e30d02878417c\",id:[I;-485609264,678969724,-1929747597,-718202427],properties:[{name:\"textures\",value:\"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjQ4ODBkMmMxZTdiODZlODc1MjJlMjA4ODI2NTZmNDViYWZkNDJmOTQ5MzJiMmM1ZTBkNmVjYWE0OTBjYjRjIn19fQ==\"}]}]"
       },
       "uiTitle": "none",
       "tooltip": "Garden",
@@ -883,7 +902,7 @@
       "itemData": {
         "item": "minecraft:player_head",
         "count": 1,
-        "components": "[minecraft:profile\u003d{id:[I;-300151517,-631415889,-1193921967,-1821784279],name:\"\",properties:[{name:\"textures\",value:\"e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDdjYzY2ODc0MjNkMDU3MGQ1NTZhYzUzZTA2NzZjYjU2M2JiZGQ5NzE3Y2Q4MjY5YmRlYmVkNmY2ZDRlN2JmOCJ9fX0\u003d\"}]}]"
+        "components": "[minecraft:profile={id:[I;-300151517,-631415889,-1193921967,-1821784279],name:\"\",properties:[{name:\"textures\",value:\"e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDdjYzY2ODc0MjNkMDU3MGQ1NTZhYzUzZTA2NzZjYjU2M2JiZGQ5NzE3Y2Q4MjY5YmRlYmVkNmY2ZDRlN2JmOCJ9fX0=\"}]}]"
       },
       "uiTitle": "none",
       "tooltip": "Skyblock Hub",
@@ -895,7 +914,7 @@
       "itemData": {
         "item": "minecraft:player_head",
         "count": 1,
-        "components": "[minecraft:profile\u003d{id:[I;1605800870,415127827,-1236127084,15358548],name:\"\",properties:[{name:\"textures\",value:\"e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzg5MWQ1YjI3M2ZmMGJjNTBjOTYwYjJjZDg2ZWVmMWM0MGExYjk0MDMyYWU3MWU3NTQ3NWE1NjhhODI1NzQyMSJ9fX0\u003d\"}]}]"
+        "components": "[minecraft:profile={id:[I;1605800870,415127827,-1236127084,15358548],name:\"\",properties:[{name:\"textures\",value:\"e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzg5MWQ1YjI3M2ZmMGJjNTBjOTYwYjJjZDg2ZWVmMWM0MGExYjk0MDMyYWU3MWU3NTQ3NWE1NjhhODI1NzQyMSJ9fX0=\"}]}]"
       },
       "uiTitle": "none",
       "tooltip": "Dungeons Hub",
@@ -919,7 +938,7 @@
       "itemData": {
         "item": "minecraft:player_head",
         "count": 1,
-        "components": "[minecraft:profile\u003d{id:[I;-562285948,532499670,-1705302742,775653035],name:\"\",properties:[{name:\"textures\",value:\"e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmZlMmRjZGE0MWVjM2FmZjhhZjUwZjI3MmVjMmUwNmE4ZjUwOWUwZjgwN2YyMzU1YTFmNWEzM2MxYjY2ZTliNCJ9fX0\u003d\"}]}]"
+        "components": "[minecraft:profile={id:[I;-562285948,532499670,-1705302742,775653035],name:\"\",properties:[{name:\"textures\",value:\"e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmZlMmRjZGE0MWVjM2FmZjhhZjUwZjI3MmVjMmUwNmE4ZjUwOWUwZjgwN2YyMzU1YTFmNWEzM2MxYjY2ZTliNCJ9fX0=\"}]}]"
       },
       "uiTitle": "Bazaar .*",
       "tooltip": "Bazaar",
@@ -956,7 +975,7 @@
           300
         ]
       },
-      "Jacob\u0027s Farming Contest": {
+      "Jacob's Farming Contest": {
         "enabled": true,
         "reminderTimes": [
           60,
@@ -991,7 +1010,7 @@
           300
         ]
       },
-      "Hoppity\u0027s Hunt Begins": {
+      "Hoppity's Hunt Begins": {
         "enabled": true,
         "reminderTimes": [
           60,
@@ -1005,7 +1024,7 @@
           300
         ]
       },
-      "Jerry\u0027s Workshop Opens": {
+      "Jerry's Workshop Opens": {
         "enabled": true,
         "reminderTimes": [
           60,
@@ -1048,6 +1067,22 @@
       "Mayor Jerry": {
         "enabled": true,
         "reminderTimes": []
+      },
+      "Jerry's Workshop": {
+        "enabled": true,
+        "reminderTimes": []
+      },
+      "Mayor Election": {
+        "enabled": true,
+        "reminderTimes": []
+      },
+      "Harvest Feast": {
+        "enabled": true,
+        "reminderTimes": []
+      },
+      "Hoppity's Hunt": {
+        "enabled": true,
+        "reminderTimes": []
       }
     }
   },
@@ -1067,6 +1102,9 @@
     "showInvisibleArmorStands": false,
     "webSocketDebug": false,
     "corpseFinderDebug": false,
-    "enableRepoDev": false
+    "enableRepoDev": false,
+    "skyblockResourcePack": {
+      "downloadResourcePack": false
+    }
   }
 }

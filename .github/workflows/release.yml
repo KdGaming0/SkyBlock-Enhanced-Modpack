@@ -25,8 +25,20 @@ jobs:
       - name: Read pack metadata
         id: meta
         run: |
-          echo "pack_version=$(jq -r '.version' SkyBlock_Enhanced/pakku.json)" >> "$GITHUB_OUTPUT"
-          echo "mc_version=$(jq -r '.mc_versions[0]' SkyBlock_Enhanced/pakku-lock.json)" >> "$GITHUB_OUTPUT"
+          PACK_VERSION=$(jq -r '.version' SkyBlock_Enhanced/pakku.json)
+          MC_VERSION=$(jq -r '.mc_versions[0]' SkyBlock_Enhanced/pakku-lock.json)
+          if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ]; then
+            if [ -f .release-tag ]; then
+              RELEASE_TAG=$(tr -d '[:space:]' < .release-tag)
+            else
+              RELEASE_TAG="v${PACK_VERSION}"
+            fi
+          else
+            RELEASE_TAG="${GITHUB_REF_NAME}"
+          fi
+          echo "pack_version=${PACK_VERSION}" >> "$GITHUB_OUTPUT"
+          echo "mc_version=${MC_VERSION}" >> "$GITHUB_OUTPUT"
+          echo "release_tag=${RELEASE_TAG}" >> "$GITHUB_OUTPUT"
 
       - name: Guard - tag must match pakku.json version
         run: |
@@ -49,7 +61,21 @@ jobs:
 
       - name: Extract latest changelog entry
         run: |
-          awk '/^---[[:space:]]*$/{c++; if (c==2) exit} {print}' CHANGELOG.md > RELEASE_CHANGELOG.md
+          BODY_FILE="SkyBlock_Enhanced/.pakku/overrides/packcore/markdown/release-body-${{ steps.meta.outputs.release_tag }}.md"
+          if [ -s "$BODY_FILE" ]; then
+            cp "$BODY_FILE" RELEASE_CHANGELOG.md
+          else
+            awk '
+              NR > 1 && /^# 🛠 Update / { exit }
+              { lines[++n] = $0 }
+              END {
+                while (n > 0 && lines[n] ~ /^[[:space:]]*$/) n--
+                if (n > 0 && lines[n] ~ /^---[[:space:]]*$/) n--
+                while (n > 0 && lines[n] ~ /^[[:space:]]*$/) n--
+                for (i = 1; i <= n; i++) print lines[i]
+              }
+            ' CHANGELOG.md > RELEASE_CHANGELOG.md
+          fi
           if [ ! -s RELEASE_CHANGELOG.md ]; then
             echo "ERROR: extracted changelog is empty."
             exit 1
@@ -63,6 +89,57 @@ jobs:
             "https://github.com/juraj-hrivnak/Pakku/releases/download/v${PAKKU_VERSION}/pakku.jar"
           cd SkyBlock_Enhanced
           java -jar ../pakku.jar export
+          python3 - <<'PY'
+          import glob, json, os, sys, zipfile
+
+          target = "overrides/config/crash_assistant/modlist.json"
+          with open("pakku-lock.json", "r", encoding="utf-8") as f:
+              lock_data = json.load(f)
+
+          cf_name_by_sha1 = {}
+          for proj in lock_data.get("projects", []):
+              for fi in proj.get("files", []):
+                  if fi.get("type") == "curseforge":
+                      sha1 = fi.get("hashes", {}).get("sha1")
+                      fname = fi.get("file_name")
+                      if sha1 and fname:
+                          cf_name_by_sha1[sha1] = fname
+
+          zips = sorted(glob.glob(os.path.join("build", "curseforge", "*.zip")))
+          if not zips:
+              print("ERROR: no CurseForge zip found to patch", file=sys.stderr)
+              sys.exit(1)
+
+          for zip_path in zips:
+              tmp_path = zip_path + ".tmp"
+              renamed = 0
+              found = False
+              with zipfile.ZipFile(zip_path, "r") as zin, zipfile.ZipFile(tmp_path, "w") as zout:
+                  for info in zin.infolist():
+                      data = zin.read(info.filename)
+                      if info.filename == target:
+                          found = True
+                          modlist = json.loads(data.decode("utf-8-sig"))
+                          new_modlist = {}
+                          for key, entry in modlist.items():
+                              sha1 = entry.get("modrinthHash") if isinstance(entry, dict) else None
+                              cf_name = cf_name_by_sha1.get(sha1) if sha1 else None
+                              if cf_name and cf_name != key:
+                                  entry = dict(entry)
+                                  entry["jarName"] = cf_name
+                                  new_modlist[cf_name] = entry
+                                  renamed += 1
+                              else:
+                                  new_modlist[key] = entry
+                          data = (json.dumps(new_modlist, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+                      zout.writestr(info, data)
+              if not found:
+                  os.remove(tmp_path)
+                  print(f"ERROR: {target} not found in {zip_path}", file=sys.stderr)
+                  sys.exit(1)
+              os.replace(tmp_path, zip_path)
+              print(f"Patched {zip_path}: {renamed} modlist.json entries renamed to CurseForge filenames")
+          PY
           ls -lR build/
 
       - name: Upload Pakku build output
@@ -97,7 +174,7 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           # Use the tag that actually triggered this run so hotfix releases
           # (v<version>-hotfix-N) attach to the right tag.
-          github-tag: ${{ github.ref_name }}
+          github-tag: ${{ steps.meta.outputs.release_tag }}
           github-files: |
             SkyBlock_Enhanced/build/curseforge/*.zip
             SkyBlock_Enhanced/build/modrinth/*.mrpack
