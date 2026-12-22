@@ -293,58 +293,6 @@ pipeline {
 
                     java -jar "$JAR" export
 
-                    python3 - <<'PY'
-import glob, json, os, sys, zipfile
-
-target = "overrides/config/crash_assistant/modlist.json"
-with open("pakku-lock.json", "r", encoding="utf-8") as f:
-    lock_data = json.load(f)
-
-cf_name_by_sha1 = {}
-for proj in lock_data.get("projects", []):
-    for fi in proj.get("files", []):
-        if fi.get("type") == "curseforge":
-            sha1 = fi.get("hashes", {}).get("sha1")
-            fname = fi.get("file_name")
-            if sha1 and fname:
-                cf_name_by_sha1[sha1] = fname
-
-zips = sorted(glob.glob(os.path.join("build", "curseforge", "*.zip")))
-if not zips:
-    print("ERROR: no CurseForge zip found to patch", file=sys.stderr)
-    sys.exit(1)
-
-for zip_path in zips:
-    tmp_path = zip_path + ".tmp"
-    renamed = 0
-    found = False
-    with zipfile.ZipFile(zip_path, "r") as zin, zipfile.ZipFile(tmp_path, "w") as zout:
-        for info in zin.infolist():
-            data = zin.read(info.filename)
-            if info.filename == target:
-                found = True
-                modlist = json.loads(data.decode("utf-8-sig"))
-                new_modlist = {}
-                for key, entry in modlist.items():
-                    sha1 = entry.get("modrinthHash") if isinstance(entry, dict) else None
-                    cf_name = cf_name_by_sha1.get(sha1) if sha1 else None
-                    if cf_name and cf_name != key:
-                        entry = dict(entry)
-                        entry["jarName"] = cf_name
-                        new_modlist[cf_name] = entry
-                        renamed += 1
-                    else:
-                        new_modlist[key] = entry
-                data = (json.dumps(new_modlist, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
-            zout.writestr(info, data)
-    if not found:
-        os.remove(tmp_path)
-        print(f"ERROR: {target} not found in {zip_path}", file=sys.stderr)
-        sys.exit(1)
-    os.replace(tmp_path, zip_path)
-    print(f"Patched {zip_path}: {renamed} modlist.json entries renamed to CurseForge filenames")
-PY
-
                     ls build/curseforge/*.zip  >/dev/null 2>&1 || { echo "ERROR: no CurseForge zip produced"; exit 1; }
                     ls build/modrinth/*.mrpack >/dev/null 2>&1 || { echo "ERROR: no Modrinth mrpack produced"; exit 1; }
                     echo "Export verified:"
