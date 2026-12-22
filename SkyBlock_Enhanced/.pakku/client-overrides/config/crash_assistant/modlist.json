@@ -357,13 +357,13 @@
     "curseForgeHash": 10927899,
     "modrinthHash": "2cf605e16b6c5483a73c20e4893f741d36219d99"
   },
-  "SBO-0.8.1+26.3-fabric.jar": {
-    "jarName": "SBO-0.8.1+26.3-fabric.jar",
+  "SBO-0.9.0+26.3-fabric.jar": {
+    "jarName": "SBO-0.9.0+26.3-fabric.jar",
     "modId": "sbo",
     "name": "SBO",
-    "version": "0.8.1",
-    "curseForgeHash": 2138508945,
-    "modrinthHash": "d021ced6825af04bdf90b44193cb3242ac6a56dc"
+    "version": "0.9.0",
+    "curseForgeHash": 2483387937,
+    "modrinthHash": "2308eb6d7a3c16a51a0dc3f344b9d0822fbd82f3"
   },
   "scaleme-4.0.1+26.3.jar": {
     "jarName": "scaleme-4.0.1+26.3.jar",
