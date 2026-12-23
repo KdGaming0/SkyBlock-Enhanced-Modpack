@@ -634,7 +634,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "CustomScoreboard-1.14.1-26.3.jar",
+                    "file_name": "CustomScoreboard-1.14.2-26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -642,19 +642,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/fpb5uaJt/versions/M4deti2w/CustomScoreboard-1.14.1-26.3.jar",
-                    "id": "M4deti2w",
+                    "url": "https://cdn.modrinth.com/data/fpb5uaJt/versions/a29ueZ9E/CustomScoreboard-1.14.2-26.3.jar",
+                    "id": "a29ueZ9E",
                     "parent_id": "fpb5uaJt",
                     "hashes": {
-                        "sha512": "db262becbc9d8697b39c50c658c7516d1c263483034fd71a48a8b702c73829caab3001b1e5b97fef4c974cd4fcc9d8759111890c63d6ac3ed8bfb8b36d8567ec",
-                        "sha1": "982b83ccc6af30633b4b05be04f45115acfc8b09"
+                        "sha512": "ac264e54a9aaa5258d79c7b98d0006a7a9ce29931cbe4e2693667ccdc2bb3dca7b5b1be8e4455c4cc749082c80e21e9500234de01cdb1fd7ea95fd3eefd1b132",
+                        "sha1": "ab0ca7b2d16bc3dbbec370ad24cb449cc788fcd3"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
                         "Ha28R6CL"
                     ],
-                    "size": 10078190,
-                    "date_published": "2026-12-09T13:34:15.894173Z"
+                    "size": 10392906,
+                    "date_published": "2026-12-22T20:05:34.539370Z"
                 }
             ]
         },
@@ -2836,8 +2836,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "scaleme-4.0.1-26.3.jar",
+                    "type": "modrinth",
+                    "file_name": "scaleme-4.0.3+26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -2845,43 +2845,43 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10444/79/scaleme-4.0.1-26.3.jar",
-                    "id": "10444079",
+                    "url": "https://cdn.modrinth.com/data/pEGu9f0K/versions/aHhC9aXY/scaleme-4.0.3+26.3.jar",
+                    "id": "aHhC9aXY",
+                    "parent_id": "pEGu9f0K",
+                    "hashes": {
+                        "sha512": "d46e55efe5e49df1249bfb234b5c79e2d190392c2362033f53f62a4f51e267262dc4c7c7a817da6012a8d78cbea5f777914844d41a193452ccb21097221aa1bb",
+                        "sha1": "7dfaa7bc6aab04f274387fe5b79144a44c0ab46e"
+                    },
+                    "required_dependencies": [
+                        "AOEDs9Al",
+                        "P7dR8mSH"
+                    ],
+                    "size": 683455,
+                    "date_published": "2026-12-23T11:52:24.518923Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "scaleme-4.0.2-26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10547/753/scaleme-4.0.2-26.3.jar",
+                    "id": "10547753",
                     "parent_id": "1378514",
                     "hashes": {
-                        "sha1": "2c380ccdb70a747b8ae05ab5b3edb35dfa867ec5",
-                        "md5": "ad492355e5233c95a157091b03281e45"
+                        "sha1": "21683e325d1f460e1a5043d6088200b6a3147eee",
+                        "md5": "755b08db506d432ae562076df5e3fcb8"
                     },
                     "required_dependencies": [
                         "306612",
                         "933200"
                     ],
-                    "size": 679984,
-                    "date_published": "2026-12-19T16:10:19.580Z"
-                },
-                {
-                    "type": "modrinth",
-                    "file_name": "scaleme-4.0.1+26.3.jar",
-                    "mc_versions": [
-                        "26.3"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/pEGu9f0K/versions/BXVuWYnT/scaleme-4.0.1+26.3.jar",
-                    "id": "BXVuWYnT",
-                    "parent_id": "pEGu9f0K",
-                    "hashes": {
-                        "sha512": "259c4fd4276aa939f94ecfdb883c68a8e4ea8030b3393618bd50575ec5c2b25505225f09eb91c021757bcf79a85b8ac9f89fc9e2a5b978b9d93ce3dc300b1eca",
-                        "sha1": "2c380ccdb70a747b8ae05ab5b3edb35dfa867ec5"
-                    },
-                    "required_dependencies": [
-                        "P7dR8mSH",
-                        "AOEDs9Al"
-                    ],
-                    "size": 679984,
-                    "date_published": "2026-12-19T16:10:20.143127Z"
+                    "size": 681311,
+                    "date_published": "2026-12-23T11:03:43.777Z"
                 }
             ]
         },
@@ -3116,7 +3116,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SkyOcean-1.19.0-26.3.jar",
+                    "file_name": "SkyOcean-1.19.1-26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -3124,19 +3124,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/dIczrQAR/versions/hlw0Lo2H/SkyOcean-1.19.0-26.3.jar",
-                    "id": "hlw0Lo2H",
+                    "url": "https://cdn.modrinth.com/data/dIczrQAR/versions/gq1EBtBT/SkyOcean-1.19.1-26.3.jar",
+                    "id": "gq1EBtBT",
                     "parent_id": "dIczrQAR",
                     "hashes": {
-                        "sha512": "7f63753404730b587e64d348282a3fc6e05a379d6a6e80a1b82cfd012350b526f66509e8482b3c736ce70f6e51027d8f67c6ca6bf4b576fc41116388931376fa",
-                        "sha1": "e808acd0714650621cb621189e8564c945396287"
+                        "sha512": "2c85bc01d5f6759326086314856f7927f11205e4afd601f986517a035b0e409d36316b7b5caa581d9e07eb6bac25c7207a3df3540e404f1751a2a45a1a29dd39",
+                        "sha1": "270eb8581206bf3f1c7dca987afa1a6e4554253f"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
-                        "Ha28R6CL"
+                        "Ha28R6CL",
+                        "P7dR8mSH"
                     ],
-                    "size": 13726239,
-                    "date_published": "2026-12-05T19:51:30.798227Z"
+                    "size": 14046927,
+                    "date_published": "2026-12-23T00:10:00.785704Z"
                 }
             ]
         },

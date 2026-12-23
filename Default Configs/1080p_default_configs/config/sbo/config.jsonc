@@ -1,90 +1,15 @@
 {
     // The version of the config file. Do not change this unless you know what you are doing.
-    "rconfig:version": 2,
+    "rconfig:version": 9,
     "Burrows": {
         // Subs switched off in the settings, their on/off settings count as off.
         "sbo:disabledSubs": [],
-        // Guess the burrow location when using spade ability. Needs Dripping Lava Particles and set /particlequality to Extreme for more accuracy.
-        "spadeGuess": true,
-        // Guesses the exact block from the spade trail's curve, from the second particle on. Turn off to use the old spade guess if it acts up.
-        "curveSpadeGuess": true,
         /*
          * Guesses the burrow location from the arrow direction after digging a burrow. 
          * §cHave Dust and Smoke Particles enabled and /particlequality extreme!
          * §aDo every burrow you see and Use Spade when the mod tells you to for doing Diana the fastest way!
          */
         "arrowGuess": true,
-        // Detects burrow locations when being close to them from the particles when holding shovel to register/update it as a Treasure, Mob or Start burrow. Needs Critical Hit and Enchant particles, and set /particlequality extreme. To reset waypoints type /sboclearburrows.
-        "closeBurrowDetection": true,
-        // Displays the other possible arrow guess locations as gray (configurable) waypoints until the active guess advances. This is not recommended for inexperienced users to reduce confusion and is so defaults to being disabled.
-        "showArrowSubGuesses": false,
-        // Shows "Possible" text on sub guesses in addition to the block highlight. Might increase visual clutter in exchange of making sub guesses more visible.
-        "showTextOnSubGuess": false,
-        // Shows a title to use spade when the burrow chain is complete and there's no guess or burrow within Chain End Title Distance, which will usually point to a new Start burrow to hold up your concurrent chains. Recommended to keep it enabled.
-        "showTitleWhenChainEnds": true,
-        /*
-         * The Use Spade title only shows if no guess or burrow is within this many blocks of you when a chain ends. Lower shows it more often, 0 always shows it.
-         * Range: 0 - 150
-         */
-        "chainEndTitleDistance": 90,
-        // Shows a title to use spade when the arrow guess fails to solve the next burrow's block from the arrow particles. This might sometimes show wrongfully even if a later attempt of the solver succeeded and added a waypoint. Recommended to keep it disabled, as the title is useless most of the time, since arrow guess automatically runs again next tick when particles are handled again.
-        "showTitleWhenFailure": false,
-        // Gives the last burrow of a chain its own color, also while it is still a spade or arrow guess. Known once you dig the burrow before it.
-        "highlightChainEnds": true,
-        /*
-         * Color of the last burrow of a chain, also while it is a guess.
-         * [Color Format: RGB]
-         */
-        "ChainEndColor": -10752,
-        // Shows which burrow of the chain a spade or arrow guess is, like 3/10. Known once you dig the burrow before it.
-        "showChainStep": false,
-        // Shows a display on screen with active chains amount. You can get up to 7 chains running at the same time.
-        "ongoingChainsDisplay": false,
-        // Only shows Pending Start and Active waypoint amount, never showing internal state mismatch issues aimed at users that want to troubleshoot/debug mod issues.
-        "simpleChainsOverlayMode": true,
-        // When you finish a chain and using your spade there finds no new chain, shows the best place within Optimizer Detour of your last burrow to use it again. Works with any number of chains. The guess line goes to this place before any burrow. It can be up to 5 blocks farther for every chain you have under 7.
-        "spadeGuessOptimizer": true,
-        /*
-         * How many blocks away from the chain's last burrow you're willing to go for a place to use your spade.
-         * Range: 10 - 150
-         */
-        "optimizerDetour": 35,
-        // After starting your game or /sboclearburrows, shows places across the hub to use your spade until you discover 7 chains. The guess line and warp key go to them during the process until 3 spade guesses in a row fail to discover a new chain, which then the feature stops and redirects you to your guess burrows.
-        "lookForMaxChains": false,
-        /*
-         * Color of the place to stand and use your spade to find a new chain.
-         * [Color Format: RGB]
-         */
-        "SpadeGuessOptimizerColor": -23040,
-        // Fixes an Hypixel issue where using the Ancestral, Archaic or the Deific spade sometimes would play a bugged Minecraft music that does not end and could be scary for people. This does the exact same thing SkyHanni option under the same name does, which is to cancel the bugged music from playing, until Hypixel fixes the issue server-side.
-        "muteBuggedSpadeSounds": true
-    },
-    "Waypoints": {
-        // Subs switched off in the settings, their on/off settings count as off.
-        "sbo:disabledSubs": [],
-        // Draws line to the closest guess and/or burrow, Disable View Bobbing in controls if its buggy.
-        "guessAndBurrowLine": true,
-        // Draws line to rare mob waypoints, Disable View Bobbing in controls if its buggy.
-        "inqLine": true,
-        /*
-         * The width of the lines drawn for Diana waypoints.
-         * Range: 1 - 20
-         */
-        "dianaLineWidth": 5,
-        // Draws lines between burrows from closest to your current location to the farthest from current location (e.g., optimal order to do them in).
-        "drawOptimalOrderLines": false,
-        /*
-         * Color of the line drawn between guesses in the optimal order to them.
-         * [Color Format: RGB]
-         */
-        "OptimalOrderLineColor": -1,
-        // Shows a beacon beam for waypoints going to the sky if enabled.
-        "showBeaconBeam": true,
-        /*
-         * Hide the beam when this many blocks or more close to it.
-         * Type: Integer
-         */
-        "beamDistance": 8,
         /*
          * Pick a color for closest guess.
          * [Color Format: RGB]
@@ -95,11 +20,26 @@
          * [Color Format: RGB]
          */
         "OtherGuessColor": -16713985,
+        // Shows the other blocks the arrow guess could point at as grey waypoints, until the guess moves on. Off by default, it can be confusing for new players.
+        "showArrowSubGuesses": false,
         /*
          * Color of inactive arrow guess locations.
          * [Color Format: RGB]
          */
         "SubGuessColor": -7566196,
+        // Writes Possible on sub guesses too, not only the block highlight. Easier to see, but more clutter.
+        "showTextOnSubGuess": false,
+        // Guesses the burrow from the trail your spade ability leaves. Needs Dripping Lava particles and /particlequality extreme.
+        "spadeGuess": true,
+        // After starting the game or /sboclearburrows, shows places across the hub to use your spade until you have 7 chains. The guess line and warp key go there. It stops after 4 spade uses in a row find no new chain.
+        "lookForMaxChains": false,
+        /*
+         * Color of the place to stand and use your spade to find a new chain.
+         * [Color Format: RGB]
+         */
+        "LookForMaxChainsColor": -23040,
+        // Finds burrows near you from their particles while you hold a shovel and marks them as Start, Mob or Treasure. Needs Critical Hit and Enchant particles and /particlequality extreme. /sboclearburrows resets the waypoints.
+        "closeBurrowDetection": true,
         /*
          * Pick a color for start burrows.
          * [Color Format: RGB]
@@ -115,17 +55,72 @@
          * [Color Format: RGB]
          */
         "TreasureColor": -22016,
-        // Mimics visuals of SkyHanni on the block outline opacity and guess/distance text. This can help if you are migrating between the mods and can't get used to the look of another.
+        // While a dying mob still takes your clicks, only the parts of the burrow you can hit past it are highlighted, including sides in the ground.
+        "avoidDeadMobHitbox": false,
+        // Gives the last burrow of a chain its own color, also while it is a guess. Known once you dig the burrow before it.
+        "highlightChainEnds": true,
+        /*
+         * Color of the last burrow of a chain, also while it is a guess.
+         * [Color Format: RGB]
+         */
+        "ChainEndColor": -10752,
+        // Shows which burrow of the chain a spade or arrow guess is, like 3/10. Known once you dig the burrow before it.
+        "showChainStep": false,
+        // Shows a display on screen with active chains amount. You can get up to 7 chains running at the same time.
+        "ongoingChainsDisplay": false,
+        // Only shows the Pending Start and Active counts, without the details for finding mod issues.
+        "simpleChainsOverlayMode": true,
+        // Stops the music that sometimes plays without end when you use the Ancestral, Archaic or Deific spade. A Hypixel bug, SkyHanni has the same fix.
+        "muteBuggedSpadeSounds": true,
+        // Titles that tell you to use your spade: when a chain ends, and when the arrow guess fails. Pick which below.
+        "spadeTitles": true,
+        // Tells you to use your spade when a chain is done and no guess or burrow is within Distance below. That usually finds a new start burrow.
+        "showTitleWhenChainEnds": true,
+        /*
+         * The Title on Chain End only shows with no guess or burrow this close to you. 0 always shows it.
+         * Range: 0 - 150
+         */
+        "chainEndTitleDistance": 90,
+        // Tells you to use your spade when the arrow guess can not find the next burrow. Mostly not needed, the arrow guess tries again right after. Off by default.
+        "showTitleWhenFailure": false,
+        // Lines from you to the closest guess or burrow and to rare mobs. Pick which below.
+        "waypointLines": true,
+        /*
+         * The width of the lines drawn for Diana waypoints.
+         * Range: 1 - 20
+         */
+        "dianaLineWidth": 5,
+        // Draws line to the closest guess and/or burrow, Disable View Bobbing in controls if its buggy.
+        "guessAndBurrowLine": true,
+        // Draws line to rare mob waypoints, Disable View Bobbing in controls if its buggy.
+        "inqLine": true,
+        // Draws lines between your burrows in the best order to dig them, from the closest to the farthest.
+        "drawOptimalOrderLines": true,
+        /*
+         * Color of the line drawn between guesses in the optimal order to them.
+         * [Color Format: RGB]
+         */
+        "OptimalOrderLineColor": -1,
+        // Shows a beacon beam for waypoints going to the sky if enabled.
+        "showBeaconBeam": true,
+        /*
+         * Hide the beam when this many blocks or more close to it.
+         * Type: Integer
+         */
+        "beamDistance": 8,
+        // Makes the block outlines and the guess and distance text look like SkyHanni, if you are used to its look.
         "lookAlike": false,
-        // Uses a dynamic waypoint opacity that changes based on how far or close you are to the waypoints. If you enable this, the Waypoint Opacity setting below will not take effect.
+        // Waypoints get more see-through the closer you are. Opacity below does nothing while this is on.
         "dynamicWaypointOpacity": true,
         /*
          * The opacity of the rendered waypoints. 50 will make it 50% transparent, 100% fully opaque, 0% fully invisible, etc. (default 50)
          * Range: 0 - 100
          */
         "waypointOpacity": 50,
+        // Shows the name and distance above waypoints. Turn it off to see only the block highlight, the line and the beam.
+        "waypointText": true,
         /*
-         * The opacity of the text on the rendered waypoints. 50 will make it 50% transparent, 100% fully opaque, 0% fully invisible, etc. (default 100)
+         * How see-through the text above waypoints is: 100 is solid, 0 is invisible.
          * Range: 0 - 100
          */
         "waypointTextOpacity": 100,
@@ -139,61 +134,48 @@
         // Shows times dug on the waypoint text for known burrows.
         "showTimesDug": true,
         /*
-         * The distance cutoff at which the distance text disappears, and the times dug text appears. For example if set to 50 will not display the distance text if 50m or closer, and will only display the times dug when 50m or closer. (0 to always show distance and times dug, if times dug is enabled)
+         * Closer than this many blocks, the text shows times dug instead of the distance. 0 always shows both.
          * Range: 0 - 150
          */
-        "showDistanceCutoff": 50,
-        // Creates waypoints from chat messages. (format: x: 20, y: 60, z: 80)
-        "patcherWaypoints": false,
-        /*
-         * Pick a color for rare mob waypoints.
-         * [Color Format: RGB]
-         */
-        "RareMobColor": -10752,
-        /*
-         * Pick a color for other waypoints, e.g., waypoints created from non-SBO player-sent coordinates. (Separate from rare mob color)
-         * [Color Format: RGB]
-         */
-        "OtherWaypointColor": -16763905,
-        // Hides the waypoints from coordinates you sent in chat yourself.
-        "hideOwnCoordinateWaypoints": false,
-        /*
-         * Hides the waypoints of these rare mobs when you spawned them.
-         * Valid Values: inq, manticore, king, sphinx
-         */
-        "hideOwnWaypoints": []
+        "showDistanceCutoff": 50
     },
     "Warps": {
         // Subs switched off in the settings, their on/off settings count as off.
         "sbo:disabledSubs": [],
         /*
          * Select the warps you want to be able to warp to with the guess and inquisitor warp keys.
-         * Valid Values: castle, wizard, crypt, stonks, da, taylor, museum
+         * Valid Values: castle, wizard, da, stonks, taylor, museum, crypt
          */
         "allowedWarps": [
             "castle",
             "wizard",
-            "crypt",
-            "stonks",
             "da",
+            "stonks",
             "taylor",
-            "museum"
+            "museum",
+            "crypt"
         ],
-        // If enabled, the warp key will not warp you if you are already within 60 blocks of a warp target (burrow, guess or rare mob waypoint).
+        // The guess line and warp key go to the nearest burrow within 130 blocks. Farther away, they prefer burrows close together and burrows that waited long. Off always goes to the nearest one.
+        "groupNearbyBurrows": true,
+        // Leaves the last burrow of a chain for after the burrows near it, if that adds at most 30 blocks. With no burrow close by, the spade then finds a new chain easier.
+        "chainEndsLast": false,
+        // The warp key warps when that gets you to the burrow faster than flying. SBO learns from your trips how fast you fly, also over hills and trees, and how long each warp takes you, /sbotravel shows it. Group Nearby Burrows then uses the same times. Off compares the distances with the settings below.
+        "warpByTravelTime": false,
+        // The warp key does nothing while you are within 60 blocks of the burrow, guess or rare mob it would warp to.
         "dontWarpIfBurrowClose": true,
         /*
          * The additional block difference to consider when warping to a waypoint. (0 to disable)
          * Range: 0 - 60
          */
         "warpDiff": 16,
-        // If enabled, ignores Y-Level when comparing distance between warp and the burrow when determining the closest warp for the Wizard and Castle warps, which have high Y-Level.
+        // Ignores height when picking the closest warp, for the Wizard and Castle warps that are high up.
         "ignoreYLevel": false,
         /*
-         * Blocks at which good warps are prioritized over bad ones (0 to disable). For example if you set it to 100 and Crypt is the closest burrow while Castle is the second closest, and Crypt is less than 100 blocks closer than Castle, then Castle will be chosen instead. This is because it's faster to AOTV out of Castle to reach that burrow due to the time needed to exit the Crypt area.
+         * Picks a good warp over a bad one when the bad one is less than this many blocks closer. Example: Castle over Crypt, getting out of the Crypt is slow. 0 turns it off.
          * Range: 0 - 150
          */
         "badWarpDistance": 0,
-        // If enabled, will show a title when warp is available. Wait a few seconds to see if any close burrows appear, and if not, proceed to warp with the key, as the title updates live with new burrows discovered, it might sometimes only show for a split second when a new closer burrow is found making the warp unnecessary after title was shown.
+        // Shows a title when warping is faster than flying. Wait a moment before you warp: it updates when closer burrows show up.
         "showTitleWhenWarpAvailable": false,
         // Shows the warp title as a subtitle instead of title, reducing its size on screen. This will also cause it to move down slightly.
         "warpTitleAsSubtitle": false
@@ -229,6 +211,16 @@
         ],
         // Create a waypoint when finding a rare mob entity in a loaded chunk automatically. (King, Manti, Sphinx, Inq)
         "scanWorldForRareMob": true,
+        /*
+         * Pick a color for rare mob waypoints.
+         * [Color Format: RGB]
+         */
+        "RareMobColor": -10752,
+        /*
+         * Hides waypoints of your own: the ones from coordinates you sent in chat, and the ones of rare mobs you spawned.
+         * Valid Values: coordinates, inq, manticore, king, sphinx
+         */
+        "hideOwnWaypoints": [],
         // Highlights rare mobs (King, Manti, Sphinx, Inq) with a glowing effect.
         "HighlightRareMobs": true,
         /*
@@ -251,26 +243,94 @@
          * [Color Format: RGBA]
          */
         "SphinxGlowColor": -10892033,
-        // In a party, shows Lootshared above rare mobs you did not spawn. Grey and struck through until you hit 1% of its max HP, then aqua. Mobs you don't share or receive are skipped.
+        // Highlights the Siamese Lynx you can hit right now with a glowing effect. It is the cat with the angry particles, and it changes after every hit.
+        "highlightLynx": true,
+        /*
+         * Glow color for the Siamese Lynx you can hit.
+         * [Color Format: RGB]
+         */
+        "lynxGlowColor": -6605,
+        // Draws a box around Diana mobs that you can't miss, also through other players but not through blocks.
+        "extraHighlight": false,
+        /*
+         * Which mobs get a box. Of the common mobs only the ones you dug out.
+         * Valid Values: harpy, lynx, rare, other
+         */
+        "extraHighlightMobs": [
+            "harpy",
+            "lynx",
+            "rare"
+        ],
+        /*
+         * Color of the box and the tracers.
+         * [Color Format: RGB]
+         */
+        "ExtraHighlightColor": -16711872,
+        /*
+         * How the box looks.
+         * Valid Values: filled_outline, filled, outline, corners
+         */
+        "extraHighlightStyle": "filled_outline",
+        /*
+         * How solid the inside of the box is, in percent. At 100 you no longer see the mob in it.
+         * Range: 5 - 100
+         */
+        "extraHighlightFill": 45,
+        /*
+         * How thick the edges of the box are.
+         * Range: 1 - 12
+         */
+        "extraHighlightLineWidth": 5,
+        /*
+         * Lines from your crosshair to the mobs, also when they are above or behind you.
+         * Valid Values: off, nearest, all
+         */
+        "extraHighlightTracers": "nearest",
+        /*
+         * How thick the tracers are.
+         * Range: 1 - 12
+         */
+        "extraHighlightTracerWidth": 6,
+        // Makes other players see-through while they stand close to a rare mob. (King, Manti, Sphinx, Inq)
+        "fadePlayersNearRareMobs": false,
+        /*
+         * Opacity (%) of players close to a rare mob. 0 hides them completely, including their name tag.
+         * Range: 0 - 100
+         */
+        "fadedPlayerOpacity": 30,
+        /*
+         * How close (blocks) a player has to be to a rare mob to be faded.
+         * Range: 1 - 30
+         */
+        "fadePlayersRange": 5,
+        // In a party, shows Lootshared above rare mobs you did not spawn: grey until you hit 1% of their HP, then aqua.
         "lootshareDisplay": false,
         // Sends a party chat message once you dealt enough damage to lootshare a rare mob.
         "lootshareMessage": true,
+        // Sends how much damage you dealt to a rare mob in party chat when it dies. Only while you are in a party.
+        "lootshareDamageMessage": false,
         // The lootshare party message, "Lootshare Secured" when empty. Use {mob} for the mob's name. Colors can be used with & and a color code (stripped when sending to party). [SBO-LS] is added at the end, so SBO users in your party see you lootshared.
         "lootshareText": [
             "Lootshare Secured"
         ],
         // While a rare mob is around, lists your party in red until they sent the SBO lootshare message, then aqua. /sboguis to move it.
         "lootsharePartyOverlay": false,
+        // Warns you when a rare mob drops below an HP value: with a title, a sound or both. Set the values below.
+        "lowHpAlert": false,
         /*
-         * Sends a title alert when a Rare Mob is below the set HP value in Million. (0 to disable)
+         * Shows a title when a rare mob is below this HP in million. 0 for no title.
          * Type: Double
          */
         "hpAlert": 0.0,
         /*
-         * Sends the Low HP sound when the Rare Mob is below the set HP value in Million. (0 to disable)
+         * Plays the low HP sound when a rare mob is below this HP in million. 0 for no sound.
          * Type: Double
          */
         "soundHpAlert": 0.0,
+        // When you use your Fire Freeze Staff in the Hub, counts down above every Inquisitor, King Minos and Sphinx in its circle: 5s until they freeze, then the 10s they stay frozen. They do not have to be your own mobs. Nothing shows when no rare mob is in the circle, and normal Diana mobs get no timer. Manticore can not be frozen. Fire Freezes of other players do not count.
+        "fireFreezeTimer": false,
+        // Title and sound when a frozen rare mob has 5s left. A Fire Freeze used then freezes it right when the old one ends.
+        "fireFreezeAlert": true,
         // Shows an overlay when the RareMob has no shuriken applied, /sboguis to move it.
         "noShurikenOverlay": false,
         /*
@@ -285,6 +345,8 @@
         ],
         // Displays HP and your lootshare status of mythological mobs near you, /sboguis to move it.
         "mythosMobHp": true,
+        // Shows a title when a rare mob spawns: yours, or a shared one picked in Receive Rare Mobs. The spawn sound plays either way.
+        "rareMobSpawnTitle": true,
         /*
          * Fade-in (ticks) for rare mob titles.
          * Range: 0 - 100
@@ -316,9 +378,15 @@
         "announceSphinxText": [
             ""
         ],
-        // Sends a chat message with how long it took to kill a rare Diana mob you spawned.
+        // Tells you in chat how long it took to kill a rare mob you spawned, with your personal best.
+        "showKillTimeMessage": true,
+        // Sends the kill time of a rare mob you spawned to your party, for the mobs picked in Share Mobs. When off, SBO sends a short message instead that SBO users do not see. Their waypoint of the mob goes away either way.
         "sendKillTimeMessage": true,
-        // Sends a message to party chat on cocoon.
+        // Shows a timer from the spawn of a rare mob you spawned until it dies. The kill time stays for a few seconds after. /sboguis to move it.
+        "killTimerOverlay": false,
+        // Tells you and your party when you cocoon a rare mob: a party message, a title or both. Pick below.
+        "cocoonAlert": false,
+        // Sends a party message when you cocoon a mob whose coordinates SBO already sent to your party or to public chat.
         "announceCocoon": false,
         // Shows a title on cocoon.
         "cocoonTitle": false,
@@ -339,6 +407,8 @@
          * Valid Values: off, total, event, session
          */
         "lootTracker": "event",
+        // Shows Diana playtime in the Diana Loot HUD in hours and minutes for durations under a week, instead of going to days after 24h. E.g., instead of 1d 2h 30m, it will be 26h 30m to know exactly how many hours you've spent upfront. Durations over a week still turn to days to not show overly excessive amount of hours.
+        "lootPlaytimeInHours": false,
         /*
          * Shows your Diana mob kills, /sboguis to move the overlay.
          * §bNOTE!: You can interact with the tracker in the inventory!!!§r
@@ -354,6 +424,34 @@
          * Valid Values: off, total, event, session
          */
         "coaTracker": "off",
+        /*
+         * Shows how many items your High Class Archfiend Helmet doubled and deleted, and the coins that made or cost you at current prices. A tracker of its own: it counts every drop, not only Diana loot, and has its own resets (/sboresetarchfiendsession, /sboresetarchfiendyear). Only shown while you wear it. 
+         * /sboguis to move the overlay.
+         * 
+         * Valid Values: off, total, year, session
+         */
+        "archfiendTracker": "off",
+        /*
+         * The Archfiend Helmet Tracker lists every item worth at least this many coins, with how many were doubled and deleted. 250000 is 250k and 0 lists all items. The totals below always count every item.
+         * Type: Integer
+         */
+        "archfiendMinPriceCoins": 1000000,
+        /*
+         * How many items the Archfiend Helmet Tracker shows at once. With more items than that, scroll over the tracker in the inventory or chat to see the others.
+         * Range: 1 - 100
+         */
+        "archfiendItemLimit": 10,
+        /*
+         * Order of the items in the Archfiend Helmet Tracker. It can also be changed by clicking Sort above the tracker in the inventory.
+         * Valid Values: price_desc, price_asc, amount_desc, amount_asc, doubled, deleted
+         */
+        "archfiendSort": "price_desc",
+        // Shows in brackets how many coins the doubled and deleted items in the Archfiend Helmet Tracker are worth.
+        "archfiendItemCoins": true,
+        // Shows only what is left of each item in the Archfiend Helmet Tracker: 8 doubled and 7 deleted are +1, with the profit or loss of both together. The amount sorts use that number too. Hover over an item in the inventory or chat to see everything.
+        "archfiendCompactLoot": false,
+        // Resets the session of the Archfiend Helmet Tracker when you restart Minecraft. The Diana trackers have their own setting for that.
+        "archfiendResetSessionOnRestart": false,
         // Shows stats like Mobs since Inquisitor, Inquisitors since Chimera, /sboguis to move the overlay.
         "statsTracker": false,
         // Shows your highest magic find for sticks and chimeras (only after you dropped it once), /sboguis to move the overlay.
@@ -384,7 +482,7 @@
         "statsSort": "default",
         /*
          * The trackers shown as Minecraft text lines like the other overlays instead of the new box. Slightly better performance: plain text is the cheapest overlay to draw every frame.
-         * Valid Values: loot, mobs, stats, coa, chains, lootshare
+         * Valid Values: loot, mobs, stats, coa, chains, lootshare, archfiend
          */
         "legacyTrackers": [],
         /*
@@ -400,7 +498,7 @@
         "trackerFont": "minecraft",
         /*
          * The trackers with the new look that get a dark box behind them. The others show only the text, with a shadow so it stays readable, and slightly better performance since the box isn't drawn.
-         * Valid Values: loot, mobs, stats, coa, chains, lootshare
+         * Valid Values: loot, mobs, stats, coa, chains, lootshare, archfiend
          */
         "trackerBackground": [
             "loot",
@@ -408,7 +506,8 @@
             "stats",
             "coa",
             "chains",
-            "lootshare"
+            "lootshare",
+            "archfiend"
         ],
         /*
          * How dark the box behind the trackers is, in percent (78 is the normal look). Lower lets more of the game through, about 30% still keeps the text readable.
@@ -417,7 +516,7 @@
         "trackerBackgroundOpacity": 60,
         /*
          * The trackers with the new look whose text gets a black outline instead of the shadow, readable on any ground even without a box. Slightly more work per frame: the text is drawn five times.
-         * Valid Values: loot, mobs, stats, coa, chains, lootshare
+         * Valid Values: loot, mobs, stats, coa, chains, lootshare, archfiend
          */
         "trackerOutline": [],
         /*
@@ -430,13 +529,8 @@
          * Valid Values: instasell, selloffer
          */
         "bazaarSettingDiana": "selloffer",
-        // Excludes coins from the loot tracker's profit calculation when enabled, useful if using a non-1B crown since coins are consumed.
-        "excludeCoinsFromProfit": false,
-        /*
-         * Pause the trackers if it is not modified for this amount of seconds. Minimum 15, maximum 900 seconds is allowed.
-         * Range: 15 - 900
-         */
-        "afkTimeout": 60,
+        // Excludes the Crown of Avarice profit from the loot tracker profit, profit/h and profit/burrow. The CoA Coins line still shows it.
+        "excludeCoaFromProfit": false,
         // Assumes you get loot share on all Kings, Inquisitors and Manticores. This works around the LOOT SHARE! message not being always sent by the server, but might inflate your numbers if you don't actually do enough damage to these mobs for lootshare. To reduce false positives a bit (not fully!), you need to be 32 blocks nearby the rare mob when it died.
         "assumeAllLS": false,
         // Set if you have a Four-Eyed Fish on your griffin pet.
@@ -447,6 +541,8 @@
     "Drops": {
         // Subs switched off in the settings, their on/off settings count as off.
         "sbo:disabledSubs": [],
+        // Announces your rare drops in chat, on screen and in party chat. Pick where and which drops below.
+        "dropAnnouncer": true,
         // Announces relic/shelmet/plushie/remedies in chat.
         "lootAnnouncerChat": true,
         // Sends rare drop message for Hilt of Revelations, since Hypixel does not send one.
@@ -457,6 +553,25 @@
         "announceCrownOfGreed": true,
         // Announces chimera/wool/stinger/food in party chat.
         "lootAnnouncerParty": false,
+        /*
+         * The drops that get a chat, screen and party announce. Deselected drops are still tracked.
+         * Valid Values: chimera, shimmering_wool, brain_food, looting_7, minos_relic, manti_core, fateful_stinger, daedalus_stick, braided_griffin_feather, mythological_dye, myth_the_fish, crown_of_greed, hilt_of_revelations
+         */
+        "announcedDrops": [
+            "chimera",
+            "shimmering_wool",
+            "brain_food",
+            "looting_7",
+            "minos_relic",
+            "manti_core",
+            "fateful_stinger",
+            "daedalus_stick",
+            "braided_griffin_feather",
+            "mythological_dye",
+            "myth_the_fish",
+            "crown_of_greed",
+            "hilt_of_revelations"
+        ],
         // Sends the chat Message with stat: [SBO] Took 120 Mobs to get a Minos Inquisitor!
         "sendSinceMessage": true,
         // {since}: inquisitor it took to drop the chim.
@@ -515,90 +630,116 @@
          */
         "medalClipDurationSeconds": 30,
         /*
-         * Delay before Medal captures clips
+         * Delay before Medal captures clips. Drops and achievements within it, or less than 2 seconds apart (up to 10 seconds), make one clip, named after the first drop.
          * Range: 0 - 60000
          */
-        "medalCaptureDelayMs": 10000
+        "medalCaptureDelayMs": 10000,
+        // Also saves a Medal clip for the achievements picked under Achievement Clips. Only while the Diana tracker runs, not for achievements of older drops.
+        "medalAchievementClips": false,
+        // Saves the OBS replay buffer on the selected drops and achievements. OBS keeps the clip length (Settings > Output > Replay Buffer). Test it with /sbotestobsclip.
+        "obsEnabled": false,
+        /*
+         * The drops that save the replay buffer.
+         * Valid Values: chimera, shimmering_wool, brain_food, looting_7, minos_relic, manti_core, fateful_stinger, daedalus_stick, braided_griffin_feather, mythological_dye, myth_the_fish, crown_of_greed, hilt_of_revelations, washed_up_souvenir, dwarf_turtle_shelmet, crochet_tiger_plushie, antique_remedies, cretan_urn
+         */
+        "obsClips": [
+            "chimera",
+            "shimmering_wool",
+            "brain_food",
+            "looting_7",
+            "minos_relic",
+            "manti_core",
+            "fateful_stinger",
+            "daedalus_stick",
+            "braided_griffin_feather",
+            "mythological_dye",
+            "myth_the_fish",
+            "crown_of_greed",
+            "hilt_of_revelations",
+            "washed_up_souvenir",
+            "dwarf_turtle_shelmet",
+            "crochet_tiger_plushie",
+            "antique_remedies",
+            "cretan_urn"
+        ],
+        // Also saves the replay buffer for the achievements picked under Achievement Clips. Only while the Diana tracker runs, not for achievements of older drops.
+        "obsAchievementClips": true,
+        /*
+         * Seconds to wait after the drop before saving, so the clip also shows what came after it. Drops and achievements within this time, or less than 2 seconds apart (up to 10 seconds), make one clip, named after the first drop.
+         * Range: 0 - 60
+         */
+        "obsSaveDelaySeconds": 5,
+        // Starts the replay buffer when the Diana tracker starts running and stops it after a while without Diana. It only stops a replay buffer SBO started, not one you started yourself or one at another OBS address.
+        "obsFollowTracker": false,
+        /*
+         * Minutes without a dug burrow, mob or drop before the replay buffer stops. Stopping throws away what it recorded, so not after every short break.
+         * Range: 1 - 60
+         */
+        "obsStopAfterMinutes": 5,
+        // After each clip SBO names the file after the drop or achievement, like "Daedalus Stick Drop #3 2026-12-16 20-12-31.mp4", and posts [Open], [Folder] and [Delete] in chat. Only for OBS on this PC. A clip you save yourself at the same moment leaves both files as they are.
+        "obsChatControls": false,
+        // Where the OBS WebSocket server listens, ws://localhost:4455 by default. Set the password with /sboobspassword <password> while nothing records, it is kept out of the settings but stays in your chat history.
+        "obsAddress": "ws://localhost:4455",
+        /*
+         * What to clip when an achievement unlocks. The camera in /sboachievements changes single ones.
+         * 
+         * - Back-to-Back: every b2b and b2b2b, also of mobs
+         * - Firsts: your first of each rare drop and rare mob
+         * - Rare drops: the rarest single drops, some secret
+         * - Big hauls: Chimera VIII, Got 'Em All and other counts
+         * - Everything else: milestones, bestiary, leaderboards, coins
+         * Valid Values: back_to_back, firsts, rare_drops, big_hauls, everything_else
+         */
+        "achievementClipKinds": [
+            "back_to_back",
+            "firsts",
+            "rare_drops"
+        ]
     },
-    "General": {
+    "Chat": {
         // Subs switched off in the settings, their on/off settings count as off.
         "sbo:disabledSubs": [],
-        // New features that would be on right after an update start switched off instead. What's New at the top of the settings lists them, with what they do, so you can turn on the ones you want.
-        "disableNewSettings": false,
-        // Tracks the number of bobbers near you /sboguis to move the overlay.
-        "bobberOverlay": false,
-        // Tracks the players near you for legion buff /sboguis to move the overlay.
-        "legionOverlay": false,
-        // Displays a pickup log in an overlay like sba. /sboguis to move the overlay.
-        "pickuplogOverlay": false,
         /*
          * Chat messages to hide, hover an option for which ones.
-         * Valid Values: diana, autopet, implosion, sacks
+         * Valid Values: spade, warping, burrows, burrow_loot, sphinx, autopet, implosion, sacks, kill_combo, lootshare, charm, cocoon
          */
         "hideMessages": [],
+        /*
+         * Which spade messages Spade in Hide Messages hides.
+         * Valid Values: arrow_hint, no_burrow, blocks_in_way, cooldown
+         */
+        "hideSpadeMessages": [
+            "arrow_hint",
+            "no_burrow",
+            "blocks_in_way",
+            "cooldown"
+        ],
+        /*
+         * Which burrow messages Burrows in Hide Messages hides.
+         * Valid Values: burrow_dug, mob_dug, defenders
+         */
+        "hideBurrowMessages": [
+            "burrow_dug",
+            "mob_dug",
+            "defenders"
+        ],
+        /*
+         * Which loot messages Burrow loot in Hide Messages hides.
+         * Valid Values: griffin_feather, mythos_fragment, coins
+         */
+        "hideBurrowLootMessages": [
+            "griffin_feather",
+            "mythos_fragment",
+            "coins"
+        ],
         // Assumes you are muted and instead of running /pc to send mod messages always prefers to send them client-side to yourself only.
         "assumeMuted": false,
+        // Hypixel refuses a message that is close to your last one with "You cannot say the same message twice!". Coordinates a few blocks apart count as the same. SBO then hides that error and sends its coordinates, rare mob and kill messages again with a short random tag at the end.
+        "resendRefusedMessages": false,
         // Announces on screen when you drop a phoenix pet.
         "phoenixAnnouncer": true,
-        // Holding right click with an Aspect of the Void uses it as fast as spam clicking instead of Minecraft's default of every 4 ticks. Easier on your hand. Idea from Nopo Mod. §c⚠ USE AT YOUR OWN RISK ⚠
-        "fastAotv": false,
-        /*
-         * Ticks between uses while holding right click (20 ticks = 1 second): 2 is 10 uses a second, about spam clicking, 4 is Minecraft's default.
-         * Range: 2 - 4
-         */
-        "fastAotvDelay": 3,
-        // Disables the SBO Achievements. Note that, internally your achievements will still be tracked and unlocked, just that you won't be notified in chat, via a title, and a sound, when one unlocks, if this option is enabled.
-        "disableAchievements": false,
-        // Shows the SBO Achievements button in the pause menu.
-        "achievementsButton": true,
-        // Keeps chunks after the server unloads them and keeps rendering them up to your render distance, so each chunk only loads once per session and arrow guesses see far away. Only in the areas below. Paused while Bobby is enabled, turn Bobby off to use this instead (starts from your next lobby).
-        "hubChunkCache": true,
-        // Areas to cache, one per line (or separated by commas). Write the name exactly as it shows after "Area:" in the tab list, e.g. Hub, The Park or Dwarven Mines; upper/lower case doesn't matter. Each area needs memory for every chunk you saw, until you disconnect.
-        "chunkCacheAreas": [
-            "Hub"
-        ],
-        // Caches chunks in every SkyBlock area without listing each area above. Chunk Cache Areas is ineffective while this is enabled, since the cache works everywhere.
-        "chunkCacheWorkEverywhere": true,
-        // Only limits caching while in the Hub: caches chunks of the Hub island itself, not the islands visible from it (The Park, Spider's Den, The Barn...). Other areas are unaffected and cache all chunks. Less memory and better performance in the Hub, but other islands stop rendering beyond the server's view distance. Within server view distance, they still render.
-        "chunkCacheHubIslandOnly": true,
-        // Only affects rendering while in the Hub: only renders chunks of the Hub island itself or overlapping chunks with parts connected to Hub. Other areas are unaffected. Will make large parts of other islands such as The Park, Spider's Den, The Barn etc. not render, improving performance. This is an addition on top of Cache Hub Island Only (needs it enabled), making it not render these chunks at all, even if the server sent them and you are in server view distance.
-        "chunkCacheRenderHubIslandOnly": false,
-        // Only runs the Chunk Cache while your render distance is higher than the server's (Hypixel: 8). Below that it only helps right after switching lobbies, so this saves a bit of performance.
-        "chunkCacheAboveServerOnly": false
-    },
-    "Keybinds": {
-        // Subs switched off in the settings, their on/off settings count as off.
-        "sbo:disabledSubs": [],
-        // Warps to the closest warp to your guess or burrow, see the Warps category for which warps.
-        "guessWarpKey": "key.keyboard.unknown",
-        // Warps to the closest warp to the last shared rare mob.
-        "rareMobWarpKey": "key.keyboard.unknown",
-        // Warps to the rare mob if there is one, otherwise to the guess.
-        "generalWarpKey": "key.keyboard.v",
-        // Sends your coordinates in the current chat.
-        "sendCoordsKey": "key.keyboard.unknown",
-        // Clicks the correct sphinx answer. §c⚠ USE AT YOUR OWN RISK ⚠
-        "sphinxSolverKey": "key.keyboard.unknown",
-        // Removes every rare mob and world waypoint.
-        "clearRareMobWorldWaypointsKey": "key.keyboard.unknown",
-        // In the /loadouts menu, the keys below equip the loadouts on the current page and change the page. Locked and not yet customized loadouts are skipped. Only work in that menu, so they can share keys with the hotbar.
-        "loadoutKeybinds": false,
-        "loadoutNextPageKey": "key.keyboard.right",
-        "loadoutPreviousPageKey": "key.keyboard.left",
-        "loadout1": "key.keyboard.1",
-        "loadout2": "key.keyboard.2",
-        "loadout3": "key.keyboard.3",
-        "loadout4": "key.keyboard.4",
-        "loadout5": "key.keyboard.5",
-        "loadout6": "key.keyboard.6",
-        "loadout7": "key.keyboard.7",
-        "loadout8": "key.keyboard.8",
-        "loadout9": "key.keyboard.9",
-        "loadout10": "key.keyboard.0",
-        "loadout11": "key.keyboard.minus",
-        "loadout12": "key.keyboard.equal"
-    },
-    "Party Commands": {
+        // Answers commands like !warp or !tps that players in your party write. Pick which commands below.
+        "partyCommands": true,
         // Enables !w, !warp command.
         "warpCommand": false,
         // Enables !allinv, !allinvite command.
@@ -616,13 +757,127 @@
         // Enable Diana party commands. (!chim, !inq, !relic, !stick, !since, !burrow, !mob) (note: you need to have Diana tracker enabled)
         "dianaPartyCommands": true,
         // Enables the !block [Player] and !unblock [Player] command.
-        "blockUser": true
+        "blockUser": true,
+        // Creates waypoints from chat messages. (format: x: 20, y: 60, z: 80)
+        "patcherWaypoints": false,
+        /*
+         * Pick a color for other waypoints, e.g., waypoints created from non-SBO player-sent coordinates. (Separate from rare mob color)
+         * [Color Format: RGB]
+         */
+        "OtherWaypointColor": -16763905
+    },
+    "Tools": {
+        // Subs switched off in the settings, their on/off settings count as off.
+        "sbo:disabledSubs": [],
+        // While you hold right click with an Aspect of the Void, it is used every few ticks instead of every 4. Never faster than spam clicking. Only in the hub with a Diana spade in your inventory, unless Outside the Hub is on. Idea from Nopo Mod. §c⚠ USE AT YOUR OWN RISK ⚠
+        "fastAotv": false,
+        /*
+         * Ticks between uses (20 ticks are 1 second). 2 is about spam clicking, 4 is the Minecraft default.
+         * Range: 2 - 4
+         */
+        "fastAotvDelay": 3,
+        // Now and then a use takes a tick more or less, so the pace is not perfectly even. Never faster than 2 ticks, does nothing at 4.
+        "fastAotvJitter": false,
+        // Fast AOTV works everywhere, not only in the hub with a Diana spade in your inventory.
+        "fastAotvEverywhere": false,
+        // Reminds you in chat and with a toast when your Magic Find or Tracking Century Cake ran out.
+        "cakeReminder": false,
+        // Reminds you when you join SkyBlock. Also when SBO does not know when you ate the cake.
+        "cakeReminderOnJoin": true,
+        // Reminds you when a cake runs out and then every hour until you eat a new one.
+        "cakeReminderHourly": true,
+        // Tracks the number of bobbers near you /sboguis to move the overlay.
+        "bobberOverlay": false,
+        // Tracks the players near you for legion buff /sboguis to move the overlay.
+        "legionOverlay": false,
+        // Displays a pickup log in an overlay like sba. /sboguis to move the overlay.
+        "pickuplogOverlay": false
+    },
+    "Performance": {
+        // Subs switched off in the settings, their on/off settings count as off.
+        "sbo:disabledSubs": [],
+        // Keeps chunks after the server unloads them, so each chunk loads once per session. Recommended for Diana: arrow guesses see the whole hub and are false less often. Paused while Bobby is on.
+        "hubChunkCache": true,
+        // The areas to cache, one per line, as written after Area: in the tab list (Hub, The Park). Every area uses memory for the chunks you saw.
+        "chunkCacheAreas": [
+            "Hub"
+        ],
+        // Caches every SkyBlock area, Areas then does nothing.
+        "chunkCacheWorkEverywhere": true,
+        // In the Hub, only caches the Hub island, not the islands you see from it. Saves memory, but those islands stop rendering past the server view distance.
+        "chunkCacheHubIslandOnly": true,
+        // In the Hub, only renders the Hub island and hides most of the islands around it. Better performance, works without Chunk Cache.
+        "chunkCacheRenderHubIslandOnly": false,
+        // Only runs while your render distance is higher than the server one (8 on Hypixel). Saves a bit of performance.
+        "chunkCacheAboveServerOnly": true,
+        // Saves the cached chunks to disk and loads them when you join that area again, so far chunks show right away. Uses disk space.
+        "chunkCachePersistent": true
+    },
+    "General": {
+        // Subs switched off in the settings, their on/off settings count as off.
+        "sbo:disabledSubs": [],
+        // Temporarily switches off boolean settings and modes with an Off option. Turn it off to resume using your saved settings.
+        "toggleEverythingOff": false,
+        // New features start switched off after an update. What's New in the settings lists them, turn on the ones you want.
+        "disableNewSettings": false,
+        // No chat message, title or sound when you unlock an achievement. They still count in the background.
+        "disableAchievements": false,
+        // Shows the SBO Achievements button in the pause menu.
+        "achievementsButton": true
+    },
+    "Privacy": {
+        /*
+         * Sends your Diana burrows and playtime to the SBO API so the party finder can show your burrows per hour.
+         * Valid Values: share, keep
+         */
+        "bphSharing": "share",
+        /*
+         * Sends the achievements you unlocked to the SBO API and shows how many players have each one.
+         * Valid Values: share, keep
+         */
+        "globalAchievements": "share"
+    },
+    "Keybinds": {
+        // Subs switched off in the settings, their on/off settings count as off.
+        "sbo:disabledSubs": [],
+        // Warps to the closest warp to your guess or burrow, see the Warps category for which warps.
+        "guessWarpKey": "key.keyboard.unknown",
+        // Warps to the closest warp to the last shared rare mob.
+        "rareMobWarpKey": "key.keyboard.unknown",
+        // Warps to the rare mob if there is one, otherwise to the guess.
+        "generalWarpKey": "key.keyboard.v",
+        // Sends your coordinates in the current chat.
+        "sendCoordsKey": "key.keyboard.unknown",
+        // Clicks the correct sphinx answer. §c⚠ USE AT YOUR OWN RISK ⚠
+        "sphinxSolverKey": "key.keyboard.unknown",
+        // Removes every rare mob and world waypoint.
+        "clearRareMobWorldWaypointsKey": "key.keyboard.unknown",
+        // Opens the Diana guide (/sboguide) with your gear next to the guide, pet rules and tips.
+        "dianaGuideKey": "key.keyboard.unknown",
+        // In the /loadouts menu, the keys below equip the loadouts on the current page and change the page. Locked and not yet customized loadouts are skipped. Only work in that menu, so they can share keys with the hotbar.
+        "loadoutKeybinds": false,
+        "loadoutNextPageKey": "key.keyboard.right",
+        "loadoutPreviousPageKey": "key.keyboard.left",
+        "loadout1": "key.keyboard.1",
+        "loadout2": "key.keyboard.2",
+        "loadout3": "key.keyboard.3",
+        "loadout4": "key.keyboard.4",
+        "loadout5": "key.keyboard.5",
+        "loadout6": "key.keyboard.6",
+        "loadout7": "key.keyboard.7",
+        "loadout8": "key.keyboard.8",
+        "loadout9": "key.keyboard.9",
+        "loadout10": "key.keyboard.0",
+        "loadout11": "key.keyboard.minus",
+        "loadout12": "key.keyboard.equal"
     },
     "Themes": {
         // Subs switched off in the settings, their on/off settings count as off.
         "sbo:disabledSubs": [],
         // Colors of all SBO windows: party finder, settings, events, achievements, sounds, cloud sync and the hub. Hover a theme in the list to see what it does.
         "theme": "sbo-dark",
+        // Font of all SBO windows. Minecraft looks like the game, the others are easier to read.
+        "font": "inter",
         // How big all SBO windows are. Auto uses your Minecraft GUI scale. Windows with their own Size setting keep it unless it is set to Global.
         "uiScale": "auto",
         // Blurs the game behind all SBO windows. Turn it off to see the game clearly, the dark overlay stays.

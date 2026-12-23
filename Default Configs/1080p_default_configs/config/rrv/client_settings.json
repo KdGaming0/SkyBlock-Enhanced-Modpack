@@ -1,7 +1,7 @@
 {
   "general": {
     "show_item_view": "when_searching",
-    "show_side_panel": "with_item_view",
+    "show_side_panel": "enabled",
     "client_settings_button": true,
     "side_panel_settings_button": true
   },

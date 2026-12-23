@@ -77,13 +77,13 @@
     "curseForgeHash": 4259777776,
     "modrinthHash": "9dec64b499fa598b4e324224c02786eb436e0a3e"
   },
-  "CustomScoreboard-1.14.1-26.3.jar": {
-    "jarName": "CustomScoreboard-1.14.1-26.3.jar",
+  "CustomScoreboard-1.14.2-26.3.jar": {
+    "jarName": "CustomScoreboard-1.14.2-26.3.jar",
     "modId": "customscoreboard",
     "name": "Custom Scoreboard",
-    "version": "1.14.1",
-    "curseForgeHash": 319441644,
-    "modrinthHash": "982b83ccc6af30633b4b05be04f45115acfc8b09"
+    "version": "1.14.2",
+    "curseForgeHash": 2666857648,
+    "modrinthHash": "ab0ca7b2d16bc3dbbec370ad24cb449cc788fcd3"
   },
   "debugify-26.3.0.0.jar": {
     "jarName": "debugify-26.3.0.0.jar",
@@ -365,13 +365,13 @@
     "curseForgeHash": 2483387937,
     "modrinthHash": "2308eb6d7a3c16a51a0dc3f344b9d0822fbd82f3"
   },
-  "scaleme-4.0.1+26.3.jar": {
-    "jarName": "scaleme-4.0.1+26.3.jar",
+  "scaleme-4.0.3+26.3.jar": {
+    "jarName": "scaleme-4.0.3+26.3.jar",
     "modId": "scaleme",
     "name": "Scale Me",
-    "version": "4.0.1",
-    "curseForgeHash": 4215020017,
-    "modrinthHash": "2c380ccdb70a747b8ae05ab5b3edb35dfa867ec5"
+    "version": "4.0.3",
+    "curseForgeHash": 1618440312,
+    "modrinthHash": "7dfaa7bc6aab04f274387fe5b79144a44c0ab46e"
   },
   "skinlayers3d-fabric-1.12.0-mc26.3.jar": {
     "jarName": "skinlayers3d-fabric-1.12.0-mc26.3.jar",
@@ -413,13 +413,13 @@
     "curseForgeHash": 456549776,
     "modrinthHash": "3255c333ca3fbe59dfcd10bc922f5d90aa65082e"
   },
-  "SkyOcean-1.19.0-26.3.jar": {
-    "jarName": "SkyOcean-1.19.0-26.3.jar",
+  "SkyOcean-1.19.1-26.3.jar": {
+    "jarName": "SkyOcean-1.19.1-26.3.jar",
     "modId": "skyocean",
     "name": "SkyOcean",
-    "version": "1.19.0",
-    "curseForgeHash": 2033780094,
-    "modrinthHash": "e808acd0714650621cb621189e8564c945396287"
+    "version": "1.19.1",
+    "curseForgeHash": 3651983802,
+    "modrinthHash": "270eb8581206bf3f1c7dca987afa1a6e4554253f"
   },
   "skyrecipes-0.7.0+26.3.jar": {
     "jarName": "skyrecipes-0.7.0+26.3.jar",
