@@ -21,13 +21,13 @@
     "curseForgeHash": 1630363023,
     "modrinthHash": "0c2c938d2e4c9b93ebda14ccf2cb43a966d06193"
   },
-  "btrbz-0.17.0-alpha+26.3.jar": {
-    "jarName": "btrbz-0.17.0-alpha+26.3.jar",
+  "btrbz-0.18.0-alpha+26.3.jar": {
+    "jarName": "btrbz-0.18.0-alpha+26.3.jar",
     "modId": "btrbz",
     "name": "BtrBz",
-    "version": "0.17.0-alpha+26.3",
-    "curseForgeHash": 2758821479,
-    "modrinthHash": "da3da9bc9931f1e2cf9f37776b208f073bfce14e"
+    "version": "0.18.0-alpha+26.3",
+    "curseForgeHash": 2084058341,
+    "modrinthHash": "050eeedf66454da5acc36afbebea75ec37787c3b"
   },
   "Catharsis-1.0.0-beta.23-26.3.jar": {
     "jarName": "Catharsis-1.0.0-beta.23-26.3.jar",
@@ -37,21 +37,21 @@
     "curseForgeHash": 665341237,
     "modrinthHash": "b254e303a4ff1c61b556e2efefb2ebe0428234a2"
   },
-  "chatting-3.2.8+26.3.jar": {
-    "jarName": "chatting-3.2.8+26.3.jar",
+  "chatting-3.2.10+26.3.jar": {
+    "jarName": "chatting-3.2.10+26.3.jar",
     "modId": "chatting",
     "name": "Chatting",
-    "version": "3.2.8",
-    "curseForgeHash": 2825279926,
-    "modrinthHash": "90e287d60dd481d04e5fbecc91e6e67e5af66520"
+    "version": "3.2.10",
+    "curseForgeHash": 2040257474,
+    "modrinthHash": "8e0a471135f37fa6caef30e6253fe148358b62f4"
   },
-  "chattweaks-1.2.7+26.3.jar": {
-    "jarName": "chattweaks-1.2.7+26.3.jar",
+  "chattweaks-1.2.8+26.3.jar": {
+    "jarName": "chattweaks-1.2.8+26.3.jar",
     "modId": "chattweaks",
     "name": "ChatTweaks",
-    "version": "1.2.7",
-    "curseForgeHash": 1635395569,
-    "modrinthHash": "5da99283fca4095a438927b9a1e7693f83d488b3"
+    "version": "1.2.8",
+    "curseForgeHash": 2285850928,
+    "modrinthHash": "82fcca25cba3ea47aac5d6ddb4555ab85d99b147"
   },
   "compacting-1.2.0+26.2.jar": {
     "jarName": "compacting-1.2.0+26.2.jar",
@@ -133,13 +133,13 @@
     "curseForgeHash": 3598486958,
     "modrinthHash": "0f6486d270a42d8004139b593fee2367756a3b2b"
   },
-  "FastServerPings-1.1.5+26.4.jar": {
-    "jarName": "FastServerPings-1.1.5+26.4.jar",
+  "FastServerPings-1.1.6+26.4.jar": {
+    "jarName": "FastServerPings-1.1.6+26.4.jar",
     "modId": "fastserverpings",
     "name": "FastServerPings",
-    "version": "1.1.5+26.4",
-    "curseForgeHash": 568794298,
-    "modrinthHash": "988643a387adbdd5d636afcb38417c91c32eba24"
+    "version": "1.1.6+26.4",
+    "curseForgeHash": 1180986228,
+    "modrinthHash": "00a03878e35d5906af378e8d65db0f3a5792464c"
   },
   "Feesh-1.21.0+26.3-fabric.jar": {
     "jarName": "Feesh-1.21.0+26.3-fabric.jar",
@@ -285,13 +285,13 @@
     "curseForgeHash": 3577440174,
     "modrinthHash": "ae410612be289dbb27be50f149e45353758d6281"
   },
-  "packcore-6.0.1+26.3.jar": {
-    "jarName": "packcore-6.0.1+26.3.jar",
+  "packcore-6.0.2+26.3.jar": {
+    "jarName": "packcore-6.0.2+26.3.jar",
     "modId": "packcore",
     "name": "Pack Core",
-    "version": "6.0.1",
-    "curseForgeHash": 1446688090,
-    "modrinthHash": "65b33dc0279897e5393ad823812b9fa06f2674fd"
+    "version": "6.0.2",
+    "curseForgeHash": 972610502,
+    "modrinthHash": "a2a0641228cf6f1346dfce6f0d1cc3485377ebbf"
   },
   "PacketFixer-fabric-3.3.6.jar": {
     "jarName": "PacketFixer-fabric-3.3.6.jar",

@@ -1,6 +1,6 @@
 {
   "name": "SkyBlock Enhanced",
-  "version": "6.0.2",
+  "version": "6.0.3",
   "description": "A pre-configured Hypixel SkyBlock modpack built for smooth FPS, a clean UI, and quick setup.",
   "overrides": [
     "packcore"

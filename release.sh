@@ -856,31 +856,6 @@ step_pakku() {
 #  STEP 3 · CHANGELOG
 # ═══════════════════════════════════════════════════════════════════════════
 
-# Build a dynamic summary line based on what changed
-_dynamic_summary() {
-    local -i n_mod_upd=$1 n_mod_add=$2 n_mod_rem=$3
-    local -i n_rp_upd=$4  n_rp_add=$5  n_rp_rem=$6
-    local -i n_sh_upd=$7  n_sh_add=$8  n_sh_rem=$9
-    local -i total=$(( n_mod_upd + n_mod_add + n_mod_rem + n_rp_upd + n_rp_add + n_rp_rem + n_sh_upd + n_sh_add + n_sh_rem ))
-    local -i n_added=$(( n_mod_add + n_rp_add + n_sh_add ))
-    local -i n_removed=$(( n_mod_rem + n_rp_rem + n_sh_rem ))
-    local -i n_rp=$(( n_rp_upd + n_rp_add + n_rp_rem ))
-    local -i n_shader=$(( n_sh_upd + n_sh_add + n_sh_rem ))
-
-    if   (( total == 0 ));                     then echo "Internal version bump with no mod changes."
-    elif (( n_added > 0 && n_removed > 0 ));   then echo "A notable update featuring mod additions, removals, and various updates."
-    elif (( n_added > 3 ));                    then echo "A new update featuring several new mods and improvements across the board."
-    elif (( n_added > 0 ));                    then echo "An update bringing in some new mods along with the usual maintenance updates."
-    elif (( n_removed > 0 ));                  then echo "A cleanup update removing outdated mods and keeping everything current."
-    elif (( total > 15 ));                     then echo "A large maintenance update with widespread mod and resource pack refreshes."
-    elif (( n_rp > 0 && n_shader > 0 ));       then echo "A visual polish update covering mods, resource packs, and shaders."
-    elif (( n_rp > 0 ));                       then echo "A visual polish update with mod and resource pack improvements."
-    elif (( n_shader > 0 ));                    then echo "A stability update with mod and shader refreshes."
-    elif (( total > 5 ));                      then echo "A mid-cycle maintenance update with several mod updates."
-    else                                            echo "A small patch with a few mod updates and stability improvements."
-    fi
-}
-
 # ─── Project-type lookup (authoritative, from pakku-lock.json) ───────────────
 # pakku-lock.json already knows the type of every project (MOD /
 # RESOURCE_PACK / SHADER — the same column `pakku ls` prints), so we read it
@@ -1125,38 +1100,16 @@ _build_changelog() {
 
     [[ -z "$sections" ]] && sections="Internal version bump with no mod changes.\n"
 
-    # ── Summary line ─────────────────────────────────────────────────────────
-    # Count "- " entries per category and feed _dynamic_summary. (The custom
-    # notes flow in step_changelog inserts after line 4, i.e. right after this
-    # summary — it was written with this line in mind.)
-    count_entries() { [[ -z "$1" ]] && echo 0 || printf '%s' "$1" | grep -c '^- '; }
-    local -i c_mod_upd c_mod_add c_mod_rem c_rp_upd c_rp_add c_rp_rem c_sh_upd c_sh_add c_sh_rem
-    c_mod_upd=$(count_entries "$mod_updated"); c_mod_add=$(count_entries "$mod_added"); c_mod_rem=$(count_entries "$mod_removed")
-    c_rp_upd=$(count_entries "$rp_updated");   c_rp_add=$(count_entries "$rp_added");   c_rp_rem=$(count_entries "$rp_removed")
-    c_sh_upd=$(count_entries "$sh_updated");   c_sh_add=$(count_entries "$sh_added");   c_sh_rem=$(count_entries "$sh_removed")
-
-    local -i total=$(( c_mod_upd + c_mod_add + c_mod_rem + c_rp_upd + c_rp_add + c_rp_rem + c_sh_upd + c_sh_add + c_sh_rem ))
-    local summary=""
-    if (( total > 0 )); then
-        # sections already carries the "internal version bump" text when empty
-        summary=$(_dynamic_summary "$c_mod_upd" "$c_mod_add" "$c_mod_rem" \
-                                   "$c_rp_upd" "$c_rp_add" "$c_rp_rem" \
-                                   "$c_sh_upd" "$c_sh_add" "$c_sh_rem")
-    fi
-
     cat <<EOF
 # 🛠 Update $version
 
-${summary:+$summary
-
-}$(echo -e "$sections")
+$(echo -e "$sections")
 
 ---
 
-### 🛠 Troubleshooting & Tips
-- Getting random crashes and you are using shaders? Disable Iris. The mod has been unstable lately, as it is on life support while a new replacement is being developed.
-- The first launch after updating may take slightly longer than usual.
-- If Modrinth does not show the update, refresh the instance page or just wait abit.
+### Good To Know about 6.0
+1. Lunar Client: The pack no longer works on Lunar Client unless you disable the following mods: Cull Fewer Leaves, OneConfig, ChatTweaks, Chatting, Polydium, and PolyCompose. For the best experience, Modrinth is highly recommended.
+2. Low Chunk Render Distance: If you updated the modpack instead of doing a fresh install, your render distance may appear low. To fix this, enable Chunk Caching for all islands in SBO.
 
 ### 💡 Need Help?
 Join us on **[Discord](https://discord.gg/pdwxyjTta7)** or **[Fluxer](https://fluxer.gg/3jJy9cp6)** for support.
@@ -1437,11 +1390,11 @@ step_changelog() {
                 notes+="${line}"$'\n'
             done
             if [[ -n "$notes" ]]; then
-                # Insert notes after the version header + summary (after blank line on line 4)
+                # Insert notes right after the version header (line 1)
                 local header
-                header=$(echo "$CHANGELOG_BODY" | head -n4)
+                header=$(echo "$CHANGELOG_BODY" | head -n1)
                 local rest
-                rest=$(echo "$CHANGELOG_BODY" | tail -n +5)
+                rest=$(echo "$CHANGELOG_BODY" | tail -n +3)
                 CHANGELOG_BODY="${header}"$'\n\n'"${notes}"$'\n'"${rest}"
             fi
             ;;

@@ -129,7 +129,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "btrbz-0.17.0-alpha+26.3.jar",
+                    "file_name": "btrbz-0.18.0-alpha+26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -137,20 +137,20 @@
                         "fabric"
                     ],
                     "release_type": "alpha",
-                    "url": "https://cdn.modrinth.com/data/IzWPcaNg/versions/VrtJA0UP/btrbz-0.17.0-alpha+26.3.jar",
-                    "id": "VrtJA0UP",
+                    "url": "https://cdn.modrinth.com/data/IzWPcaNg/versions/I3KAbjzK/btrbz-0.18.0-alpha+26.3.jar",
+                    "id": "I3KAbjzK",
                     "parent_id": "IzWPcaNg",
                     "hashes": {
-                        "sha512": "9b87d35c042b1caa841385b0eb74b39d80ba118b0fd15c0b42168fd7c89e017fcc1d74c6605d7a2d2e34fa4b116c42167794c34d4387cac344b2abda0f347341",
-                        "sha1": "da3da9bc9931f1e2cf9f37776b208f073bfce14e"
+                        "sha512": "cb140cbeaa9734cebe4c31a0a7251c2857e31b280cc4c51369f21369e6e80ecc638bac7310baa16410bcc2c02e85449c8dd35d236e9b7f18d405c72261f89bb7",
+                        "sha1": "050eeedf66454da5acc36afbebea75ec37787c3b"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
                         "1eAoo2KR",
                         "1A2mKfBx"
                     ],
-                    "size": 6618867,
-                    "date_published": "2026-12-22T02:33:45.577693Z"
+                    "size": 5780958,
+                    "date_published": "2026-12-24T02:24:57.036876Z"
                 }
             ]
         },
@@ -210,7 +210,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "chattweaks-1.2.7+26.3.jar",
+                    "file_name": "chattweaks-1.2.8+26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -218,19 +218,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/8LNT47ZH/versions/RpY6gTAc/chattweaks-1.2.7+26.3.jar",
-                    "id": "RpY6gTAc",
+                    "url": "https://cdn.modrinth.com/data/8LNT47ZH/versions/EcnD02jw/chattweaks-1.2.8+26.3.jar",
+                    "id": "EcnD02jw",
                     "parent_id": "8LNT47ZH",
                     "hashes": {
-                        "sha512": "f35fcaf7bab075f3fbcea41d6069515d045977e7169dd853b5c7ea94b8ef31939813571a7587ed343fd46b8772eb45d21b939d469b30c26622d61cd1de6c4eb9",
-                        "sha1": "5da99283fca4095a438927b9a1e7693f83d488b3"
+                        "sha512": "95f40bbc887b668f7012b1b20cb25ed109dd8872d9466b8ea26c8db1b87180fd9885f00eb91087957787eb6a8671dbf3d5156d26feaabf9b15436f64fb01e1b6",
+                        "sha1": "82fcca25cba3ea47aac5d6ddb4555ab85d99b147"
                     },
                     "required_dependencies": [
                         "AibBIVmj",
                         "P7dR8mSH"
                     ],
-                    "size": 112821,
-                    "date_published": "2026-12-22T04:12:05.301044Z"
+                    "size": 116756,
+                    "date_published": "2026-12-24T11:36:31.575955Z"
                 }
             ]
         },
@@ -255,32 +255,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "chatting-3.2.8-26.3.jar",
-                    "mc_versions": [
-                        "26.3"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9966/490/chatting-3.2.8-26.3.jar",
-                    "id": "9966490",
-                    "parent_id": "1147241",
-                    "hashes": {
-                        "sha1": "90e287d60dd481d04e5fbecc91e6e67e5af66520",
-                        "md5": "c3d4ad8ac02da8e7446f7617fd063a47"
-                    },
-                    "required_dependencies": [
-                        "1148006",
-                        "308769"
-                    ],
-                    "size": 231146,
-                    "date_published": "2026-12-02T11:31:53.627Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "chatting-3.2.8+26.3.jar",
+                    "file_name": "chatting-3.2.10+26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -288,19 +264,43 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/8pJYUDNi/versions/xCWOdQ4Y/chatting-3.2.8+26.3.jar",
-                    "id": "xCWOdQ4Y",
+                    "url": "https://cdn.modrinth.com/data/8pJYUDNi/versions/eO1vZXi8/chatting-3.2.10+26.3.jar",
+                    "id": "eO1vZXi8",
                     "parent_id": "8pJYUDNi",
                     "hashes": {
-                        "sha512": "c11ad061e8f13583a09d46a5b898c48a7d9c450597d05a7284197fa38159746152733b73980e3d392d453bbad7b350f8fbf3d1e6869631667c935397431e1bdf",
-                        "sha1": "90e287d60dd481d04e5fbecc91e6e67e5af66520"
+                        "sha512": "8a608f47b3475dc574ac94775479f506ead6b723961aca4953686db33a33aa2dae107a0272e7961e3bcaf4dcf784d7d95714ba16d956db933d3997867872b677",
+                        "sha1": "8e0a471135f37fa6caef30e6253fe148358b62f4"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "AibBIVmj"
                     ],
-                    "size": 231146,
-                    "date_published": "2026-12-02T11:31:52.245715Z"
+                    "size": 246688,
+                    "date_published": "2026-12-24T10:35:18.571389Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "chatting-3.2.10-26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10573/81/chatting-3.2.10-26.3.jar",
+                    "id": "10573081",
+                    "parent_id": "1147241",
+                    "hashes": {
+                        "sha1": "8e0a471135f37fa6caef30e6253fe148358b62f4",
+                        "md5": "d2a40ea1d0297443d60fad42167fb801"
+                    },
+                    "required_dependencies": [
+                        "308769",
+                        "1148006"
+                    ],
+                    "size": 246688,
+                    "date_published": "2026-12-24T10:35:20.360Z"
                 }
             ]
         },
@@ -1117,63 +1117,100 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "FastServerPings-1.1.5+26.4.jar",
+                    "file_name": "FastServerPings-1.1.6+26.4.jar",
                     "mc_versions": [
+                        "26.4",
                         "26.3",
                         "26.2",
                         "26.1.2",
                         "26.1.1",
                         "26.1",
-                        "26.4-snapshot-2",
-                        "26.4-snapshot-5",
+                        "26.1-snapshot-1",
+                        "26.1-snapshot-5",
+                        "26.1-snapshot-2",
+                        "26.1-snapshot-4",
+                        "26.1-snapshot-3",
+                        "26.1-snapshot-6",
+                        "26.1-snapshot-7",
+                        "26.1-snapshot-8",
+                        "26.1-snapshot-11",
+                        "26.1-snapshot-10",
+                        "26.1-snapshot-9",
+                        "26.1-pre-1",
+                        "26.1-pre-2",
+                        "26.1.2-rc-1",
+                        "26.1-rc-1",
+                        "26.1-pre-3",
+                        "26.1.1-rc-1",
+                        "26.1-rc-3",
+                        "26.1-rc-2",
+                        "26.2-snapshot-1",
+                        "26.2-snapshot-3",
+                        "26.2-snapshot-4",
+                        "26.2-snapshot-5",
+                        "26.2-snapshot-2",
+                        "26.2-snapshot-8",
+                        "26.2-pre-4",
+                        "26.2-rc-2",
+                        "26.2-rc-1",
+                        "26.2-pre-3",
+                        "26.2-pre-6",
+                        "26.2-pre-2",
+                        "26.2-snapshot-7",
+                        "26.2-snapshot-6",
+                        "26.2-pre-1",
+                        "26.2-pre-5",
+                        "26.4.1-rc-4",
+                        "26.4.1-rc-3",
+                        "26.4.1-rc-2",
+                        "26.4.1-rc-1",
+                        "26.4-pre-2",
+                        "26.4-pre-3",
+                        "26.4-rc-1",
+                        "26.4-rc-2",
+                        "26.4-pre-1",
+                        "26.4-snapshot-10",
+                        "26.4-snapshot-9",
+                        "26.4.1",
                         "26.4-snapshot-8",
                         "26.4-snapshot-7",
-                        "26.4-snapshot-1",
+                        "26.4-snapshot-6",
+                        "26.4-snapshot-5",
                         "26.4-snapshot-4",
                         "26.4-snapshot-3",
-                        "26.4-snapshot-6",
-                        "26.3-pre-3",
-                        "26.3-snapshot-7",
-                        "26.3-snapshot-1",
-                        "26.3-snapshot-4",
-                        "26.3-snapshot-2",
-                        "26.3-snapshot-5",
-                        "26.3-snapshot-8",
-                        "26.3-snapshot-10",
-                        "26.3-rc-1",
-                        "26.3-rc-2",
-                        "26.3-pre-1",
+                        "26.4-snapshot-2",
+                        "26.4-snapshot-1",
                         "26.3-rc-3",
+                        "26.3-rc-2",
+                        "26.3-rc-1",
+                        "26.3-pre-3",
                         "26.3-pre-2",
+                        "26.3-pre-1",
+                        "26.3-snapshot-10",
                         "26.3-snapshot-9",
-                        "26.3-snapshot-3",
+                        "26.3-snapshot-8",
+                        "26.3-snapshot-7",
                         "26.3-snapshot-6",
-                        "26.4-snapshot-9",
-                        "26.4-snapshot-10",
-                        "26.4-rc-1",
-                        "26.4",
-                        "26.4-pre-3",
-                        "26.4-pre-1",
-                        "26.4-pre-2",
-                        "26.4-rc-2",
-                        "26.4.1-rc-1",
-                        "26.4.1-rc-2",
-                        "26.4.1-rc-3"
+                        "26.3-snapshot-5",
+                        "26.3-snapshot-4",
+                        "26.3-snapshot-3",
+                        "26.3-snapshot-2",
+                        "26.3-snapshot-1"
                     ],
                     "loaders": [
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/ULVx1pVA/FastServerPings-1.1.5+26.4.jar",
-                    "id": "ULVx1pVA",
+                    "url": "https://cdn.modrinth.com/data/5eVpQJSP/versions/2rMo4j05/FastServerPings-1.1.6+26.4.jar",
+                    "id": "2rMo4j05",
                     "parent_id": "5eVpQJSP",
                     "hashes": {
-                        "sha512": "0281c57eb13e1031d8a6ca7d423a8f2f054304ff5d4e74ccfcb6ab3bde5e129b08087c2baa79d6b081e915216f1d2760ef8d9e4814599e8c245d424aad2d005f",
-                        "sha1": "988643a387adbdd5d636afcb38417c91c32eba24"
+                        "sha512": "cf87a2a7ac8562e7744d2e77529b997d16093a785693af08d7072d3a06972537208a4e0ebe389137b5543cf9ff18339b0b8c0a47f8be0a2902418d5ff79bda83",
+                        "sha1": "00a03878e35d5906af378e8d65db0f3a5792464c"
                     },
                     "required_dependencies": [],
-                    "size": 63143,
-                    "date_published": "2026-11-14T12:13:02.488496Z"
+                    "size": 67233,
+                    "date_published": "2026-12-24T06:33:29.199082Z"
                 }
             ]
         },
@@ -2326,32 +2363,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "packcore-6.0.1-26.3.jar",
-                    "mc_versions": [
-                        "26.3"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10524/827/packcore-6.0.1-26.3.jar",
-                    "id": "10524827",
-                    "parent_id": "1375477",
-                    "hashes": {
-                        "sha1": "65b33dc0279897e5393ad823812b9fa06f2674fd",
-                        "md5": "6c26787fc2b179dabe97100eb5dba407"
-                    },
-                    "required_dependencies": [
-                        "306612",
-                        "933200"
-                    ],
-                    "size": 14297399,
-                    "date_published": "2026-12-22T13:20:58.407Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "packcore-6.0.1+26.3.jar",
+                    "file_name": "packcore-6.0.2+26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -2359,19 +2372,43 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/V3FnL7QV/versions/basYpOns/packcore-6.0.1+26.3.jar",
-                    "id": "basYpOns",
+                    "url": "https://cdn.modrinth.com/data/V3FnL7QV/versions/ZETfELHa/packcore-6.0.2+26.3.jar",
+                    "id": "ZETfELHa",
                     "parent_id": "V3FnL7QV",
                     "hashes": {
-                        "sha512": "fbe0c4cfba0abdd0c5f03142f2ada3212f5ca38a999506ecce9b31eb487792a9b4886343246935cb1565ab87f081a18f5e7c747a13b9896007371ac19fc90e65",
-                        "sha1": "65b33dc0279897e5393ad823812b9fa06f2674fd"
+                        "sha512": "d3f9feea798a9ee9353a6b8d3ed0de8d129d947a0dfc896b13510250bfbba6a734254fd7dd9b0468da7a2687ad1fc4a407d2de185c0b2e9d8cc7230feb756bdb",
+                        "sha1": "a2a0641228cf6f1346dfce6f0d1cc3485377ebbf"
                     },
                     "required_dependencies": [
                         "P7dR8mSH",
                         "AOEDs9Al"
                     ],
-                    "size": 14297399,
-                    "date_published": "2026-12-22T13:20:58.936747Z"
+                    "size": 14316352,
+                    "date_published": "2026-12-24T18:18:44.388504Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "packcore-6.0.2-26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10583/419/packcore-6.0.2-26.3.jar",
+                    "id": "10583419",
+                    "parent_id": "1375477",
+                    "hashes": {
+                        "sha1": "a2a0641228cf6f1346dfce6f0d1cc3485377ebbf",
+                        "md5": "3e6d792fec602e989e9c25973c233372"
+                    },
+                    "required_dependencies": [
+                        "933200",
+                        "306612"
+                    ],
+                    "size": 14316352,
+                    "date_published": "2026-12-24T18:18:43.427Z"
                 }
             ]
         },
@@ -2861,7 +2898,7 @@
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "scaleme-4.0.2-26.3.jar",
+                    "file_name": "scaleme-4.0.3-26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -2869,19 +2906,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10547/753/scaleme-4.0.2-26.3.jar",
-                    "id": "10547753",
+                    "url": "https://edge.forgecdn.net/files/10548/967/scaleme-4.0.3-26.3.jar",
+                    "id": "10548967",
                     "parent_id": "1378514",
                     "hashes": {
-                        "sha1": "21683e325d1f460e1a5043d6088200b6a3147eee",
-                        "md5": "755b08db506d432ae562076df5e3fcb8"
+                        "sha1": "7dfaa7bc6aab04f274387fe5b79144a44c0ab46e",
+                        "md5": "e16e0e9f86a82608f4a3f855b52ee644"
                     },
                     "required_dependencies": [
-                        "306612",
-                        "933200"
+                        "933200",
+                        "306612"
                     ],
-                    "size": 681311,
-                    "date_published": "2026-12-23T11:03:43.777Z"
+                    "size": 683455,
+                    "date_published": "2026-12-23T11:52:24.793Z"
                 }
             ]
         },
