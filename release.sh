@@ -181,7 +181,8 @@ update_crash_assistant_modlist() {
     print_step "Updating Crash Assistant modlist.json..."
     local count
     if ! count=$(python3 - "$PACK_DIR" "$LOCK_FILE" "$MODLIST_JSON" <<'PY'
-import glob, hashlib, json, os, sys, zipfile
+import glob, hashlib, json, multiprocessing, os, struct, sys, zipfile
+from concurrent.futures import ProcessPoolExecutor
 
 pack_dir, lock_path, out_path = sys.argv[1], sys.argv[2], sys.argv[3]
 
@@ -189,33 +190,55 @@ def cf_murmur2(data: bytes) -> int:
     filtered = data.translate(None, b"\t\n\r ")
     length = len(filtered)
     m = 0x5bd1e995
-    r = 24
-    h = (1 ^ length) & 0xffffffff
-    i = 0
-    while length >= 4:
-        k = (filtered[i] | (filtered[i+1] << 8) | (filtered[i+2] << 16) | (filtered[i+3] << 24)) & 0xffffffff
-        k = (k * m) & 0xffffffff
-        k ^= (k >> r)
-        k = (k * m) & 0xffffffff
-        h = (h * m) & 0xffffffff
-        h ^= k
-        i += 4
-        length -= 4
-    if length == 3:
-        h ^= (filtered[i+2] << 16)
-    if length >= 2:
-        h ^= (filtered[i+1] << 8)
-    if length >= 1:
-        h ^= filtered[i]
-        h = (h * m) & 0xffffffff
-    h ^= (h >> 13)
-    h = (h * m) & 0xffffffff
-    h ^= (h >> 15)
-    return h & 0xffffffff
+    mask = 0xffffffff
+    h = (1 ^ length) & mask
+    n4 = length & ~3
+    if sys.byteorder == "little":
+        chunks = memoryview(filtered)[:n4].cast("I")
+    else:
+        chunks = (c[0] for c in struct.iter_unpack("<I", memoryview(filtered)[:n4]))
+    for k in chunks:
+        k = (k * m) & mask
+        k ^= k >> 24
+        k = (k * m) & mask
+        h = ((h * m) & mask) ^ k
+    rem = length - n4
+    if rem == 3:
+        h ^= filtered[n4 + 2] << 16
+    if rem >= 2:
+        h ^= filtered[n4 + 1] << 8
+    if rem >= 1:
+        h ^= filtered[n4]
+        h = (h * m) & mask
+    h ^= h >> 13
+    h = (h * m) & mask
+    h ^= h >> 15
+    return h & mask
+
+def cf_murmur2_file(path: str) -> int:
+    with open(path, "rb") as f:
+        return cf_murmur2(f.read())
 
 modlist = {}
 mr_name_by_sha1 = {}
 lock_sha1s_by_name = {}
+cached_cf_by_sha1 = {}
+
+# Reuse previously computed CurseForge MurmurHash2 values when a jar's SHA-1 is unchanged
+if os.path.isfile(out_path):
+    try:
+        with open(out_path, "r", encoding="utf-8") as f:
+            prev_modlist = json.load(f)
+        if isinstance(prev_modlist, dict):
+            for prev in prev_modlist.values():
+                if not isinstance(prev, dict):
+                    continue
+                prev_sha1 = prev.get("modrinthHash")
+                prev_cf = prev.get("curseForgeHash")
+                if isinstance(prev_sha1, str) and isinstance(prev_cf, int):
+                    cached_cf_by_sha1[prev_sha1] = prev_cf
+    except Exception:
+        pass
 
 # Include Fabric Loader entry and Modrinth filename map from pakku-lock.json
 try:
@@ -255,12 +278,12 @@ for pattern in (
 seen_mod_ids = {}
 hash_mismatches = []
 pending_entries = []
+need_cf_hash = []
 for jar_name in sorted(jars_by_name.keys(), key=lambda s: s.lower()):
     path = jars_by_name[jar_name]
     try:
         with open(path, "rb") as f:
-            raw = f.read()
-        sha1 = hashlib.sha1(raw).hexdigest()
+            sha1 = hashlib.file_digest(f, "sha1").hexdigest()
         if jar_name in lock_sha1s_by_name and sha1 not in lock_sha1s_by_name[jar_name]:
             expected = ", ".join(sorted(lock_sha1s_by_name[jar_name]))
             hash_mismatches.append(f"{jar_name} (got {sha1}, expected {expected})")
@@ -282,7 +305,11 @@ for jar_name in sorted(jars_by_name.keys(), key=lambda s: s.lower()):
                     entry["modId"] = mod_id
                     entry["name"] = str(meta.get("name", mod_id)).strip() or mod_id
                     entry["version"] = str(meta.get("version", "")).strip()
-        entry["curseForgeHash"] = cf_murmur2(raw)
+        cf_hash = cached_cf_by_sha1.get(sha1)
+        if cf_hash is not None:
+            entry["curseForgeHash"] = cf_hash
+        else:
+            need_cf_hash.append((os.path.getsize(path), path, entry))
         entry["modrinthHash"] = sha1
         pending_entries.append((entry_name, entry))
     except Exception as e:
@@ -293,6 +320,23 @@ if hash_mismatches:
     for msg in hash_mismatches:
         print(f"  - {msg}", file=sys.stderr)
     sys.exit(1)
+
+if need_cf_hash:
+    # Hash largest jars first so parallel workers finish evenly
+    need_cf_hash.sort(key=lambda item: item[0], reverse=True)
+    paths = [item[1] for item in need_cf_hash]
+    if len(paths) > 1 and os.name == "posix" and "fork" in multiprocessing.get_all_start_methods():
+        workers = min(len(paths), os.cpu_count() or 1)
+        ctx = multiprocessing.get_context("fork")
+        with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as pool:
+            hashes = list(pool.map(cf_murmur2_file, paths))
+    else:
+        hashes = [cf_murmur2_file(p) for p in paths]
+    for (_, _, entry), cf_hash in zip(need_cf_hash, hashes):
+        entry["curseForgeHash"] = cf_hash
+        # Keep key order identical to the original output (curseForgeHash before modrinthHash)
+        sha1 = entry.pop("modrinthHash")
+        entry["modrinthHash"] = sha1
 
 for entry_name, entry in sorted(pending_entries, key=lambda item: item[0].lower()):
     modlist[entry_name] = entry

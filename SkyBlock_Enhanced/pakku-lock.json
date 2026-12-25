@@ -129,7 +129,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "btrbz-0.18.0-alpha+26.3.jar",
+                    "file_name": "btrbz-0.18.1-alpha+26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -137,20 +137,20 @@
                         "fabric"
                     ],
                     "release_type": "alpha",
-                    "url": "https://cdn.modrinth.com/data/IzWPcaNg/versions/I3KAbjzK/btrbz-0.18.0-alpha+26.3.jar",
-                    "id": "I3KAbjzK",
+                    "url": "https://cdn.modrinth.com/data/IzWPcaNg/versions/iX18Yxp7/btrbz-0.18.1-alpha+26.3.jar",
+                    "id": "iX18Yxp7",
                     "parent_id": "IzWPcaNg",
                     "hashes": {
-                        "sha512": "cb140cbeaa9734cebe4c31a0a7251c2857e31b280cc4c51369f21369e6e80ecc638bac7310baa16410bcc2c02e85449c8dd35d236e9b7f18d405c72261f89bb7",
-                        "sha1": "050eeedf66454da5acc36afbebea75ec37787c3b"
+                        "sha512": "f20e4af7d5327d50a8ec54acddc4a4b06c09ba8eded8b3c0a77bba04cba3a92920944c2620d8f48ca1b01c9fd9509073473e3397a383f5d526d10a392baf1247",
+                        "sha1": "5ced768d8e7c8cf1703c86deccf348a323eb5c2a"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
                         "1eAoo2KR",
-                        "1A2mKfBx"
+                        "1A2mKfBx",
+                        "P7dR8mSH"
                     ],
-                    "size": 5780958,
-                    "date_published": "2026-12-24T02:24:57.036876Z"
+                    "size": 5781893,
+                    "date_published": "2026-12-24T20:56:11.982999Z"
                 }
             ]
         },
@@ -210,7 +210,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "chattweaks-1.2.8+26.3.jar",
+                    "file_name": "chattweaks-1.2.9+26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -218,19 +218,20 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/8LNT47ZH/versions/EcnD02jw/chattweaks-1.2.8+26.3.jar",
-                    "id": "EcnD02jw",
+                    "url": "https://cdn.modrinth.com/data/8LNT47ZH/versions/LM96giFq/chattweaks-1.2.9+26.3.jar",
+                    "id": "LM96giFq",
                     "parent_id": "8LNT47ZH",
                     "hashes": {
-                        "sha512": "95f40bbc887b668f7012b1b20cb25ed109dd8872d9466b8ea26c8db1b87180fd9885f00eb91087957787eb6a8671dbf3d5156d26feaabf9b15436f64fb01e1b6",
-                        "sha1": "82fcca25cba3ea47aac5d6ddb4555ab85d99b147"
+                        "sha512": "34758b9b43b0e2a175faeb882c615cfd83b3eb03beea67456dc4dc365f93f4af2a159d1edd6f808504582d44592409a4c57e3426470cc289749524cf63398645",
+                        "sha1": "49e0873260d3e91965b3b340bf02f976c0a05c15"
                     },
                     "required_dependencies": [
+                        "P7dR8mSH",
                         "AibBIVmj",
-                        "P7dR8mSH"
+                        "Ha28R6CL"
                     ],
-                    "size": 116756,
-                    "date_published": "2026-12-24T11:36:31.575955Z"
+                    "size": 157074,
+                    "date_published": "2026-12-25T06:34:56.618743Z"
                 }
             ]
         },
@@ -256,7 +257,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "chatting-3.2.10+26.3.jar",
+                    "file_name": "chatting-3.2.11+26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -264,23 +265,23 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/8pJYUDNi/versions/eO1vZXi8/chatting-3.2.10+26.3.jar",
-                    "id": "eO1vZXi8",
+                    "url": "https://cdn.modrinth.com/data/8pJYUDNi/versions/BU9OGhAm/chatting-3.2.11+26.3.jar",
+                    "id": "BU9OGhAm",
                     "parent_id": "8pJYUDNi",
                     "hashes": {
-                        "sha512": "8a608f47b3475dc574ac94775479f506ead6b723961aca4953686db33a33aa2dae107a0272e7961e3bcaf4dcf784d7d95714ba16d956db933d3997867872b677",
-                        "sha1": "8e0a471135f37fa6caef30e6253fe148358b62f4"
+                        "sha512": "bf0610f6fc4a0d02de367ad71f2f8321e5ed4682406bcfc7b42a5939da04fa925c34a7524e8bc9fac71ab8af4ae33bd0a923f1cbced92f2457f5628efc99f5e3",
+                        "sha1": "82e938d9ee8010772aa2efdc3aaabc798a95b592"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
                         "AibBIVmj"
                     ],
-                    "size": 246688,
-                    "date_published": "2026-12-24T10:35:18.571389Z"
+                    "size": 278212,
+                    "date_published": "2026-12-25T06:34:49.086334Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "chatting-3.2.10-26.3.jar",
+                    "file_name": "chatting-3.2.11-26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -288,19 +289,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10573/81/chatting-3.2.10-26.3.jar",
-                    "id": "10573081",
+                    "url": "https://edge.forgecdn.net/files/10594/477/chatting-3.2.11-26.3.jar",
+                    "id": "10594477",
                     "parent_id": "1147241",
                     "hashes": {
-                        "sha1": "8e0a471135f37fa6caef30e6253fe148358b62f4",
-                        "md5": "d2a40ea1d0297443d60fad42167fb801"
+                        "sha1": "82e938d9ee8010772aa2efdc3aaabc798a95b592",
+                        "md5": "b74f8a1040075895b3a2b09dc8a6df44"
                     },
                     "required_dependencies": [
                         "308769",
                         "1148006"
                     ],
-                    "size": 246688,
-                    "date_published": "2026-12-24T10:35:20.360Z"
+                    "size": 278212,
+                    "date_published": "2026-12-25T06:34:48.413Z"
                 }
             ]
         },
@@ -2046,6 +2047,29 @@
             },
             "files": [
                 {
+                    "type": "modrinth",
+                    "file_name": "modernfix-fabric-5.29.1+mc26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/HSMKE2wS/modernfix-fabric-5.29.1+mc26.3.jar",
+                    "id": "HSMKE2wS",
+                    "parent_id": "TjSm1wrD",
+                    "hashes": {
+                        "sha512": "bec0313b20f742de7ec8594af2e7918ef6db51deb668aab930456b334e811dc09b5346f1a2d968803833177a7bfddbc7bb5546f6b6986d56521457707c57d561",
+                        "sha1": "02a135af9f92ae1ec4bb7bb387ed8ac7ea0505c0"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 1165779,
+                    "date_published": "2026-12-25T16:11:36.561274Z"
+                },
+                {
                     "type": "curseforge",
                     "file_name": "modernfix-5.27.21-build.2.jar",
                     "mc_versions": [
@@ -2065,29 +2089,6 @@
                     "required_dependencies": [],
                     "size": 1180607,
                     "date_published": "2026-12-13T07:50:34.383Z"
-                },
-                {
-                    "type": "modrinth",
-                    "file_name": "modernfix-5.27.21-build.2.jar",
-                    "mc_versions": [
-                        "26.3"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/SNAb2xVu/modernfix-5.27.21-build.2.jar",
-                    "id": "SNAb2xVu",
-                    "parent_id": "TjSm1wrD",
-                    "hashes": {
-                        "sha512": "d2d2513014bf923e659424e79dceda83c34d1a5e0e113c19d6e40e614a0e62ea390b81c30d849d4fa56c892f85aa630674cf2f9ac4754193ce4d10c5e53bcc95",
-                        "sha1": "c5d8ef1c55daa321c7ec880e111376400d6d1c7b"
-                    },
-                    "required_dependencies": [
-                        "P7dR8mSH"
-                    ],
-                    "size": 1180607,
-                    "date_published": "2026-12-13T07:50:20.439325Z"
                 }
             ]
         },
@@ -2364,7 +2365,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "packcore-6.0.2+26.3.jar",
+                    "file_name": "packcore-6.0.3+26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -2372,23 +2373,23 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/V3FnL7QV/versions/ZETfELHa/packcore-6.0.2+26.3.jar",
-                    "id": "ZETfELHa",
+                    "url": "https://cdn.modrinth.com/data/V3FnL7QV/versions/xEGjv3mI/packcore-6.0.3+26.3.jar",
+                    "id": "xEGjv3mI",
                     "parent_id": "V3FnL7QV",
                     "hashes": {
-                        "sha512": "d3f9feea798a9ee9353a6b8d3ed0de8d129d947a0dfc896b13510250bfbba6a734254fd7dd9b0468da7a2687ad1fc4a407d2de185c0b2e9d8cc7230feb756bdb",
-                        "sha1": "a2a0641228cf6f1346dfce6f0d1cc3485377ebbf"
+                        "sha512": "62d08f864ef90192ccacc8e87590452f492e1b6ef21a1c6cbc84ca1a952f9fa54f42e3a1a99693de494897cfddcd8e5524f3ff0fd9451aef3a1f459e72539020",
+                        "sha1": "8ff414a9378d0efbf997f2fde4a2f20924d6e4ed"
                     },
                     "required_dependencies": [
-                        "P7dR8mSH",
-                        "AOEDs9Al"
+                        "AOEDs9Al",
+                        "P7dR8mSH"
                     ],
-                    "size": 14316352,
-                    "date_published": "2026-12-24T18:18:44.388504Z"
+                    "size": 13766645,
+                    "date_published": "2026-12-25T16:01:15.156196Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "packcore-6.0.2-26.3.jar",
+                    "file_name": "packcore-6.0.3-26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -2396,19 +2397,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10583/419/packcore-6.0.2-26.3.jar",
-                    "id": "10583419",
+                    "url": "https://edge.forgecdn.net/files/10603/163/packcore-6.0.3-26.3.jar",
+                    "id": "10603163",
                     "parent_id": "1375477",
                     "hashes": {
-                        "sha1": "a2a0641228cf6f1346dfce6f0d1cc3485377ebbf",
-                        "md5": "3e6d792fec602e989e9c25973c233372"
+                        "sha1": "8ff414a9378d0efbf997f2fde4a2f20924d6e4ed",
+                        "md5": "5bf6b2b812cc8481a12020ba23baf5e8"
                     },
                     "required_dependencies": [
                         "933200",
                         "306612"
                     ],
-                    "size": 14316352,
-                    "date_published": "2026-12-24T18:18:43.427Z"
+                    "size": 13766645,
+                    "date_published": "2026-12-25T16:01:15.023Z"
                 }
             ]
         },
@@ -3153,7 +3154,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SkyOcean-1.19.1-26.3.jar",
+                    "file_name": "SkyOcean-1.19.3-26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -3161,19 +3162,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/dIczrQAR/versions/gq1EBtBT/SkyOcean-1.19.1-26.3.jar",
-                    "id": "gq1EBtBT",
+                    "url": "https://cdn.modrinth.com/data/dIczrQAR/versions/eWqsH9XU/SkyOcean-1.19.3-26.3.jar",
+                    "id": "eWqsH9XU",
                     "parent_id": "dIczrQAR",
                     "hashes": {
-                        "sha512": "2c85bc01d5f6759326086314856f7927f11205e4afd601f986517a035b0e409d36316b7b5caa581d9e07eb6bac25c7207a3df3540e404f1751a2a45a1a29dd39",
-                        "sha1": "270eb8581206bf3f1c7dca987afa1a6e4554253f"
+                        "sha512": "64f8228a27da119caba9286010a7281e097cf97ff3ea8db804aade4c6bbfbf93793be716ceea41a1216555f753b7ab0c7c41cdd856edcc45dbbe44b7a6be6aa9",
+                        "sha1": "37297cd53b4f7b136843b71844822c0c1a76aa36"
                     },
                     "required_dependencies": [
-                        "Ha28R6CL",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "Ha28R6CL"
                     ],
-                    "size": 14046927,
-                    "date_published": "2026-12-23T00:10:00.785704Z"
+                    "size": 14047279,
+                    "date_published": "2026-12-24T22:09:40.744156Z"
                 }
             ]
         },
