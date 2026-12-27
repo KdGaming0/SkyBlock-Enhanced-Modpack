@@ -217,6 +217,9 @@ pipeline {
                     mkdir -p "$RUN_DIR/.bobby"
                     # The CI agent has no physical audio device. Use OpenAL Soft's null backend.
                     export ALSOFT_DRIVERS=null
+                    # The CI agent has no physical GPU and relies on Mesa's software llvmpipe Vulkan device.
+                    # Polydium 1.5.3+ skips VK_PHYSICAL_DEVICE_TYPE_CPU unless this property is set.
+                    export JAVA_TOOL_OPTIONS="${JAVA_TOOL_OPTIONS:+${JAVA_TOOL_OPTIONS} }-Drenderpearl.vulkan.allowcpudevice=true"
 
                     # Bound the entire launch, including Xvfb setup, and clean up on every exit.
                     setsid timeout --foreground --kill-after=10s "$TEST_TIMEOUT" xvfb-run -a \\
