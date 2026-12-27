@@ -165,13 +165,13 @@
     "curseForgeHash": 4229460235,
     "modrinthHash": "373b6365bb9f447d2810c151ec2f698ee789366f"
   },
-  "Gnetum-4.7.0+26.3-fabric.jar": {
-    "jarName": "Gnetum-4.7.0+26.3-fabric.jar",
+  "Gnetum-4.8.0+26.3-fabric.jar": {
+    "jarName": "Gnetum-4.8.0+26.3-fabric.jar",
     "modId": "gnetum",
     "name": "Gnetum",
-    "version": "4.7.0+26.3-fabric",
-    "curseForgeHash": 3197000134,
-    "modrinthHash": "fa3f9ed035ccdc2753f54a110dfbc787e0742dfc"
+    "version": "4.8.0+26.3-fabric",
+    "curseForgeHash": 2005742317,
+    "modrinthHash": "46fd2e1f1fe85e18ef57c20ed27017a1363108a5"
   },
   "HypixelModAPI-1.0.3+build.1+mc26.1.jar": {
     "jarName": "HypixelModAPI-1.0.3+build.1+mc26.1.jar",
@@ -221,13 +221,13 @@
     "curseForgeHash": 359130073,
     "modrinthHash": "c76412bbfb645652ca53e5d44c9419b431f18cd0"
   },
-  "modernfix-fabric-5.29.1+mc26.3.jar": {
-    "jarName": "modernfix-fabric-5.29.1+mc26.3.jar",
+  "modernfix-fabric-5.29.1-build.2+mc26.3.jar": {
+    "jarName": "modernfix-fabric-5.29.1-build.2+mc26.3.jar",
     "modId": "modernfix",
     "name": "ModernFix",
-    "version": "5.29.1+mc26.3",
-    "curseForgeHash": 2827920039,
-    "modrinthHash": "02a135af9f92ae1ec4bb7bb387ed8ac7ea0505c0"
+    "version": "5.29.1-build.2+mc26.3",
+    "curseForgeHash": 3458134900,
+    "modrinthHash": "47993b3205b58d78c0c574d240d7c3e8706051a2"
   },
   "modernwarpmenu-0.2.5+26.3.jar": {
     "jarName": "modernwarpmenu-0.2.5+26.3.jar",
@@ -261,13 +261,13 @@
     "curseForgeHash": 2412289011,
     "modrinthHash": "b51227b9e5e3e5702a7280c164d3fcf3e9a6ab91"
   },
-  "obe+26.3-1.3.3.jar": {
-    "jarName": "obe+26.3-1.3.3.jar",
+  "obe+26.3-2.0.0-beta.5.jar": {
+    "jarName": "obe+26.3-2.0.0-beta.5.jar",
     "modId": "obe",
     "name": "Optimized block entities",
-    "version": "1.3.3",
-    "curseForgeHash": 3760016184,
-    "modrinthHash": "448b00fe0565e36a1b193c379878d19e3d812ade"
+    "version": "2.0.0-beta.5",
+    "curseForgeHash": 1168126274,
+    "modrinthHash": "4443440a6cf8b88ac8f96de0047c60ed1660b0c3"
   },
   "Odin-0.4.2.jar": {
     "jarName": "Odin-0.4.2.jar",
@@ -277,13 +277,13 @@
     "curseForgeHash": 4187173744,
     "modrinthHash": "ab580349309adbb7e85ef773dcaf2bdf562d4f48"
   },
-  "OneConfig-26.3-fabric-1.12.1.jar": {
-    "jarName": "OneConfig-26.3-fabric-1.12.1.jar",
+  "OneConfig-26.3-fabric-1.13.0.jar": {
+    "jarName": "OneConfig-26.3-fabric-1.13.0.jar",
     "modId": "oneconfig",
     "name": "OneConfig",
-    "version": "1.12.1",
-    "curseForgeHash": 3577440174,
-    "modrinthHash": "ae410612be289dbb27be50f149e45353758d6281"
+    "version": "1.13.0",
+    "curseForgeHash": 3946557286,
+    "modrinthHash": "76c96031ab5ead237260d7825c1fc3c7ffde97a1"
   },
   "packcore-6.0.3+26.3.jar": {
     "jarName": "packcore-6.0.3+26.3.jar",
@@ -317,21 +317,21 @@
     "curseForgeHash": 1566414799,
     "modrinthHash": "4c455faa6333dbaef72cedbb91fe4a2a03176741"
   },
-  "polycompose-26.3-fabric-3.2.2.jar": {
-    "jarName": "polycompose-26.3-fabric-3.2.2.jar",
+  "polycompose-26.3-fabric-3.3.0.jar": {
+    "jarName": "polycompose-26.3-fabric-3.3.0.jar",
     "modId": "polycompose",
     "name": "PolyCompose",
-    "version": "3.2.2",
-    "curseForgeHash": 2590176287,
-    "modrinthHash": "308ee5b0028b0255f70df7c8fda3af97391c948b"
+    "version": "3.3.0",
+    "curseForgeHash": 4225730922,
+    "modrinthHash": "1aaed15b229ba675f1dbb37dfbb25a3bdcd3b210"
   },
-  "polydium-1.5.0+26.3.jar": {
-    "jarName": "polydium-1.5.0+26.3.jar",
+  "polydium-1.5.3+26.3.jar": {
+    "jarName": "polydium-1.5.3+26.3.jar",
     "modId": "polydium",
     "name": "Polydium",
-    "version": "1.5.0",
-    "curseForgeHash": 480032655,
-    "modrinthHash": "96f7fc4641c872660adc46c9d5225f0da9f27f85"
+    "version": "1.5.3",
+    "curseForgeHash": 26662320,
+    "modrinthHash": "e6d0849890068af5f92ab9ff2248fdb62e024429"
   },
   "polyreflex-0.2.4+26.3.jar": {
     "jarName": "polyreflex-0.2.4+26.3.jar",
@@ -397,13 +397,13 @@
     "curseForgeHash": 3028163670,
     "modrinthHash": "f7df02bc4bb4056e40a8d5a7e1b18e07d0dea54a"
   },
-  "SkyBlockPv-1.10.1-26.3.jar": {
-    "jarName": "SkyBlockPv-1.10.1-26.3.jar",
+  "SkyBlockPv-1.10.2-26.3.jar": {
+    "jarName": "SkyBlockPv-1.10.2-26.3.jar",
     "modId": "skyblockpv",
     "name": "SkyBlock Profile Viewer",
-    "version": "1.10.1",
-    "curseForgeHash": 500840815,
-    "modrinthHash": "5de2b45733cca68a6c8f7de70a8597c3e53367ce"
+    "version": "1.10.2",
+    "curseForgeHash": 763895542,
+    "modrinthHash": "59a61df061e4e85aef9546ff40f43d414ee9a088"
   },
   "SkyHanni-9.10.0-mc26.3.jar": {
     "jarName": "SkyHanni-9.10.0-mc26.3.jar",
@@ -469,13 +469,13 @@
     "curseForgeHash": 2785547999,
     "modrinthHash": "8e59a426979d600ca0622ba840a2ebee6dd55382"
   },
-  "uilib-fabric-22.1.1.jar": {
-    "jarName": "uilib-fabric-22.1.1.jar",
+  "uilib-fabric-22.1.2.jar": {
+    "jarName": "uilib-fabric-22.1.2.jar",
     "modId": "uilib",
     "name": "UI Lib",
-    "version": "22.1.1",
-    "curseForgeHash": 1734703669,
-    "modrinthHash": "f0112e51c6390dc9de20f347be5c26586c022dbf"
+    "version": "22.1.2",
+    "curseForgeHash": 3515160811,
+    "modrinthHash": "09d1872c5704464d2f442bcbcc37b08ac9ab8480"
   },
   "WindowsPriorityBoost-1.0.0.jar": {
     "jarName": "WindowsPriorityBoost-1.0.0.jar",
