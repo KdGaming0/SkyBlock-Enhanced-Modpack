@@ -21,13 +21,13 @@
     "curseForgeHash": 1630363023,
     "modrinthHash": "0c2c938d2e4c9b93ebda14ccf2cb43a966d06193"
   },
-  "btrbz-0.18.1-alpha+26.3.jar": {
-    "jarName": "btrbz-0.18.1-alpha+26.3.jar",
+  "btrbz-0.18.2-alpha+26.3.jar": {
+    "jarName": "btrbz-0.18.2-alpha+26.3.jar",
     "modId": "btrbz",
     "name": "BtrBz",
-    "version": "0.18.1-alpha+26.3",
-    "curseForgeHash": 2695126811,
-    "modrinthHash": "5ced768d8e7c8cf1703c86deccf348a323eb5c2a"
+    "version": "0.18.2-alpha+26.3",
+    "curseForgeHash": 3274318218,
+    "modrinthHash": "ca88b6cbebe20a3397bf91ff8f9164d4d954f9f8"
   },
   "Catharsis-1.0.0-beta.23-26.3.jar": {
     "jarName": "Catharsis-1.0.0-beta.23-26.3.jar",
@@ -261,13 +261,13 @@
     "curseForgeHash": 2412289011,
     "modrinthHash": "b51227b9e5e3e5702a7280c164d3fcf3e9a6ab91"
   },
-  "obe+26.3-2.0.0-beta.5.jar": {
-    "jarName": "obe+26.3-2.0.0-beta.5.jar",
+  "obe+26.3-2.0.0-beta.7.jar": {
+    "jarName": "obe+26.3-2.0.0-beta.7.jar",
     "modId": "obe",
     "name": "Optimized block entities",
-    "version": "2.0.0-beta.5",
-    "curseForgeHash": 1168126274,
-    "modrinthHash": "4443440a6cf8b88ac8f96de0047c60ed1660b0c3"
+    "version": "2.0.0-beta.7",
+    "curseForgeHash": 1032404370,
+    "modrinthHash": "381d9f7378d1f3ae0ff7ea6e647a5caedc5334e1"
   },
   "Odin-0.4.2.jar": {
     "jarName": "Odin-0.4.2.jar",
@@ -285,13 +285,13 @@
     "curseForgeHash": 3946557286,
     "modrinthHash": "76c96031ab5ead237260d7825c1fc3c7ffde97a1"
   },
-  "packcore-6.0.3+26.3.jar": {
-    "jarName": "packcore-6.0.3+26.3.jar",
+  "packcore-6.0.4+26.3.jar": {
+    "jarName": "packcore-6.0.4+26.3.jar",
     "modId": "packcore",
     "name": "Pack Core",
-    "version": "6.0.3",
-    "curseForgeHash": 3633178031,
-    "modrinthHash": "8ff414a9378d0efbf997f2fde4a2f20924d6e4ed"
+    "version": "6.0.4",
+    "curseForgeHash": 1113726105,
+    "modrinthHash": "9cffdb2c67bd842a9b7864d69c796bb57ab6ec61"
   },
   "PacketFixer-fabric-3.3.6.jar": {
     "jarName": "PacketFixer-fabric-3.3.6.jar",
@@ -405,13 +405,13 @@
     "curseForgeHash": 763895542,
     "modrinthHash": "59a61df061e4e85aef9546ff40f43d414ee9a088"
   },
-  "SkyHanni-9.10.0-mc26.3.jar": {
-    "jarName": "SkyHanni-9.10.0-mc26.3.jar",
+  "SkyHanni-9.11.0-mc26.3.jar": {
+    "jarName": "SkyHanni-9.11.0-mc26.3.jar",
     "modId": "skyhanni",
     "name": "SkyHanni",
-    "version": "9.10.0",
-    "curseForgeHash": 456549776,
-    "modrinthHash": "3255c333ca3fbe59dfcd10bc922f5d90aa65082e"
+    "version": "9.11.0",
+    "curseForgeHash": 2197176282,
+    "modrinthHash": "4fee966d3f08f54905bed9f7823c0c0c4e0d0c69"
   },
   "SkyOcean-1.19.3-26.3.jar": {
     "jarName": "SkyOcean-1.19.3-26.3.jar",
@@ -421,13 +421,13 @@
     "curseForgeHash": 2771653681,
     "modrinthHash": "37297cd53b4f7b136843b71844822c0c1a76aa36"
   },
-  "skyrecipes-0.7.0+26.3.jar": {
-    "jarName": "skyrecipes-0.7.0+26.3.jar",
+  "skyrecipes-0.7.1+26.3.jar": {
+    "jarName": "skyrecipes-0.7.1+26.3.jar",
     "modId": "skyrecipes",
     "name": "SkyRecipes",
-    "version": "0.7.0",
-    "curseForgeHash": 4244589181,
-    "modrinthHash": "d2bdc4b9837d327a6a882c7367aca115f25709c5"
+    "version": "0.7.1",
+    "curseForgeHash": 1201824380,
+    "modrinthHash": "bf383354a6288a6d43a313c82048331dd4f32607"
   },
   "sodium-extra-fabric-0.9.7+mc26.3.jar": {
     "jarName": "sodium-extra-fabric-0.9.7+mc26.3.jar",
