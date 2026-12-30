@@ -57,6 +57,9 @@ MODLIST_JSON="$PACK_DIR/.pakku/client-overrides/config/crash_assistant/modlist.j
 LOCK_FILE="$PACK_DIR/pakku-lock.json"
 ROOT_CHANGELOG="$REPO_ROOT/CHANGELOG.md"
 PACKCORE_MD_DIR="$PACK_DIR/.pakku/overrides/packcore/markdown"
+DEFAULT_CONFIGS_DIR="$REPO_ROOT/Default Configs"
+CONFIG_CHANGELOG="$DEFAULT_CONFIGS_DIR/CONFIG_CHANGELOG.md"
+CONFIG_ZIP_DIR="$PACK_DIR/.pakku/overrides/packcore/configs"
 
 # ─── Globals (populated in steps) ───────────────────────────────────────────
 NEW_VERSION=""
@@ -67,6 +70,7 @@ TMP_DIFF_DIR=""
 TMP_CL_FILE=""
 PREV_TAG="none"              # previous release tag (resolved in step_pakku)
 CHANGELOG_BODY=""
+CONFIG_NOTES=""             # config changelog since the last release (step_pakku)
 ROLLBACK_NEEDED=false
 OLD_PAKKU_JSON_CONTENT=""
 OLD_MODPACK_JSON_CONTENT=""
@@ -166,6 +170,202 @@ PY
     fi
 
     print_ok "Updated ${BASE_MODS_JSON#"$REPO_ROOT"/} (${summary})"
+}
+
+# ─── Default configs ─────────────────────────────────────────────────────────
+# The presets are the folders with a pack.json in "Default Configs/". Their notes
+# are in CONFIG_CHANGELOG.md there, with a "## Default Config vX.Y.Z" heading per
+# version.
+
+# Checks the presets against the last release and collects the notes that are new
+# since then in CONFIG_NOTES. Notes are only new if the version was raised, so
+# every change is in exactly one changelog.
+#   $1 = tag of the last release, or "none"
+check_default_configs() {
+    local baseline="$1"
+    CONFIG_NOTES=""
+
+    local pack_file version cur_cfg="" first_pack=""
+    for pack_file in "$DEFAULT_CONFIGS_DIR"/*/pack.json; do
+        [[ -f "$pack_file" ]] || continue
+        version=$(jq -r '.version // empty' "$pack_file") || return 1
+        if [[ -z "$version" ]]; then
+            print_err "No version in ${pack_file#"$REPO_ROOT"/}"
+            return 1
+        fi
+        if [[ -z "$cur_cfg" ]]; then
+            cur_cfg="$version"
+            first_pack="${pack_file#"$REPO_ROOT"/}"
+        elif [[ "$version" != "$cur_cfg" ]]; then
+            print_err "The default configs have different versions: ${cur_cfg} in ${first_pack},"
+            print_err "but ${version} in ${pack_file#"$REPO_ROOT"/}. Give all of them the same one."
+            return 1
+        fi
+    done
+    if [[ -z "$cur_cfg" ]]; then
+        print_err "No default configs found in ${DEFAULT_CONFIGS_DIR}"
+        return 1
+    fi
+
+    local prev_cfg=""
+    if [[ "$baseline" != "none" ]]; then
+        prev_cfg=$(git -C "$REPO_ROOT" show "${baseline}:${first_pack}" 2>/dev/null \
+            | jq -r '.version // empty' 2>/dev/null || true)
+    fi
+    if [[ -z "$prev_cfg" ]]; then
+        print_warn "No default config version in the last release (${baseline}) — leaving out config notes."
+        return 0
+    fi
+
+    if [[ "$cur_cfg" == "$prev_cfg" ]]; then
+        print_ok "Default configs: still v${cur_cfg}, no config notes."
+        local -a dirs=()
+        for pack_file in "$DEFAULT_CONFIGS_DIR"/*/pack.json; do
+            dirs+=("$(dirname "$pack_file")")
+        done
+        if ! git -C "$REPO_ROOT" diff --quiet "$baseline" -- "${dirs[@]}" \
+            || [[ -n "$(git -C "$REPO_ROOT" ls-files --others --exclude-standard -- "${dirs[@]}")" ]]; then
+            print_warn "The default configs changed since ${baseline}, but still have the same version."
+            print_warn "Raise it in every pack.json and describe the change in CONFIG_CHANGELOG.md to have it in the changelog."
+        fi
+        return 0
+    fi
+
+    CONFIG_NOTES=$(python3 - "$CONFIG_CHANGELOG" "$prev_cfg" "$cur_cfg" <<'PY'
+import re, sys
+
+path, previous, current = sys.argv[1:]
+
+
+def key(version):
+    parts = [int(part) for part in re.findall(r"\d+", version)]
+    while parts and parts[-1] == 0:
+        parts.pop()  # 6.0 and 6.0.0 are the same.
+    return parts
+
+
+if key(current) <= key(previous):
+    sys.exit(f"The default configs are v{current}, but the last release already had v{previous}.")
+
+heading = re.compile(r"#+ Default Config v(\d[\d.]*)\s*$")
+sections = []
+try:
+    with open(path, encoding="utf-8") as file:
+        for line in file.read().splitlines():
+            match = heading.match(line)
+            if match:
+                sections.append((match.group(1), []))
+            elif sections:
+                sections[-1][1].append(line)
+except FileNotFoundError:
+    pass
+
+notes = {}
+for version, lines in sections:
+    text = "\n".join(lines).strip()
+    if text and key(previous) < key(version) <= key(current):
+        notes.setdefault(tuple(key(version)), f"## Default Config v{version}\n\n{text}")
+if tuple(key(current)) not in notes:
+    sys.exit(f'The default configs are now v{current}, but CONFIG_CHANGELOG.md has no notes below "## Default Config v{current}".')
+print("\n\n".join(notes[version] for version in sorted(notes, reverse=True)))
+PY
+    ) || { print_err "Could not collect the config notes, see above."; return 1; }
+    print_ok "Default configs: v${prev_cfg} → v${cur_cfg}, their notes go in the changelog."
+}
+
+# Puts CONFIG_NOTES in CHANGELOG_BODY, above the first "---". Versions it already
+# has stay as they are, since a retry or hotfix starts with the earlier changelog.
+add_config_notes() {
+    [[ -z "$CONFIG_NOTES" ]] && return 0
+    CHANGELOG_BODY=$(python3 - "$CHANGELOG_BODY" "$CONFIG_NOTES" <<'PY'
+import re, sys
+
+body, notes = sys.argv[1:]
+present = {line.strip() for line in body.splitlines()}
+new = [section.strip() for section in re.split(r"(?m)^(?=## Default Config v)", notes)
+       if section.strip() and section.splitlines()[0].strip() not in present]
+if new:
+    lines = body.rstrip().splitlines()
+    end = lines.index("---") if "---" in lines else len(lines)
+    above = "\n".join(lines[:end]).rstrip()
+    below = "\n".join(lines[end:])
+    body = "\n\n".join(part for part in (above, *new, below) if part)
+print(body)
+PY
+    ) || return 1
+}
+
+# Zips the presets for PackCore. A zip with the same content is left alone, so it
+# only shows up in a commit if something changed.
+build_config_zips() {
+    print_step "Zipping default configs..."
+    local summary
+    if ! summary=$(python3 - "$DEFAULT_CONFIGS_DIR" "$CONFIG_ZIP_DIR" <<'PY'
+import os, sys, zipfile
+
+source, target = sys.argv[1:]
+
+
+def files_in(folder):
+    files = {}
+    for root, dirs, names in os.walk(folder):
+        dirs.sort()
+        for name in sorted(names):
+            path = os.path.join(root, name)
+            files[os.path.relpath(path, folder).replace(os.sep, "/")] = path
+        if not dirs and not names:
+            files[os.path.relpath(root, folder).replace(os.sep, "/") + "/"] = root
+    return files
+
+
+def same_content(path, files):
+    try:
+        with zipfile.ZipFile(path) as old:
+            names = old.namelist()
+            # Folders only matter if they are empty.
+            kept = {n for n in names if not n.endswith("/")
+                    or not any(o != n and o.startswith(n) for o in names)}
+            if kept != set(files):
+                return False
+            for name, file in files.items():
+                if not name.endswith("/"):
+                    with open(file, "rb") as new:
+                        if old.read(name) != new.read():
+                            return False
+            return True
+    except (FileNotFoundError, zipfile.BadZipFile):
+        return False
+
+
+os.makedirs(target, exist_ok=True)
+presets = sorted(e.name for e in os.scandir(source)
+                 if e.is_dir() and os.path.isfile(os.path.join(e.path, "pack.json")))
+if not presets:
+    sys.exit(f"No default configs in {source}")
+changed = 0
+for preset in presets:
+    files = files_in(os.path.join(source, preset))
+    path = os.path.join(target, preset + ".zip")
+    if same_content(path, files):
+        continue
+    part = path + ".tmp"
+    try:
+        with zipfile.ZipFile(part, "w", zipfile.ZIP_DEFLATED) as new:
+            for name, file in files.items():
+                new.write(file, name)
+        os.replace(part, path)
+    finally:
+        if os.path.exists(part):
+            os.remove(part)
+    changed += 1
+extra = sorted(n for n in os.listdir(target) if n.endswith(".zip") and n[:-4] not in presets)
+print(f"{changed} of {len(presets)} changed" + (f"; without a folder: {', '.join(extra)}" if extra else ""))
+PY
+    ); then
+        print_err "Failed to zip the default configs."
+        return 1
+    fi
+    print_ok "Default configs zipped (${summary})"
 }
 
 # ─── Crash Assistant modlist.json ────────────────────────────────────────────
@@ -864,6 +1064,9 @@ step_pakku() {
         print_warn "(changelog will only show what this run's pakku update changes)."
     fi
 
+    # Before the update, so a missing config note stops the release right away.
+    check_default_configs "$baseline_tag" || exit 1
+
     cd "$PACK_DIR"
 
     print_step "pakku update --all"
@@ -882,6 +1085,7 @@ step_pakku() {
 
     update_base_mods || { cd "$REPO_ROOT"; exit 1; }
     update_crash_assistant_modlist || { cd "$REPO_ROOT"; exit 1; }
+    build_config_zips || { cd "$REPO_ROOT"; exit 1; }
 
     print_step "pakku export"
     if ! $PAKKU_CMD export; then
@@ -1403,6 +1607,8 @@ step_changelog() {
 
     fi # end: [[ -z "$CHANGELOG_BODY" ]] (retry-with-existing-changelog skips the block above)
 
+    add_config_notes || { print_err "Could not add the config notes."; exit 1; }
+
     # ── Preview ─────────────────────────────────────────────────────────────
     echo ""
     print_sep
@@ -1524,26 +1730,6 @@ step_changelog() {
     # here (rather than in CI) means there's a single source of truth and
     # the author can preview the exact body that will ship.
     local release_body="$CHANGELOG_BODY"
-
-    # Append config changelog if the config version changed since last tag.
-    local cfg_json="$PACK_DIR/.pakku/overrides/packcore/configs/pack.json"
-    local cfg_changelog="$PACK_DIR/.pakku/overrides/packcore/configs/CONFIG_CHANGELOG.md"
-    local cur_cfg="none" prev_cfg="none"
-    [[ -f "$cfg_json" ]] && cur_cfg=$(jq -r '.version // "none"' "$cfg_json" 2>/dev/null || echo "none")
-
-    # PREV_TAG was resolved once in step_pakku — reuse it instead of a second
-    # `git describe` that could disagree.
-    if [[ "$PREV_TAG" != "none" ]]; then
-        prev_cfg=$(git show "${PREV_TAG}:${cfg_json#"$REPO_ROOT"/}" 2>/dev/null \
-            | jq -r '.version // "none"' 2>/dev/null || echo "none")
-    fi
-
-    if [[ -f "$cfg_changelog" && "$cur_cfg" != "$prev_cfg" && "$prev_cfg" != "none" ]]; then
-        local cfg_body
-        cfg_body=$(cat "$cfg_changelog")
-        release_body+=$'\n\n## ⚙ Config Changes\n\n'"$cfg_body"
-        print_ok "Appended CONFIG_CHANGELOG.md (config: ${prev_cfg} → ${cur_cfg})"
-    fi
 
     # Write release-body.md to packcore/markdown so CI can pick it up as a
     # single artifact without having to reassemble anything.

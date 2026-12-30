@@ -1,3 +1,27 @@
+## Default Config v6.0.3
+
+### BZ/AH Prices
+- BZ/AH in tooltips now come from **SkyBlock Enhancements** instead of Skyblocker. Use `/sbe prices` to edit what lines are active and how they look.
+
+### Skyblocker
+- Turned off the **NPC**, **George**, **Motes**, **Bazaar**, **Lowest BIN**, and **Average BIN** prices in tooltips, so they do not show twice. **Crafting Price** and **Est. Item Value** stay on.
+
+### SkyHanni
+- Turned off **Show Motes Price** in the Rift, for the same reason.
+
+## Default Config v6.0.2
+
+### Chatting
+- Added a default **COOP** chat tab (`config/chatting/chattabs.json`) that captures SkyBlock Co-op chat messages, channel notifications, member invites/joins/leaves/kicks, and automatically prefixes outgoing messages with `/cc `.
+
+## Default Config v6.0.1
+
+### ImmediatelyFast
+- Disabled **Font Atlas Resizing** (`font_atlas_resizing: false`) to prevent a redundant font reload on startup caused by the Hypixel server resource pack.
+
+### Mod Menu
+- Disabled **Update Checker** (`update_checker: false`) to reduce background network activity during startup (mod updates are managed through the modpack).
+
 # Default Config v5.3
 
 - Added pom configs

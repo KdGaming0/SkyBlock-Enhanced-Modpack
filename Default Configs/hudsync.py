@@ -3,7 +3,7 @@
 hudsync.py - Keep SkyBlock Enhanced "Default Configs" in sync across resolutions,
 while preserving the per-resolution HUD/GUI element positions you've set.
 
-Layout this script expects (same as copy_zips.sh's $SOURCE folder):
+Layout this script expects:
 
     <base>/
         1080p_default_configs/
@@ -80,7 +80,7 @@ Empty directories left behind after pruning are cleaned up automatically
 
 pack.json is SKIPPED entirely - it holds each resolution's identity
 (targetWidth/targetHeight/name/description/guiScale), and its `version`
-field is already kept in sync by copy_zips.sh's version-bump step.
+is raised by hand in all of them, see README.md.
 
 Always run with --dry-run first to see what would change.
 

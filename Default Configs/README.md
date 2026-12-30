@@ -17,8 +17,7 @@ Two files, dropped together anywhere:
 - `hudsync.py`
 - `jsonc_parser.py` (small helper module, must be in the same folder)
 
-Run it from (or point `--base` at) your `Default Configs` folder — the same
-folder `copy_zips.sh` calls `$SOURCE`, containing:
+Run it from (or point `--base` at) your `Default Configs` folder, containing:
 
 ```
 1080p_default_configs/
@@ -77,7 +76,7 @@ also created in each target, so the directory structure stays in sync.
 
 `pack.json` is **never touched** — it holds each resolution's identity
 (`targetWidth`, `targetHeight`, `name`, `description`, `guiScale`), and its
-`version` is already kept in sync by `copy_zips.sh`'s version-bump step.
+`version` is raised by hand, see [Releasing config changes](#releasing-config-changes).
 
 ## Mirroring / deleting stale files (`--prune`)
 
@@ -183,4 +182,16 @@ The summary line counts: `new` (copied), `synced`/`patched` (updated),
    preserved, or (with `--prune`) deleted.
 3. Re-run without `--dry-run`. Add `--prune` if you want stale configs
    removed from the other resolutions too.
-4. Run `copy_zips.sh` as usual to zip/deploy/version-bump everything.
+4. Follow the steps below, so that the change is in the next release.
+
+## Releasing config changes
+
+1. Raise `version` in the `pack.json` of **all six** folders.
+2. Describe the change at the top of `CONFIG_CHANGELOG.md`, below a
+   `## Default Config vX.Y.Z` heading with that version.
+3. Run `release.sh` as usual. It zips the folders for PackCore, and puts the
+   notes in the changelog if the version is newer than in the last release.
+   Without a new version it adds nothing, so notes are never repeated.
+
+`release.sh` stops if the versions differ or the new one has no notes, and warns
+if the configs changed but the version did not.

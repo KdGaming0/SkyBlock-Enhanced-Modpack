@@ -2266,7 +2266,7 @@
       }
     },
     "motes": {
-      "showPrice": true,
+      "showPrice": false,
       "burgerStacks": 0,
       "motesPerSession": true,
       "inventoryValue": {
