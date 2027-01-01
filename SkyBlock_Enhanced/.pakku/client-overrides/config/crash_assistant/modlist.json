@@ -285,13 +285,13 @@
     "curseForgeHash": 3946557286,
     "modrinthHash": "76c96031ab5ead237260d7825c1fc3c7ffde97a1"
   },
-  "packcore-6.0.5+26.3.jar": {
-    "jarName": "packcore-6.0.5+26.3.jar",
+  "packcore-6.0.6+26.3.jar": {
+    "jarName": "packcore-6.0.6+26.3.jar",
     "modId": "packcore",
     "name": "Pack Core",
-    "version": "6.0.5",
-    "curseForgeHash": 25580240,
-    "modrinthHash": "05e314bdc8bf561beac8340cdf392aa12b4bf561"
+    "version": "6.0.6",
+    "curseForgeHash": 1458304090,
+    "modrinthHash": "1e48d09d42ead3c14d0e91a9d727a90b4a567c9d"
   },
   "PacketFixer-fabric-3.3.6.jar": {
     "jarName": "PacketFixer-fabric-3.3.6.jar",
@@ -365,13 +365,13 @@
     "curseForgeHash": 2483387937,
     "modrinthHash": "2308eb6d7a3c16a51a0dc3f344b9d0822fbd82f3"
   },
-  "scaleme-4.0.4+26.3.jar": {
-    "jarName": "scaleme-4.0.4+26.3.jar",
+  "scaleme-4.0.5+26.3.jar": {
+    "jarName": "scaleme-4.0.5+26.3.jar",
     "modId": "scaleme",
     "name": "Scale Me",
-    "version": "4.0.4",
-    "curseForgeHash": 213615741,
-    "modrinthHash": "cdce2830a224e6335eb410d06a6d51687219700b"
+    "version": "4.0.5",
+    "curseForgeHash": 1864638779,
+    "modrinthHash": "1cd45832185f6001b6a7fec1c3a28f4d767a6048"
   },
   "skinlayers3d-fabric-1.12.0-mc26.3.jar": {
     "jarName": "skinlayers3d-fabric-1.12.0-mc26.3.jar",
@@ -381,21 +381,21 @@
     "curseForgeHash": 2328666788,
     "modrinthHash": "06f985924f9aff15ce3c65b4fa70f262ad08eacf"
   },
-  "skyblock_enhancements-2.1.1+26.3.jar": {
-    "jarName": "skyblock_enhancements-2.1.1+26.3.jar",
+  "skyblock_enhancements-2.1.2+26.3.jar": {
+    "jarName": "skyblock_enhancements-2.1.2+26.3.jar",
     "modId": "skyblock_enhancements",
     "name": "SkyBlock Enhancements",
-    "version": "2.1.1",
-    "curseForgeHash": 2238182167,
-    "modrinthHash": "0c623644cc00ed4aa611aefbcc13833a77a7ce83"
+    "version": "2.1.2",
+    "curseForgeHash": 3955044095,
+    "modrinthHash": "256247a72a4348582018cbb031794eb43291a857"
   },
-  "skyblocker-6.12.0-beta.3+26.3.jar": {
-    "jarName": "skyblocker-6.12.0-beta.3+26.3.jar",
+  "skyblocker-6.12.0+26.3.jar": {
+    "jarName": "skyblocker-6.12.0+26.3.jar",
     "modId": "skyblocker",
     "name": "Skyblocker",
-    "version": "6.12.0-beta.3+26.3",
-    "curseForgeHash": 3028163670,
-    "modrinthHash": "f7df02bc4bb4056e40a8d5a7e1b18e07d0dea54a"
+    "version": "6.12.0+26.3",
+    "curseForgeHash": 155368832,
+    "modrinthHash": "dfa6d0bd3d7af677a31d43e9909048c2032e1cf8"
   },
   "SkyBlockPv-1.10.2-26.3.jar": {
     "jarName": "SkyBlockPv-1.10.2-26.3.jar",
@@ -405,13 +405,13 @@
     "curseForgeHash": 763895542,
     "modrinthHash": "59a61df061e4e85aef9546ff40f43d414ee9a088"
   },
-  "SkyHanni-9.12.0-mc26.3.jar": {
-    "jarName": "SkyHanni-9.12.0-mc26.3.jar",
+  "SkyHanni-10.0.0-mc26.3.jar": {
+    "jarName": "SkyHanni-10.0.0-mc26.3.jar",
     "modId": "skyhanni",
     "name": "SkyHanni",
-    "version": "9.12.0",
-    "curseForgeHash": 4284385829,
-    "modrinthHash": "a4e7fffdb3a3f929115516d6fd17ffcc09b789e7"
+    "version": "10.0.0",
+    "curseForgeHash": 3990008531,
+    "modrinthHash": "8004480d5bd418fe3dcf93cf14cbe41c5fbfb184"
   },
   "SkyOcean-1.19.3-26.3.jar": {
     "jarName": "SkyOcean-1.19.3-26.3.jar",

@@ -31,7 +31,7 @@
       "enableLowestBIN": false,
       "enableBazaarPrice": false,
       "enableCraftingCost": "BUY_ORDER",
-      "enableObtainedDate": true,
+      "enableObtainedDate": false,
       "enableMuseumInfo": true,
       "enableExoticTooltip": true,
       "enableAccessoriesHelper": true,

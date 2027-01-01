@@ -2365,7 +2365,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "packcore-6.0.5+26.3.jar",
+                    "file_name": "packcore-6.0.6+26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -2373,23 +2373,23 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/V3FnL7QV/versions/ugl9WfD7/packcore-6.0.5+26.3.jar",
-                    "id": "ugl9WfD7",
+                    "url": "https://cdn.modrinth.com/data/V3FnL7QV/versions/NULs6wr8/packcore-6.0.6+26.3.jar",
+                    "id": "NULs6wr8",
                     "parent_id": "V3FnL7QV",
                     "hashes": {
-                        "sha512": "691b3332e5ccbacd8755ed63bd440f10749d250f9442c4b46b2dabca8290d4feaefa2ca9b20bad3cc7e7be9af52453749ecd045c232fd15c39c815a782900aaa",
-                        "sha1": "05e314bdc8bf561beac8340cdf392aa12b4bf561"
+                        "sha512": "650f78d17372930db1c6b8a8cea810b06ef0d8149826e1f48674c73eecdd713c1066ab0569def9572046926eccd3bd1d79b69a41bc8c67d7002d01d25b5c41b1",
+                        "sha1": "1e48d09d42ead3c14d0e91a9d727a90b4a567c9d"
                     },
                     "required_dependencies": [
                         "AOEDs9Al",
                         "P7dR8mSH"
                     ],
-                    "size": 13769537,
-                    "date_published": "2026-12-29T07:51:01.440581Z"
+                    "size": 13773483,
+                    "date_published": "2027-01-01T19:41:28.385072Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "packcore-6.0.5-26.3.jar",
+                    "file_name": "packcore-6.0.6-26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -2397,19 +2397,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10700/485/packcore-6.0.5-26.3.jar",
-                    "id": "10700485",
+                    "url": "https://edge.forgecdn.net/files/10807/814/packcore-6.0.6-26.3.jar",
+                    "id": "10807814",
                     "parent_id": "1375477",
                     "hashes": {
-                        "sha1": "05e314bdc8bf561beac8340cdf392aa12b4bf561",
-                        "md5": "fa94a824e9518c91e150344771019b71"
+                        "sha1": "1e48d09d42ead3c14d0e91a9d727a90b4a567c9d",
+                        "md5": "04e3f61b4618a67411f67b4b1010c504"
                     },
                     "required_dependencies": [
                         "306612",
                         "933200"
                     ],
-                    "size": 13769537,
-                    "date_published": "2026-12-29T07:50:58.970Z"
+                    "size": 13773483,
+                    "date_published": "2027-01-01T19:41:25.350Z"
                 }
             ]
         },
@@ -2664,7 +2664,7 @@
             },
             "name": {
                 "curseforge": "Polydium",
-                "modrinth": "Polydium (VulkanMod+)"
+                "modrinth": "Polydium (Vulkan+ Backend)"
             },
             "id": {
                 "curseforge": "1740837",
@@ -2875,7 +2875,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "scaleme-4.0.4+26.3.jar",
+                    "file_name": "scaleme-4.0.5+26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -2883,19 +2883,19 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/pEGu9f0K/versions/lysE9rTf/scaleme-4.0.4+26.3.jar",
-                    "id": "lysE9rTf",
+                    "url": "https://cdn.modrinth.com/data/pEGu9f0K/versions/iGZp1pGV/scaleme-4.0.5+26.3.jar",
+                    "id": "iGZp1pGV",
                     "parent_id": "pEGu9f0K",
                     "hashes": {
-                        "sha512": "78e7c855c0d7b638090f5e9371edbdee8b2959d1d642ffa25d9c8f272a3c8a4725aaa959a5cddfc8c04b8daf184bae27bcd238e6660eae7533f748ee3aa0f59a",
-                        "sha1": "cdce2830a224e6335eb410d06a6d51687219700b"
+                        "sha512": "a665feaa40b0acc0ab88fb5e22b43ccc325bf641dbacff9586eaa7a8c95d154f5508e61339183d8b2ce94365d498c92ec680288d47e471e13eabc20eb052d959",
+                        "sha1": "1cd45832185f6001b6a7fec1c3a28f4d767a6048"
                     },
                     "required_dependencies": [
                         "AOEDs9Al",
                         "P7dR8mSH"
                     ],
-                    "size": 684324,
-                    "date_published": "2026-12-28T12:10:43.456842Z"
+                    "size": 692342,
+                    "date_published": "2027-01-01T19:45:35.760213Z"
                 },
                 {
                     "type": "curseforge",
@@ -3011,7 +3011,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "skyblock_enhancements-2.1.1+26.3.jar",
+                    "file_name": "skyblock_enhancements-2.1.2+26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -3019,22 +3019,22 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/LpXuY1YR/versions/jxK08GH1/skyblock_enhancements-2.1.1+26.3.jar",
-                    "id": "jxK08GH1",
+                    "url": "https://cdn.modrinth.com/data/LpXuY1YR/versions/cekXvkUz/skyblock_enhancements-2.1.2+26.3.jar",
+                    "id": "cekXvkUz",
                     "parent_id": "LpXuY1YR",
                     "hashes": {
-                        "sha512": "c291ce50d84ea9df94d829be74ec62c17c61f9cc770863171e50de45134bf33d46e106e01dfc07ff77373b7720b330636edf53bd4a7593e1a8014ac70944bee1",
-                        "sha1": "0c623644cc00ed4aa611aefbcc13833a77a7ce83"
+                        "sha512": "07594bd999a80a610254d9d99a249dee5a96e96648c41259ce1278111935f3535aefcf2813475d71c568d5d7826b7a45fb034f95bd4a90eb4e603869ffd2030a",
+                        "sha1": "256247a72a4348582018cbb031794eb43291a857"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 1164973,
-                    "date_published": "2026-12-30T20:15:27.743290Z"
+                    "size": 1255151,
+                    "date_published": "2027-01-01T19:38:39.294138Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "skyblock_enhancements-2.1.1-26.3.jar",
+                    "file_name": "skyblock_enhancements-2.1.2-26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -3042,18 +3042,18 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10748/517/skyblock_enhancements-2.1.1-26.3.jar",
-                    "id": "10748517",
+                    "url": "https://edge.forgecdn.net/files/10807/528/skyblock_enhancements-2.1.2-26.3.jar",
+                    "id": "10807528",
                     "parent_id": "1454701",
                     "hashes": {
-                        "sha1": "0c623644cc00ed4aa611aefbcc13833a77a7ce83",
-                        "md5": "47156624641dd4c50ecc5f06ec8780ae"
+                        "sha1": "256247a72a4348582018cbb031794eb43291a857",
+                        "md5": "cd5dbc0886292985b86b80743aafd2fd"
                     },
                     "required_dependencies": [
                         "306612"
                     ],
-                    "size": 1164973,
-                    "date_published": "2026-12-30T20:15:28.433Z"
+                    "size": 1255151,
+                    "date_published": "2027-01-01T19:38:03.563Z"
                 }
             ]
         },
@@ -3113,28 +3113,28 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "SkyHanni-9.12.0-mc26.3.jar",
+                    "file_name": "SkyHanni-10.0.0-mc26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
                     "loaders": [
                         "fabric"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/P60NJeEV/SkyHanni-9.12.0-mc26.3.jar",
-                    "id": "P60NJeEV",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/3QqWGsCS/SkyHanni-10.0.0-mc26.3.jar",
+                    "id": "3QqWGsCS",
                     "parent_id": "byNkmv5G",
                     "hashes": {
-                        "sha512": "d2b3d71330cca213d15b8ac2b83bcc66843d707a6d3209aa9abc918159a0e84f9d88f106c73bef87b720be3ccda1b84497dfcc4624c4b87d3626ec0d50dfc614",
-                        "sha1": "a4e7fffdb3a3f929115516d6fd17ffcc09b789e7"
+                        "sha512": "693f202946dbce65b00ea1f283c0d3e98f7ba544ce9c9abc3437aa4d1bf1d2b9769b37b343c004f3cb598f19186f8c91b82a343f35152ce29e3610c537855aa6",
+                        "sha1": "8004480d5bd418fe3dcf93cf14cbe41c5fbfb184"
                     },
                     "required_dependencies": [
                         "Ha28R6CL",
-                        "1A2mKfBx",
-                        "P7dR8mSH"
+                        "P7dR8mSH",
+                        "1A2mKfBx"
                     ],
-                    "size": 29573988,
-                    "date_published": "2026-12-30T06:28:43.372133Z"
+                    "size": 29550181,
+                    "date_published": "2027-01-01T12:25:08.137113Z"
                 }
             ]
         },
@@ -3345,6 +3345,30 @@
             },
             "files": [
                 {
+                    "type": "modrinth",
+                    "file_name": "skyblocker-6.12.0+26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/y6DuFGwJ/versions/WuQTTI6q/skyblocker-6.12.0+26.3.jar",
+                    "id": "WuQTTI6q",
+                    "parent_id": "y6DuFGwJ",
+                    "hashes": {
+                        "sha512": "e1c7f784ceb497534a64507ff13de066b0de233f3894de383c6f30c689c528776b44f471f1728a8c6cdf76a88660a458999fd5bed4efe82a0878f80e046d8e83",
+                        "sha1": "dfa6d0bd3d7af677a31d43e9909048c2032e1cf8"
+                    },
+                    "required_dependencies": [
+                        "Ha28R6CL",
+                        "P7dR8mSH"
+                    ],
+                    "size": 20039869,
+                    "date_published": "2027-01-01T02:26:50.507894Z"
+                },
+                {
                     "type": "curseforge",
                     "file_name": "skyblocker-6.12.0-beta.3-26.3.jar",
                     "mc_versions": [
@@ -3367,30 +3391,6 @@
                     ],
                     "size": 20034938,
                     "date_published": "2026-12-21T19:00:13.370Z"
-                },
-                {
-                    "type": "modrinth",
-                    "file_name": "skyblocker-6.12.0-beta.3+26.3.jar",
-                    "mc_versions": [
-                        "26.3"
-                    ],
-                    "loaders": [
-                        "fabric"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/y6DuFGwJ/versions/NcQFWNZc/skyblocker-6.12.0-beta.3+26.3.jar",
-                    "id": "NcQFWNZc",
-                    "parent_id": "y6DuFGwJ",
-                    "hashes": {
-                        "sha512": "3511c2845b080788822f5f4028573c513004ccd9ce29c21ada98a15fb9b89e8da22c1d7b9ddae04ba685ecd91cdc672a67d0df32aafa9d026cec4acbe7604c5a",
-                        "sha1": "f7df02bc4bb4056e40a8d5a7e1b18e07d0dea54a"
-                    },
-                    "required_dependencies": [
-                        "Ha28R6CL",
-                        "P7dR8mSH"
-                    ],
-                    "size": 20034938,
-                    "date_published": "2026-12-21T19:00:15.526200Z"
                 }
             ]
         },

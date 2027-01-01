@@ -1,3 +1,8 @@
+## Default Config v6.0.4
+
+### Skyblocker
+- Turned off **Obtained Date** in item tooltips (`enableObtainedDate: false`), since SkyBlock Enhancements now provides it.
+
 ## Default Config v6.0.3
 
 ### BZ/AH Prices
